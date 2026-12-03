@@ -1,6 +1,6 @@
 {
   "_comment": "Roster for tools/run-elicitation.mjs. A model whose keyEnv is absent from the environment is skipped, so the keys you configure decide which models run. Roster order sets both display order and colour shade within a lab (first = the lab's base hue, later entries darkened). status: omit or 'active' to elicit it; 'paused' to stop asking while keeping its published forecast; 'retired' for a model the provider has withdrawn. Paused and retired entries are never called but are still used to label and order their historical runs, so keep them here rather than deleting them. Run --list to see everything a provider serves, --new for just what is not yet on this roster, --check to verify keys and ids.",
-  "_verified": "Model ids listed live from each provider's models endpoint on 2026-08-24; Claude Fable 5.1 (claude-fable-5-1) was confirmed in Anthropic's platform docs on 2026-09-01. New pairings (claude-opus-5, gpt-5.4, gemini-2.5-pro, grok-4.5, muse-spark-1.1) are confirmed present but not yet preflighted for inference. Claude Opus 5.5 (claude-opus-5-5) passed an authenticated inference preflight on 2026-09-22. Claude Sonnet 5.5 (claude-sonnet-5-5) passed an authenticated inference preflight on 2026-09-29. GPT-6.1 Sol (gpt-6.1-sol) passed an authenticated inference preflight on 2026-10-06. Mistral Large 4 (mistral-large-4) and Claude Haiku 5.5 (claude-haiku-5-5) passed an authenticated inference preflight on 2026-10-08. Gemini 4 Argon (gemini-4-argon), Grok 4.7 (grok-4.7) and Muse Wonder 1.0 (muse-wonder-1.0) passed an authenticated inference preflight on 2026-10-13. GPT-6.1 Terra (gpt-6.1-terra) and Kimi K3.1 Pro (kimi-k3.1-pro) passed an authenticated inference preflight on 2026-10-28. Claude Fable 5.2 (claude-fable-5-2), Gemini 4 Carbon (gemini-4-carbon) and Muse Ember 1.0 (muse-ember-1.0) passed an authenticated inference preflight on 2026-11-11. GPT-6 Sol (gpt-6-sol) and GPT-6 Luna (gpt-6-luna) passed authenticated inference preflights on 2026-09-23 UTC. Always pin an explicit version, never an alias like gemini-pro-latest: aliases drift to new models and break longitudinal comparability.",
+  "_verified": "Model ids listed live from each provider's models endpoint on 2026-08-24; Claude Fable 5.1 (claude-fable-5-1) was confirmed in Anthropic's platform docs on 2026-09-01. New pairings (claude-opus-5, gpt-5.4, gemini-2.5-pro, grok-4.5, muse-spark-1.1) are confirmed present but not yet preflighted for inference. Claude Opus 5.5 (claude-opus-5-5) passed an authenticated inference preflight on 2026-09-22. Claude Sonnet 5.5 (claude-sonnet-5-5) passed an authenticated inference preflight on 2026-09-29. GPT-6.1 Sol (gpt-6.1-sol) passed an authenticated inference preflight on 2026-10-06. Mistral Large 4 (mistral-large-4) and Claude Haiku 5.5 (claude-haiku-5-5) passed an authenticated inference preflight on 2026-10-08. Gemini 4 Argon (gemini-4-argon), Grok 4.7 (grok-4.7) and Muse Wonder 1.0 (muse-wonder-1.0) passed an authenticated inference preflight on 2026-10-13. GPT-6.1 Terra (gpt-6.1-terra) and Kimi K3.1 Pro (kimi-k3.1-pro) passed an authenticated inference preflight on 2026-10-28. Claude Fable 5.2 (claude-fable-5-2), Gemini 4 Carbon (gemini-4-carbon) and Muse Ember 1.0 (muse-ember-1.0) passed an authenticated inference preflight on 2026-11-11. GPT-6.2 Astra (gpt-6.2-astra), GPT-6.2 Sol (gpt-6.2-sol), Gemini 4 Neon (gemini-4-neon) and Gemini 4 Hydrogen (gemini-4-hydrogen) passed an authenticated inference preflight on 2026-12-03 UTC. GPT-6 Sol (gpt-6-sol) and GPT-6 Luna (gpt-6-luna) passed authenticated inference preflights on 2026-09-23 UTC. Always pin an explicit version, never an alias like gemini-pro-latest: aliases drift to new models and break longitudinal comparability.",
   "models": [
     {
       "key": "anthropic-fable-5-2",
@@ -74,6 +74,17 @@
       "keyEnv": "ANTHROPIC_API_KEY"
     },
     {
+      "key": "openai-6-2-astra",
+      "provider": "OpenAI",
+      "label": "GPT-6.2 Astra",
+      "shortLabel": "A6.2",
+      "tier": "frontier",
+      "api": "openai-compatible",
+      "baseUrl": "https://api.openai.com/v1",
+      "model": "gpt-6.2-astra",
+      "keyEnv": "OPENAI_API_KEY"
+    },
+    {
       "key": "openai-astra",
       "provider": "OpenAI",
       "label": "GPT-6 Astra",
@@ -82,6 +93,17 @@
       "api": "openai-compatible",
       "baseUrl": "https://api.openai.com/v1",
       "model": "gpt-6-astra",
+      "keyEnv": "OPENAI_API_KEY"
+    },
+    {
+      "key": "openai-6-2-sol",
+      "provider": "OpenAI",
+      "label": "GPT-6.2 Sol",
+      "shortLabel": "S6.2",
+      "tier": "frontier",
+      "api": "openai-compatible",
+      "baseUrl": "https://api.openai.com/v1",
+      "model": "gpt-6.2-sol",
       "keyEnv": "OPENAI_API_KEY"
     },
     {
@@ -160,6 +182,26 @@
       "model": "gpt-5.4",
       "keyEnv": "OPENAI_API_KEY",
       "baseUrl": "https://api.openai.com/v1"
+    },
+    {
+      "key": "google-4-neon",
+      "provider": "Google",
+      "label": "Gemini 4 Neon",
+      "shortLabel": "G4N",
+      "tier": "frontier",
+      "api": "google",
+      "model": "gemini-4-neon",
+      "keyEnv": "GEMINI_API_KEY"
+    },
+    {
+      "key": "google-4-hydrogen",
+      "provider": "Google",
+      "label": "Gemini 4 Hydrogen",
+      "shortLabel": "G4H",
+      "tier": "frontier",
+      "api": "google",
+      "model": "gemini-4-hydrogen",
+      "keyEnv": "GEMINI_API_KEY"
     },
     {
       "key": "google-4-carbon",

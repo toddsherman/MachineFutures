@@ -29,8 +29,11 @@ test('lab dropdown controls all forecasts while the full matrix stays unchanged'
   await expect(page.locator('#end-leader .leader-unit')).toContainText(roster[0].label);
   for (const [id, value] of Object.entries(roster[0].probabilities)) {
     await expect(page.locator(`#state-${id} .state-card-meta strong`)).toHaveText(`${value.toFixed(1)}%`);
-    const chartValue = await page.evaluate(id => window.MF_TEST.horizonChartData().series.find(s => s.id === Number(id)).points.find(p => p.id === 'long-term').value, id);
-    expect(chartValue).toBe(value);
+  }
+  // The chart plots p-terms: for one model, each is the sum of its futures.
+  for (const term of await page.evaluate(() => window.MF_DATA.pTerms)) {
+    const chartValue = await page.evaluate(key => window.MF_TEST.horizonChartData().series.find(s => s.key === key).points.find(p => p.id === 'long-term').value, term.key);
+    expect(chartValue).toBe(term.ids.reduce((sum, id) => sum + roster[0].probabilities[id], 0));
   }
   expect(await page.locator('#matrix').innerHTML()).toBe(matrix);
   await expect(page.locator('#pdoom-value')).toHaveText(`${(roster[0].probabilities[1] + roster[0].probabilities[2] + roster[0].probabilities[3]).toFixed(1)}%`);
@@ -207,7 +210,8 @@ test('eleven horizons remain reachable without overflowing and update the chart'
     expect(bounds.page).toBeLessThanOrEqual(bounds.width + 1);
     for (let i=1;i<bounds.ticks.length;i++) expect(bounds.ticks[i].left).toBeGreaterThanOrEqual(bounds.ticks[i-1].right);
   }
-  await expect(page.locator('.horizon-chart-point')).toHaveCount(121);
+  // Nine p-terms at eleven horizons.
+  await expect(page.locator('.horizon-chart-point')).toHaveCount(99);
 });
 
 

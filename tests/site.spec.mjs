@@ -1122,7 +1122,7 @@ test.describe('behaviour', () => {
   });
 });
 
-test.describe('mean scenario probabilities by horizon', () => {
+test.describe('mean p-terms by horizon', () => {
   const horizons = [
     ['2030', '2030'],
     ['2040', '2040'],
@@ -1131,7 +1131,7 @@ test.describe('mean scenario probabilities by horizon', () => {
     ['Long term', 'long-term']
   ];
 
-  test('sits directly below extinction-risk exposure and paints every scenario in its site colour', async ({ page }) => {
+  test('sits directly below extinction-risk exposure and paints every p-term in its first future\'s colour', async ({ page }) => {
     await settle(page);
 
     const chart = await page.evaluate(() => {
@@ -1145,21 +1145,22 @@ test.describe('mean scenario probabilities by horizon', () => {
         probe.remove();
         return colour;
       };
-      const stateColours = new Map(window.MF_DATA.states.map(state => [String(state.id), normalizeColour(state.color)]));
-      const paths = [...document.querySelectorAll('path.horizon-chart-series[data-state]')];
-      const points = [...document.querySelectorAll('circle.horizon-chart-point[data-state][data-horizon]')];
+      const stateColour = id => normalizeColour(window.MF_DATA.states.find(state => state.id === id).color);
+      const termColours = new Map(window.MF_DATA.pTerms.map(term => [term.key, stateColour(term.ids[0])]));
+      const paths = [...document.querySelectorAll('path.horizon-chart-series[data-term]')];
+      const points = [...document.querySelectorAll('circle.horizon-chart-point[data-term][data-horizon]')];
       return {
         followsExposure: exposure?.nextElementSibling === section,
         paths: paths.map(path => ({
-          state: path.dataset.state,
-          expected: stateColours.get(path.dataset.state),
+          term: path.dataset.term,
+          expected: termColours.get(path.dataset.term),
           stroke: getComputedStyle(path).stroke,
           dash: getComputedStyle(path).strokeDasharray
         })),
         points: points.map(point => ({
-          key: `${point.dataset.state}:${point.dataset.horizon}`,
-          state: point.dataset.state,
-          expected: stateColours.get(point.dataset.state),
+          key: `${point.dataset.term}:${point.dataset.horizon}`,
+          term: point.dataset.term,
+          expected: termColours.get(point.dataset.term),
           fill: getComputedStyle(point).fill,
           radius: parseFloat(point.getAttribute('r'))
         }))
@@ -1167,20 +1168,20 @@ test.describe('mean scenario probabilities by horizon', () => {
     });
 
     expect(chart.followsExposure, 'the horizon chart is not the exposure section\'s next section').toBe(true);
-    expect(chart.paths, 'there must be one path for each of the 11 scenarios').toHaveLength(11);
-    expect(new Set(chart.paths.map(path => path.state)).size).toBe(11);
-    expect(chart.paths.filter(path => path.stroke !== path.expected), 'a scenario path stopped using its state colour').toEqual([]);
-    expect(chart.paths.filter(path => !['none', ''].includes(path.dash)), 'scenario paths must all remain solid').toEqual([]);
+    expect(chart.paths, 'there must be one path for each of the nine p-terms').toHaveLength(9);
+    expect(chart.paths.map(path => path.term)).toEqual(['pDoom', 'pJungle', 'pScatter', 'pMerge', 'pZoo', 'pCoexist', 'pControl', 'pFreeze', 'pUnplug']);
+    expect(chart.paths.filter(path => path.stroke !== path.expected), 'a p-term path stopped using its first future\'s colour').toEqual([]);
+    expect(chart.paths.filter(path => !['none', ''].includes(path.dash)), 'p-term paths must all remain solid').toEqual([]);
 
-    expect(chart.points, '11 scenarios at eleven observed horizons should paint 121 points').toHaveLength(121);
-    expect(new Set(chart.points.map(point => point.key)).size, 'a scenario/horizon point is duplicated or missing').toBe(121);
+    expect(chart.points, 'nine p-terms at eleven observed horizons should paint 99 points').toHaveLength(99);
+    expect(new Set(chart.points.map(point => point.key)).size, 'a p-term/horizon point is duplicated or missing').toBe(99);
     expect(chart.points.filter(point => point.fill !== point.expected), 'an observation is hollow or has the wrong fill').toEqual([]);
     expect(chart.points.filter(point => !(point.radius > 0 && point.radius <= 3.5)), 'observation dots should be small, filled circles').toEqual([]);
   });
 
   test('2100 is centered and earlier years use linear spacing', async ({ page }) => {
     await settle(page);
-    const positions = await page.locator('.horizon-chart-point[data-state="1"]').evaluateAll(ticks =>
+    const positions = await page.locator('.horizon-chart-point[data-term="pDoom"]').evaluateAll(ticks =>
       Object.fromEntries(ticks.map(tick => [tick.dataset.horizon, Number(tick.getAttribute('cx'))])));
     const span = positions['long-term'] - positions['2030'];
     for (const [year, fraction] of [['2030', 0], ['2035', 5 / 140], ['2040', 10 / 140], ['2060', 30 / 140], ['2100', 0.5], ['long-term', 1]]) {
@@ -1205,7 +1206,7 @@ test.describe('mean scenario probabilities by horizon', () => {
     await expect(tooltip).toBeVisible();
   });
 
-  test('the hover or tap overlay carries the existing extinction symbols for states 1–5 only', async ({ page }) => {
+  test('the hover or tap overlay carries the existing extinction symbols for pDoom, pJungle and pScatter only', async ({ page }) => {
     await settle(page);
     const hit = page.locator('#horizon-chart-svg .horizon-chart-hit');
     await hit.scrollIntoViewIfNeeded();
@@ -1217,11 +1218,12 @@ test.describe('mean scenario probabilities by horizon', () => {
     await expect(tooltip).toBeVisible();
     const rows = await tooltip.locator('.horizon-chart-tooltip-row').evaluateAll(elements => elements.map(row => {
       const label = row.querySelector(':scope > span');
-      const state = Number(label?.textContent.match(/^\s*(\d+)\./)?.[1]);
+      const term = row.dataset.term;
+      const firstFuture = window.MF_DATA.pTerms.find(candidate => candidate.key === term)?.ids[0];
       const mark = label?.querySelector('.state-mark');
-      const matchingCardMark = document.querySelector(`.state-card[data-state="${state}"] .state-mark[data-mark]`);
+      const matchingCardMark = document.querySelector(`.state-card[data-state="${firstFuture}"] .state-mark[data-mark]`);
       return {
-        state,
+        state: term,
         mark: mark
           ? ['gone', 'risk'].find(tier => mark.classList.contains(`is-${tier}`)) ?? null
           : null,
@@ -1233,17 +1235,17 @@ test.describe('mean scenario probabilities by horizon', () => {
       };
     }));
 
-    expect(rows, 'the overlay should list every scenario').toHaveLength(11);
-    expect(rows.map(row => row.state).sort((a, b) => a - b)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]);
+    expect(rows, 'the overlay should list every p-term').toHaveLength(9);
+    expect(rows.map(row => row.state).sort()).toEqual(['pCoexist', 'pControl', 'pDoom', 'pFreeze', 'pJungle', 'pMerge', 'pScatter', 'pUnplug', 'pZoo']);
     for (const row of rows) {
-      if (row.state <= 3) {
+      if (row.state === 'pDoom') {
         expect(row.mark, `state ${row.state} lost its gone marker`).toBe('gone');
         expect(row.dataMark, `state ${row.state}'s compact overlay marker should not expose tooltip behavior`).toBeNull();
         expect(row.classes, `state ${row.state} no longer uses the existing skull glyph class`).toContain('is-glyph');
         expect(row.glyphPoints, `state ${row.state}'s skull must include the text-presentation selector`).toEqual(['2620', 'fe0e']);
         expect(row.hasHazardShape, `state ${row.state} should use the skull, not the hazard shape`).toBe(false);
         expect(row.sameBodyAsExistingMark, `state ${row.state} does not reuse the site's existing gone symbol`).toBe(true);
-      } else if (row.state <= 5) {
+      } else if (['pJungle', 'pScatter'].includes(row.state)) {
         expect(row.mark, `state ${row.state} lost its risk marker`).toBe('risk');
         expect(row.dataMark, `state ${row.state}'s compact overlay marker should not expose tooltip behavior`).toBeNull();
         expect(row.classes, `state ${row.state} no longer uses the existing risk marker class`).not.toContain('is-glyph');
@@ -1422,9 +1424,9 @@ test.describe('mean scenario probabilities by horizon', () => {
     expect(accessibility.labels.filter(label => !label.text), 'the SVG title or description is empty').toEqual([]);
     expect(accessibility.tableExists, 'the chart has no semantic data table').toBe(true);
     expect(accessibility.tableCaption, 'the hidden data table has no caption').toBeTruthy();
-    expect(accessibility.columnHeaders.length, 'the table needs a scenario column plus eleven horizon columns').toBe(12);
-    expect(accessibility.rows, 'the table needs one row for every scenario').toBe(11);
-    expect(accessibility.values, 'the table needs all 121 plotted observations').toBe(121);
+    expect(accessibility.columnHeaders.length, 'the table needs a p-term column plus eleven horizon columns').toBe(12);
+    expect(accessibility.rows, 'the table needs one row for every p-term').toBe(9);
+    expect(accessibility.values, 'the table needs all 99 plotted observations').toBe(99);
     expect(accessibility.tableHiddenVisually, 'the table should be visually hidden, not painted under the chart').toBe(true);
     expect(accessibility.tableHiddenFromAT, 'the data table must remain available to assistive technology').toBe(false);
   });
@@ -1651,7 +1653,7 @@ test.describe('p-terms', () => {
     await expect(page.locator('.state-card .state-card-pterm')).toHaveText(phrases);
     await expect(page.locator('#consensus-legend .pterm-tag')).toHaveText(tags);
     await expect(page.locator('#matrix .matrix-state .pterm-tag')).toHaveText(tags);
-    await expect(page.locator('#horizon-chart-legend .pterm-tag')).toHaveText(tags);
+    await expect(page.locator('#horizon-chart-legend .horizon-chart-legend-button')).toHaveText([...new Set(tags)]);
     await page.locator('#state-7').click();
     await expect(page.locator('#dialog-content .dialog-kicker')).toContainText('pZoo · ');
   });

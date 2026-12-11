@@ -52,14 +52,19 @@
     const yearOf = id => summary.horizons.find(horizon => horizon.id === id);
     const byGroup = groupPoints => summary.groups.map(group => ({ group: group.label, points: groupPoints[group.key], future_ids: group.future_ids }));
     const byFuture = (points, extra = () => ({})) => summary.futures.map(future => ({
-      id: future.id, name: future.name, plain_name: future.plain_name, points: points[future.id], ...extra(future.id)
+      id: future.id, name: future.name, plain_name: future.plain_name, p_term: future.p_term, points: points[future.id], ...extra(future.id)
     }));
+    // pDoom and its siblings. The combined figures come precomputed in the
+    // summary; a single model's are plain sums of its whole-number points.
+    const pTerms = summary.p_terms || [];
+    const byTerm = termPoints => pTerms.map(term => ({ term: term.term, meaning: term.meaning, points: termPoints[term.term], future_ids: term.future_ids }));
+    const sumTerms = points => Object.fromEntries(pTerms.map(term => [term.term, term.future_ids.reduce((sum, id) => sum + points[id], 0)]));
     const caveat = summary.how_to_read[0];
 
     const tools = [
       {
         name: 'get_overview',
-        description: 'Start here. Machine Futures records how frontier AI models split 100 points across 11 possible futures for humans and AI, for 11 different years. Returns what the record is, how to read its numbers, the years asked about, the 11 futures, the five plain groups the site uses, and the AI models that answered.',
+        description: 'Start here. Machine Futures records how frontier AI models split 100 points across 11 possible futures for humans and AI, for 11 different years. Returns what the record is, how to read its numbers, the years asked about, the 11 futures, the five plain groups the site uses, the nine p-terms (pDoom and eight like it), and the AI models that answered.',
         inputSchema: { type: 'object', properties: {} },
         execute: async () => ({
           name: summary.name,
@@ -70,14 +75,15 @@
           default_year: summary.default_horizon,
           years,
           groups: summary.groups,
-          futures: summary.futures.map(future => ({ id: future.id, name: future.name, plain_name: future.plain_name, group: future.group, extinction_tier: future.extinction_tier })),
+          p_terms: pTerms,
+          futures: summary.futures.map(future => ({ id: future.id, name: future.name, plain_name: future.plain_name, group: future.group, p_term: future.p_term, extinction_tier: future.extinction_tier })),
           models: summary.models.map(model => ({ id: model.id, name: model.name, lab: model.lab })),
           source: sourceOf('summary.json')
         })
       },
       {
         name: 'get_combined_forecast',
-        description: 'The combined answer from all the AI labs for one year: how the 100 points are split across the 11 futures and across the five plain groups. Every lab counts once. Points are not calibrated odds.',
+        description: 'The combined answer from all the AI labs for one year: how the 100 points are split across the 11 futures, across the five plain groups, and across the nine p-terms such as pDoom. Every lab counts once. Points are not calibrated odds.',
         inputSchema: { type: 'object', properties: { year: yearField } },
         execute: async input => {
           const year = pickYear(input.year);
@@ -88,6 +94,7 @@
             model_count: yearOf(year).model_count,
             lab_count: yearOf(year).lab_count,
             groups: byGroup(figures.group_points),
+            p_terms: byTerm(figures.p_terms || {}),
             futures: byFuture(figures.points),
             how_to_read: caveat,
             source: sourceOf('summary.json')
@@ -118,6 +125,7 @@
             year,
             times_asked: answer.times_asked,
             groups: byGroup(answer.group_points),
+            p_terms: byTerm(sumTerms(answer.points)),
             futures: byFuture(answer.points, id => ({
               lowest_answer: answer.lowest_and_highest_answer[id][0],
               highest_answer: answer.lowest_and_highest_answer[id][1],
@@ -173,7 +181,7 @@
           return {
             year,
             futures: summary.futures.map(future => ({
-              id: future.id, name: future.name, plain_name: future.plain_name, group: future.group,
+              id: future.id, name: future.name, plain_name: future.plain_name, group: future.group, p_term: future.p_term,
               extinction_tier: future.extinction_tier, definition: future[field]
             })),
             question: yearOf(year).question,

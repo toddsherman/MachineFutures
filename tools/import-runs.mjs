@@ -342,7 +342,7 @@ data = data.replace(endStateMarker, `$1  ${generatedBlock}$2`);
 data = data.replace(/\n\s*const endStateRuns = importedEndStateRuns;\s*\n\s*const datasetDate = '[^']*';\s*\n/, '\n');
 const assignment = /window\.MF_DATA\s*=\s*\{[^;]*\};/;
 if (!assignment.test(data)) { console.error('✗ window.MF_DATA assignment not found in public/data.js'); process.exit(1); }
-data = data.replace(assignment, 'window.MF_DATA = { states, statesByHorizon, defaultHorizon, horizons, datasets };');
+data = data.replace(assignment, 'window.MF_DATA = { states, statesByHorizon, pTerms, defaultHorizon, horizons, datasets };');
 writeFileSync(dataPath, data);
 
 const endStateEntries = Object.values(entriesByHorizon).flat();

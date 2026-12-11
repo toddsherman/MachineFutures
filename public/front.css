@@ -121,6 +121,7 @@ h1 { font: 900 clamp(42px, 7vw, 112px)/.8 var(--display); letter-spacing: -.085e
 .quote { margin: 0; padding: 34px 36px 36px; color: var(--paper); background: var(--ink-2); display: flex; flex-direction: column; }
 .quote-kicker { display: flex; align-items: center; gap: 12px; color: #9b9b93; font: 11px var(--mono); text-transform: uppercase; }
 .quote-kicker span { padding: 7px 9px; color: var(--ink); background: var(--acid); font-weight: 800; }
+.quote-kicker .kicker-pterm { font-weight: 400; text-transform: none; }
 .quote blockquote { margin: 28px 0 30px; font-size: 19px; line-height: 1.5; }
 .quote figcaption { margin-top: auto; padding-top: 18px; border-top: 1px solid rgba(255, 255, 255, .2); }
 .quote figcaption b { display: block; font: 800 15px var(--display); text-transform: uppercase; }
@@ -165,6 +166,7 @@ h1 { font: 900 clamp(42px, 7vw, 112px)/.8 var(--display); letter-spacing: -.085e
 .state-mark svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; }
 .state-card h3 { grid-column: 1 / -1; font: 900 clamp(26px, 2.5vw, 38px)/.95 var(--display); letter-spacing: -.05em; text-transform: uppercase; }
 .state-coined { margin-top: 10px; color: var(--muted); font: 11px var(--mono); letter-spacing: .06em; text-transform: uppercase; }
+.state-coined .state-pterm { color: var(--ink); font-weight: 700; letter-spacing: .02em; text-transform: none; }
 .state-card .desc { max-width: 430px; margin-top: 28px; margin-bottom: 28px; color: var(--muted); font-size: 15px; line-height: 1.55; }
 .state-foot { margin-top: auto; }
 .meter { position: relative; height: 26px; border-bottom: 1px solid var(--ink); }

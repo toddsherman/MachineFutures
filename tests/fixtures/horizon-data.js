@@ -99,6 +99,18 @@
   window.MF_DATA = {
     states,
     statesByHorizon,
+    // The same nine p-terms as public/data.js; the horizon chart plots them.
+    pTerms: [
+      { key: 'pDoom', ids: [1, 2, 3], meaning: 'Humanity is gone' },
+      { key: 'pJungle', ids: [4], meaning: 'Many AIs compete and no one wins' },
+      { key: 'pScatter', ids: [5], meaning: 'Different places end up with different outcomes' },
+      { key: 'pMerge', ids: [6], meaning: 'Humans and AI become one' },
+      { key: 'pZoo', ids: [7], meaning: 'AI runs things and humans survive without steering' },
+      { key: 'pCoexist', ids: [8], meaning: 'Humans and AI share power and stay distinct' },
+      { key: 'pControl', ids: [9], meaning: 'Humans stay in control of AI' },
+      { key: 'pFreeze', ids: [10], meaning: 'Change is held in place for good' },
+      { key: 'pUnplug', ids: [11], meaning: 'Powerful AI is deliberately given up' }
+    ],
     defaultHorizon: 'long-term',
     horizons: [
       { id: 'long-term', label: 'Long term', targetYear: 3000 },

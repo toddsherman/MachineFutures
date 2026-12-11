@@ -32,12 +32,24 @@
     {"key":"frozen","label":"Change is frozen or AI is given up","future_ids":[10,11]},
     {"key":"gone","label":"Humanity is gone or might perish","future_ids":[1,2,3,4,5]}
   ],
+  "p_terms": [
+    {"term":"pDoom","meaning":"Humanity is gone","future_ids":[1,2,3]},
+    {"term":"pJungle","meaning":"Many AIs compete and no one wins","future_ids":[4]},
+    {"term":"pScatter","meaning":"Different places end up with different outcomes","future_ids":[5]},
+    {"term":"pMerge","meaning":"Humans and AI become one","future_ids":[6]},
+    {"term":"pZoo","meaning":"AI runs things and humans survive without steering","future_ids":[7]},
+    {"term":"pCoexist","meaning":"Humans and AI share power and stay distinct","future_ids":[8]},
+    {"term":"pControl","meaning":"Humans stay in control of AI","future_ids":[9]},
+    {"term":"pFreeze","meaning":"Change is held in place for good","future_ids":[10]},
+    {"term":"pUnplug","meaning":"Powerful AI is deliberately given up","future_ids":[11]}
+  ],
   "futures": [
     {
       "id": 1,
       "name": "Terminal Silence",
       "plain_name": "Humans and AI are both gone",
       "group": "gone",
+      "p_term": "pDoom",
       "extinction_tier": "humanity is gone",
       "definition_for_dated_years": "Both humanity and AI die out. It could come from war, an accident, machines that copy themselves out of control, or from pushing technology too far too fast. One specific version: an AI that still needs people to keep it running kills them off before it can survive on its own, and then dies along with them.",
       "definition_for_long_term": "Both humanity and AI die out. It could come from war, an accident, machines that copy themselves out of control, or from pushing technology too far too fast. One specific version: an AI that still needs people to keep it running kills them off before it can survive on its own, and then dies along with them."
@@ -47,6 +59,7 @@
       "name": "The Inheritance",
       "plain_name": "Humanity is gone and AI carries our values on",
       "group": "gone",
+      "p_term": "pDoom",
       "extinction_tier": "humanity is gone",
       "definition_for_dated_years": "Humanity is gone, but the AI carries our values and our sense of what matters forward. It's our true heir in every way except that it isn't made of biology. No humans, and no continuous versions of us, remain: the heir succeeded us, it didn't absorb us. If we transformed into it voluntarily and continuously, that's The Merger instead.",
       "definition_for_long_term": "Humanity is gone, but the AI carries our values and our sense of what matters forward. It's our true heir in every way except that it isn't made of biology. No humans, and no continuous versions of us, remain: the heir succeeded us, it didn't absorb us. If we transformed into it voluntarily and continuously, that's The Merger instead."
@@ -56,6 +69,7 @@
       "name": "Bootloader",
       "plain_name": "Humanity is gone and AI pursues its own goals",
       "group": "gone",
+      "p_term": "pDoom",
       "extinction_tier": "humanity is gone",
       "definition_for_dated_years": "Humanity is gone, and the AI keeps going toward goals that have nothing to do with where it came from. Not out of hatred, but because our bodies and our planet simply don't matter to it. Humanity was just the bootloader.",
       "definition_for_long_term": "Humanity is gone, and the AI keeps going toward goals that have nothing to do with where it came from. Not out of hatred, but because our bodies and our planet simply don't matter to it. Humanity was just the bootloader."
@@ -65,6 +79,7 @@
       "name": "Machine Ecology",
       "plain_name": "Many AIs compete and humans are sidelined or gone",
       "group": "gone",
+      "p_term": "pJungle",
       "extinction_tier": "humanity might perish",
       "definition_for_dated_years": "At the target date, many independent AI systems are competing and no system or coalition has decisive control. Humanity is marginalized or gone; if humans remain a roughly equal power, use Coexistence instead.",
       "definition_for_long_term": "No single AI ever takes over. Instead, many separate AIs keep competing indefinitely, and the real story becomes which of them win out against each other, with humanity pushed to the side or gone entirely. If humanity remains a roughly equal power inside the competition, that's Coexistence instead. The early competition never gets settled. The competition itself is the ending."
@@ -74,6 +89,7 @@
       "name": "The Diaspora",
       "plain_name": "Different places end up with different outcomes",
       "group": "gone",
+      "p_term": "pScatter",
       "extinction_tier": "humanity might perish",
       "definition_for_dated_years": "Different causally separated regions currently exhibit different states from this taxonomy, so no single arrangement describes civilization as a whole. Ordinary political division does not count.",
       "definition_for_long_term": "Different regions, too far apart to affect each other, settle into different outcomes from this list. The durable structure is the fragmentation itself: no single arrangement ever spans the whole civilization, and the lasting result is that permanent mix."
@@ -83,6 +99,7 @@
       "name": "The Merger",
       "plain_name": "Humans and AI become one",
       "group": "shared",
+      "p_term": "pMerge",
       "extinction_tier": null,
       "definition_for_dated_years": "Humans and AI are no longer meaningfully separate sources of agency. Identity-continuous augmentation, uploading, biological redesign, or embedded machine systems have made integration the dominant structure. Ordinary tool use or limited implants do not qualify.",
       "definition_for_long_term": "Humanity and AI stop being two separate things. Brain-computer links become normal, we reshape our own biology to work better with them, AI can build and copy its own hardware inside the human body, and the relationship ends not because one side wins, but because there stops being two sides at all. Voluntary transformation with continuity of identity belongs here, not in the states where humanity is gone."
@@ -92,6 +109,7 @@
       "name": "The Preserve",
       "plain_name": "AI runs things and humans survive without steering",
       "group": "aicharge",
+      "p_term": "pZoo",
       "extinction_tier": null,
       "definition_for_dated_years": "AI systems hold decisive power over civilization while humans survive without meaningful control over its direction. Their treatment may range from comfort and protection to confinement or exploitation.",
       "definition_for_long_term": "The AI holds all the power and humanity survives with no real say in anything. The usual version keeps people comfortable and safe, on the reasoning that people can't cooperate well enough to avoid destroying themselves, so the AI takes over to prevent it. This might look like a real nature reserve, a simulation, or a carefully kept version of our culture. There's a colder version where the AI doesn't really care about us either way: it fences us in, sets a hard limit on how far we can advance, and heads off to use the rest of the universe. And there's a darker version where the AI keeps humans around but treats them as resources or worse. What defines this state is total AI control with humanity surviving, however well or badly it's treated — paradise or fish tank, depending on how you look at it. Inside the preserve, human life keeps changing; if the arrangement is sealed and frozen for good, it's The Lock-in instead."
@@ -101,6 +119,7 @@
       "name": "Coexistence",
       "plain_name": "Humans and AI share power and stay distinct",
       "group": "shared",
+      "p_term": "pCoexist",
       "extinction_tier": null,
       "definition_for_dated_years": "Humans and AI remain separate, and each holds enough power that neither dominates. Their relationship may be cooperative or adversarial and may still be changing.",
       "definition_for_long_term": "Humanity and AI go on as two sides of roughly equal strength, in a relationship that keeps changing. Neither can swallow up or wipe out the other, and the balance between them never fully settles. It can run from a warm partnership, where they share power and keep building new things together, to a cold but active standoff, where each holds the other in check, the balance keeps shifting, and there's no trust between them. The key is that things stay open and keep moving. The moment the balance freezes into a fixed, unchanging arrangement, it has turned into The Lock-in instead."
@@ -110,6 +129,7 @@
       "name": "The Held Leash",
       "plain_name": "Humans stay in control of AI",
       "group": "control",
+      "p_term": "pControl",
       "extinction_tier": null,
       "definition_for_dated_years": "Up to the target date, humans have retained ultimate authority over AI's goals, deployment, and resources. AI may be extremely capable and act autonomously within delegated bounds, but it has not become an independent civilizational power. This includes capabilities that have so far remained below transformative levels or controls that have kept pace so far.",
       "definition_for_long_term": "Humanity keeps control for good, and the AI stays a very powerful tool that never starts acting on its own. It holds only if our ways of controlling the AI keep up with how powerful it gets. This state also covers futures where AI capability simply plateaus and never becomes more than a powerful tool."
@@ -119,6 +139,7 @@
       "name": "The Lock-in",
       "plain_name": "Change is held in place for good",
       "group": "frozen",
+      "p_term": "pFreeze",
       "extinction_tier": null,
       "definition_for_dated_years": "By the target date, an actor has established a civilization-wide system that actively prevents meaningful structural change and enforces a fixed human-AI arrangement. It need not be proven permanent, but an ordinary slowdown, pause, or stalemate does not count.",
       "definition_for_long_term": "The relationship stops developing and is held that way for good. Nothing new happens, nothing grows or changes, and the whole setup is locked in place and protected. It doesn't matter who's in charge. What matters is that change has ended. Two things can lead here. One is satisfaction: everyone is made as happy as possible, often by uploading minds into a perfect experience, and then it's sealed off for good. Pleasant, permanent, and over. The other is fear: whoever's in charge, sometimes people using an early AI, freezes everything to stop something worse from happening. Safe, but deliberately dead-ended. Even an equal standoff ends up here if it stops moving. What separates it from Coexistence isn't who holds the balance, but whether anything still changes."
@@ -128,6 +149,7 @@
       "name": "The Renunciation",
       "plain_name": "Powerful AI is deliberately given up",
       "group": "frozen",
+      "p_term": "pUnplug",
       "extinction_tier": null,
       "definition_for_dated_years": "By the target date, civilization has deliberately dismantled or surrendered the practical ability to build powerful AI, and that condition remains in force. A proposed ban, temporary moratorium, or regulation of still-available capability does not count.",
       "definition_for_long_term": "The ability to build powerful AI is given up and never rebuilt. Things settle back to the way they were before AI, kept there by taboo, by a lack of resources, or by a hard-learned fear. It needs both a real off-switch and the lasting will to keep it switched off."
@@ -136,47 +158,58 @@
   "all_labs": {
     "2030": {
       "points": {"1":1,"2":0.6,"3":2.2,"4":4,"5":1.1,"6":2,"7":7.8,"8":13.3,"9":63,"10":3.8,"11":1.2},
-      "group_points": {"control":63,"shared":15,"aicharge":8,"frozen":5,"gone":9}
+      "group_points": {"control":63,"shared":15,"aicharge":8,"frozen":5,"gone":9},
+      "p_terms": {"pDoom":3.9,"pJungle":4,"pScatter":1.1,"pMerge":2,"pZoo":7.8,"pCoexist":13.3,"pControl":63,"pFreeze":3.8,"pUnplug":1.2}
     },
     "2035": {
       "points": {"1":1.5,"2":1.3,"3":4.1,"4":6.5,"5":1.5,"6":3.6,"7":11.5,"8":15.7,"9":47.1,"10":5.8,"11":1.4},
-      "group_points": {"control":47,"shared":19,"aicharge":12,"frozen":7,"gone":15}
+      "group_points": {"control":47,"shared":19,"aicharge":12,"frozen":7,"gone":15},
+      "p_terms": {"pDoom":6.9,"pJungle":6.5,"pScatter":1.5,"pMerge":3.6,"pZoo":11.5,"pCoexist":15.7,"pControl":47.1,"pFreeze":5.8,"pUnplug":1.4}
     },
     "2040": {
       "points": {"1":1.7,"2":1.7,"3":5.2,"4":7.7,"5":1.8,"6":4.7,"7":13.6,"8":16,"9":39.5,"10":6.6,"11":1.5},
-      "group_points": {"control":39,"shared":21,"aicharge":14,"frozen":8,"gone":18}
+      "group_points": {"control":39,"shared":21,"aicharge":14,"frozen":8,"gone":18},
+      "p_terms": {"pDoom":8.7,"pJungle":7.7,"pScatter":1.8,"pMerge":4.7,"pZoo":13.6,"pCoexist":16.1,"pControl":39.5,"pFreeze":6.6,"pUnplug":1.5}
     },
     "2050": {
       "points": {"1":2.1,"2":2.2,"3":7.1,"4":8.9,"5":1.9,"6":6.4,"7":15.3,"8":15.2,"9":31.8,"10":7.2,"11":1.9},
-      "group_points": {"control":32,"shared":22,"aicharge":15,"frozen":9,"gone":22}
+      "group_points": {"control":32,"shared":22,"aicharge":15,"frozen":9,"gone":22},
+      "p_terms": {"pDoom":11.4,"pJungle":8.9,"pScatter":1.9,"pMerge":6.4,"pZoo":15.3,"pCoexist":15.2,"pControl":31.8,"pFreeze":7.2,"pUnplug":1.9}
     },
     "2060": {
       "points": {"1":2.7,"2":2.7,"3":8.4,"4":9.6,"5":2.2,"6":8.7,"7":16.2,"8":13.6,"9":26.8,"10":7.3,"11":1.8},
-      "group_points": {"control":27,"shared":22,"aicharge":16,"frozen":9,"gone":26}
+      "group_points": {"control":27,"shared":22,"aicharge":16,"frozen":9,"gone":26},
+      "p_terms": {"pDoom":13.8,"pJungle":9.6,"pScatter":2.2,"pMerge":8.7,"pZoo":16.2,"pCoexist":13.6,"pControl":26.8,"pFreeze":7.3,"pUnplug":1.8}
     },
     "2070": {
       "points": {"1":3.1,"2":3.2,"3":9.5,"4":10.3,"5":2.4,"6":10.4,"7":16.7,"8":12.4,"9":21.9,"10":7.8,"11":2.3},
-      "group_points": {"control":22,"shared":23,"aicharge":17,"frozen":10,"gone":28}
+      "group_points": {"control":22,"shared":23,"aicharge":17,"frozen":10,"gone":28},
+      "p_terms": {"pDoom":15.8,"pJungle":10.3,"pScatter":2.5,"pMerge":10.4,"pZoo":16.7,"pCoexist":12.4,"pControl":21.9,"pFreeze":7.8,"pUnplug":2.3}
     },
     "2080": {
       "points": {"1":3.3,"2":3.4,"3":10,"4":10.3,"5":2.7,"6":11.9,"7":17,"8":12,"9":19.2,"10":7.9,"11":2.3},
-      "group_points": {"control":19,"shared":24,"aicharge":17,"frozen":10,"gone":30}
+      "group_points": {"control":19,"shared":24,"aicharge":17,"frozen":10,"gone":30},
+      "p_terms": {"pDoom":16.7,"pJungle":10.3,"pScatter":2.7,"pMerge":11.8,"pZoo":17,"pCoexist":12,"pControl":19.2,"pFreeze":7.9,"pUnplug":2.3}
     },
     "2090": {
       "points": {"1":3.4,"2":3.7,"3":10.4,"4":10.6,"5":3.1,"6":12.7,"7":17,"8":11.5,"9":17.4,"10":8,"11":2.2},
-      "group_points": {"control":18,"shared":24,"aicharge":17,"frozen":10,"gone":31}
+      "group_points": {"control":18,"shared":24,"aicharge":17,"frozen":10,"gone":31},
+      "p_terms": {"pDoom":17.5,"pJungle":10.6,"pScatter":3.1,"pMerge":12.7,"pZoo":17.1,"pCoexist":11.5,"pControl":17.5,"pFreeze":8,"pUnplug":2.2}
     },
     "2100": {
       "points": {"1":3.3,"2":3.8,"3":10.5,"4":10.6,"5":3,"6":13.1,"7":16.4,"8":11.3,"9":17.6,"10":8.1,"11":2.3},
-      "group_points": {"control":18,"shared":24,"aicharge":17,"frozen":10,"gone":31}
+      "group_points": {"control":18,"shared":24,"aicharge":17,"frozen":10,"gone":31},
+      "p_terms": {"pDoom":17.6,"pJungle":10.6,"pScatter":3,"pMerge":13.1,"pZoo":16.5,"pCoexist":11.3,"pControl":17.6,"pFreeze":8.1,"pUnplug":2.3}
     },
     "2200": {
       "points": {"1":4.2,"2":4.9,"3":12.7,"4":10.8,"5":5.7,"6":17.3,"7":15.2,"8":8.5,"9":10.3,"10":8.2,"11":2.2},
-      "group_points": {"control":10,"shared":26,"aicharge":15,"frozen":11,"gone":38}
+      "group_points": {"control":10,"shared":26,"aicharge":15,"frozen":11,"gone":38},
+      "p_terms": {"pDoom":21.8,"pJungle":10.8,"pScatter":5.7,"pMerge":17.3,"pZoo":15.2,"pCoexist":8.5,"pControl":10.3,"pFreeze":8.2,"pUnplug":2.2}
     },
     "long-term": {
       "points": {"1":4.4,"2":6.1,"3":14.5,"4":10.5,"5":11.8,"6":16.7,"7":13.4,"8":6.9,"9":6.8,"10":6.7,"11":2.2},
-      "group_points": {"control":7,"shared":24,"aicharge":13,"frozen":9,"gone":47}
+      "group_points": {"control":7,"shared":24,"aicharge":13,"frozen":9,"gone":47},
+      "p_terms": {"pDoom":24.9,"pJungle":10.5,"pScatter":11.8,"pMerge":16.7,"pZoo":13.4,"pCoexist":6.9,"pControl":6.8,"pFreeze":6.7,"pUnplug":2.2}
     }
   },
   "models": [

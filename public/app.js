@@ -228,8 +228,27 @@
 
   const pDoomOf = runList => labBalancedShare(runList, state => state.extinction === 'gone');
 
+  // pDoom and its eight siblings, defined in data.js. Each term is the same
+  // lab-balanced share as pDoom, taken over the futures it names.
+  const pTerms = Array.isArray(payload.pTerms) ? payload.pTerms : [];
+  const pTermOf = (runList, term) => labBalancedShare(runList, state => term.ids.includes(state.id));
+  // Each future's term, for labelling it wherever the page names it. A future
+  // that shares its term (Terminal Silence in pDoom) reads "part of pDoom" in
+  // a full sentence and just "pDoom" in a compact label.
+  const pTermByState = new Map(pTerms.flatMap(term => term.ids.map(id => [id, term])));
+  const pTermPhrase = state => {
+    const term = pTermByState.get(state.id);
+    if (!term) return '';
+    return term.ids.length > 1 ? `part of ${term.key}` : term.key;
+  };
+  const pTermTag = state => {
+    const term = pTermByState.get(state.id);
+    return term ? `<small class="pterm-tag">${esc(term.key)}</small>` : '';
+  };
+
   const SVG_NS = 'http://www.w3.org/2000/svg';
-  const horizonChartActive = new Set(baseStates.map(state => state.id));
+  // The chart plots the nine p-terms, keyed by term (pDoom, pJungle, ...).
+  const horizonChartActive = new Set(pTerms.map(term => term.key));
   let horizonChartLayout = null;
   let horizonChartDataCache = null;
   let horizonChartObserver = null;
@@ -288,24 +307,32 @@
     return scopedEntries(Object.entries(datasets[id]?.endStateRuns || {}).map(([runKey, run]) => ({ ...run, runKey })));
   }
 
+  // One series per p-term. Each point is the same lab-balanced share as the
+  // p-term row for that year, so hovering a year reads the row's figures. A
+  // term takes the colour and extinction mark of the first future it covers.
   function horizonChartData() {
-    const orderedStates = [...baseStates].sort((left, right) => left.id - right.id);
+    const stateById = new Map(baseStates.map(state => [state.id, state]));
     const horizons = horizonOptions.map(option => ({
       id: option.id,
       label: option.label,
       year: Number(option.targetYear)
     })).filter(option => Number.isFinite(option.year) && horizonEntries(option.id).length);
-    const vectors = horizons.map(option => aggregateOf(
-      horizonEntries(option.id),
-      orderedStates
-    ));
-    const series = orderedStates.map((state, stateIndex) => ({
-      ...state,
-      points: horizons.map((horizon, horizonIndex) => ({
-        ...horizon,
-        value: vectors[horizonIndex]?.[stateIndex]
-      }))
-    })).filter(item => item.points.every(point => Number.isFinite(point.value)));
+    const entriesByHorizon = horizons.map(option => horizonEntries(option.id));
+    const series = pTerms.map(term => {
+      const first = stateById.get(term.ids[0]);
+      return {
+        key: term.key,
+        name: term.key,
+        meaning: term.meaning,
+        ids: term.ids,
+        color: first?.color,
+        extinction: first?.extinction || null,
+        points: horizons.map((horizon, horizonIndex) => ({
+          ...horizon,
+          value: pTermOf(entriesByHorizon[horizonIndex], term)
+        }))
+      };
+    }).filter(item => item.color && item.points.every(point => Number.isFinite(point.value)));
     series.forEach(item => { item.curve = sampleHorizonCurve(item.points); });
     return { horizons, series };
   }
@@ -355,19 +382,19 @@
     });
     const description = $('#horizon-chart-svg-desc');
     if (description) {
-      description.textContent = `Eleven solid scenario-coloured curves connect ${selectionLabel()} probabilities at the available measured horizons on a split-scale axis with 2100 halfway between 2030 and 3000. ${selected.year} is selected on the page and marked by a vertical dotted guide. Curves are visual connectors, not intermediate forecasts.`;
+      description.textContent = `Nine solid curves, one for each p-term, connect ${selectionLabel()} probabilities at the available measured horizons on a split-scale axis with 2100 halfway between 2030 and 3000. ${selected.year} is selected on the page and marked by a vertical dotted guide. Curves are visual connectors, not intermediate forecasts.`;
     }
   }
 
   function updateHorizonChartVisibility() {
     if (!horizonChartDataCache) return;
-    $$('#horizon-chart-svg [data-state]').forEach(node => {
-      node.style.display = horizonChartActive.has(Number(node.dataset.state)) ? '' : 'none';
+    $$('#horizon-chart-svg [data-term]').forEach(node => {
+      node.style.display = horizonChartActive.has(node.dataset.term) ? '' : 'none';
     });
-    $$('#horizon-chart-legend .horizon-chart-legend-button[data-state]').forEach(button => {
-      const on = horizonChartActive.has(Number(button.dataset.state));
+    $$('#horizon-chart-legend .horizon-chart-legend-button[data-term]').forEach(button => {
+      const on = horizonChartActive.has(button.dataset.term);
       button.setAttribute('aria-pressed', String(on));
-      button.setAttribute('aria-label', `${on ? 'Hide' : 'Show'} ${button.dataset.stateName}`);
+      button.setAttribute('aria-label', `${on ? 'Hide' : 'Show'} ${button.dataset.term}`);
     });
   }
 
@@ -398,7 +425,7 @@
     $$('#horizon-chart-svg .horizon-chart-hover-point').forEach(node => node.remove());
     const markerLayer = svg.querySelector('.horizon-chart-hover-layer');
     const rows = horizonChartDataCache.series
-      .filter(series => horizonChartActive.has(series.id))
+      .filter(series => horizonChartActive.has(series.key))
       .map(series => ({ series, value: series.points[horizonIndex].value }))
       .sort((left, right) => right.value - left.value);
     rows.forEach(({ series, value }) => markerLayer.appendChild(svgNode('circle', {
@@ -410,7 +437,7 @@
       'aria-hidden': 'true'
     })));
     tooltip.innerHTML = `<strong>${nearest.year}${nearest.id === 'long-term' ? ' · Long term' : ''}</strong>${rows.map(({ series, value }) => `
-      <span class="horizon-chart-tooltip-row"><i style="--state:${series.color}"></i><span class="horizon-chart-tooltip-name"><span>${series.id}. ${esc(series.name)}</span>${extinctionMark(series, { snapshot: nearest.id !== 'long-term', compact: true })}</span><b>${aggregatePercent(value)}</b></span>`).join('')}`;
+      <span class="horizon-chart-tooltip-row" data-term="${esc(series.key)}"><i style="--state:${series.color}"></i><span class="horizon-chart-tooltip-name"><span>${esc(series.name)}</span>${extinctionMark(series, { snapshot: nearest.id !== 'long-term', compact: true })}</span><b>${aggregatePercent(value)}</b></span>`).join('')}`;
     tooltip.hidden = false;
     const plotBounds = tooltip.parentElement.getBoundingClientRect();
     const tooltipBounds = tooltip.getBoundingClientRect();
@@ -426,19 +453,18 @@
   function renderHorizonChartLegend(series) {
     const legend = $('#horizon-chart-legend');
     legend.innerHTML = '';
-    series.forEach(state => {
+    series.forEach(term => {
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'horizon-chart-legend-button';
-      button.dataset.state = String(state.id);
-      button.dataset.stateName = state.name;
-      button.style.setProperty('--state', state.color);
-      button.setAttribute('aria-pressed', String(horizonChartActive.has(state.id)));
-      button.setAttribute('aria-label', `Hide ${state.name}`);
-      button.innerHTML = `<span class="horizon-chart-legend-line" aria-hidden="true"></span><span>${state.id}. ${esc(state.name)}</span>`;
+      button.dataset.term = term.key;
+      button.style.setProperty('--state', term.color);
+      button.setAttribute('aria-pressed', String(horizonChartActive.has(term.key)));
+      button.setAttribute('aria-label', `Hide ${term.key}`);
+      button.innerHTML = `<span class="horizon-chart-legend-line" aria-hidden="true"></span><span>${esc(term.key)}</span>`;
       button.addEventListener('click', () => {
-        if (horizonChartActive.has(state.id)) horizonChartActive.delete(state.id);
-        else horizonChartActive.add(state.id);
+        if (horizonChartActive.has(term.key)) horizonChartActive.delete(term.key);
+        else horizonChartActive.add(term.key);
         horizonChartPinned = false;
         hideHorizonChartTooltip();
         updateHorizonChartVisibility();
@@ -449,18 +475,18 @@
 
   function renderHorizonChartTable(data) {
     const table = $('#horizon-chart-table');
-    table.innerHTML = `<table><caption>${esc(selectionLabel())} scenario probabilities by forecast horizon.</caption><thead><tr><th>Scenario</th>${data.horizons.map(horizon => `<th>${horizon.year}</th>`).join('')}</tr></thead><tbody>${data.series.map(series => `<tr><th>${series.id}. ${esc(series.name)}${series.extinction ? ` (${extinctionLabels[series.extinction]})` : ''}</th>${series.points.map(point => `<td>${aggregatePercent(point.value)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+    table.innerHTML = `<table><caption>${esc(selectionLabel())} p-terms by forecast horizon.</caption><thead><tr><th>p-term</th>${data.horizons.map(horizon => `<th>${horizon.year}</th>`).join('')}</tr></thead><tbody>${data.series.map(series => `<tr><th>${esc(series.name)}: ${esc(series.meaning)}${series.extinction ? ` (${extinctionLabels[series.extinction]})` : ''}</th>${series.points.map(point => `<td>${aggregatePercent(point.value)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
   }
 
   function drawHorizonChart() {
     const host = $('#horizon-chart');
     const svg = $('#horizon-chart-svg');
     if (!host || !svg) return;
-    $('#horizon-chart-note').textContent = `${selectionLabel()} at each available horizon. Select a scenario to show or hide its path.`;
+    $('#horizon-chart-note').textContent = `${selectionLabel()} at each available horizon. Select a p-term to show or hide its path.`;
     const data = horizonChartData();
     horizonChartDataCache = data;
     const section = $('.horizon-chart-section');
-    if (data.horizons.length < 3 || data.series.length !== baseStates.length) {
+    if (data.horizons.length < 3 || !pTerms.length || data.series.length !== pTerms.length) {
       section.hidden = true;
       return;
     }
@@ -485,7 +511,7 @@
 
     svg.replaceChildren();
     svg.setAttribute('viewBox', `0 0 ${measured} ${height}`);
-    svg.appendChild(svgNode('title', { id: 'horizon-chart-svg-title' }, 'Mean scenario probabilities by horizon'));
+    svg.appendChild(svgNode('title', { id: 'horizon-chart-svg-title' }, 'Mean p-terms by horizon'));
     svg.appendChild(svgNode('desc', { id: 'horizon-chart-svg-desc' }));
     svg.appendChild(svgNode('rect', {
       class: 'horizon-chart-frame',
@@ -540,14 +566,14 @@
       const path = series.curve.map((point, index) => `${index ? 'L' : 'M'}${x(point.year).toFixed(2)},${y(point.value).toFixed(2)}`).join(' ');
       svg.appendChild(svgNode('path', {
         class: 'horizon-chart-series',
-        'data-state': series.id,
+        'data-term': series.key,
         d: path,
         stroke: series.color,
         'aria-hidden': 'true'
       }));
       series.points.forEach(point => svg.appendChild(svgNode('circle', {
         class: 'horizon-chart-point',
-        'data-state': series.id,
+        'data-term': series.key,
         'data-horizon': point.id,
         cx: x(point.year),
         cy: y(point.value),
@@ -974,7 +1000,7 @@
       <div class="matrix-row" role="row" data-state="${state.id}">
         <div class="matrix-rowheader" role="rowheader">
           <button class="matrix-state" type="button" data-state="${state.id}" style="--state:${state.color}" aria-label="${esc(state.name)}: see each model's reasoning">
-            <i></i><span class="matrix-state-name">${state.id}. ${esc(state.name)}</span>${extinctionMark(state)}
+            <i></i><span class="matrix-state-name">${state.id}. ${esc(state.name)}</span>${pTermTag(state)}${extinctionMark(state)}
           </button>
         </div>
         ${entries.map((entry, col) => {
@@ -1071,6 +1097,32 @@
     settlePdoom(panel, value);
   }
 
+  // Each figure is rounded on its own, the same way as pDoom above, so the
+  // pDoom cell always matches the large figure. The nine can therefore add
+  // up to a few tenths either side of 100.0. The bar under each figure is on
+  // a 0 to 100 scale and is split by the futures the term covers.
+  function renderPterms(entries) {
+    const panel = $('#pterms');
+    if (!panel) return;
+    // A data.js without terms (an older cached copy) leaves no empty heading.
+    panel.closest('.pterms-section').hidden = !pTerms.length;
+    if (!pTerms.length) return;
+    const byId = new Map(endingOrder().map(state => [state.id, state]));
+    const plural = (count, word) => `${count} ${word}${count === 1 ? '' : 's'}`;
+    const cells = pTerms.map(term => {
+      const included = term.ids.map(id => byId.get(id)).filter(Boolean);
+      const value = pTermOf(entries, term);
+      const segments = included.map(state => {
+        const share = labBalancedShare(entries, candidate => candidate.id === state.id);
+        return `<i style="--state:${state.color};width:${share.toFixed(2)}%"></i>`;
+      }).join('');
+      const futures = included.map(state =>
+        `<button type="button" style="--state:${state.color}" data-state-jump="${state.id}"><span>${state.id}</span>${esc(state.name)}</button>`).join('');
+      return `<li class="pterm" data-pterm="${esc(term.key)}"><h3 class="pterm-name">${esc(term.key)}</h3><strong class="pterm-value" aria-label="${value.toFixed(1)} percent">${aggregatePercent(value)}</strong><span class="pterm-track" aria-hidden="true">${segments}</span><p class="pterm-meaning">${esc(term.meaning)}</p><p class="pterm-futures">${futures}</p></li>`;
+    }).join('');
+    panel.innerHTML = `<p class="leader-unit" id="pterms-unit"><span>${esc(selectionLabel())} across ${plural(runsByLab(entries).length, 'lab')} (${plural(entries.length, 'model')})</span><span>&middot; ${esc(horizonMeta().label)}</span><span>&middot; each rounded on its own</span></p><ol class="pterms-grid">${cells}</ol>`;
+  }
+
   function renderEmptyDataset() {
     const horizon = horizonMeta();
     const heading = horizon.id === 'long-term'
@@ -1098,6 +1150,7 @@
     $('#pdoom').removeAttribute('data-pdoom-value');
     $('#pdoom').removeAttribute('data-rendered-horizon');
     $('#pdoom').innerHTML = `${pdoomTitleMarkup()}<p class="data-empty" id="pdoom-description" role="status">${esc(emptyMessage())}</p>`;
+    $('#pterms').innerHTML = `<p class="data-empty" role="status">${esc(emptyMessage())}</p>`;
   }
 
   function renderEndStates({ animate = false } = {}) {
@@ -1111,6 +1164,7 @@
     }
     renderLabToggle(entries);
     renderPdoom(scopedEntries(entries));
+    renderPterms(scopedEntries(entries));
 
     // The visible glyph is just the ending's number, so the name and the
     // current share go in an aria-label, refreshed per selection below.
@@ -1121,7 +1175,7 @@
       $('#consensus-bar').innerHTML = orderedStates.map(state =>
         `<button type="button" style="--state:${state.color}" data-state-jump="${state.id}"><span>${state.id}</span></button>`).join('');
       $('#consensus-legend').innerHTML = orderedStates.map(state =>
-        `<button data-state-jump="${state.id}"><i style="--state:${state.color}"></i><span>${state.id}. ${esc(state.name)}${extinctionMark(state)}</span><b></b></button>`).join('');
+        `<button data-state-jump="${state.id}"><i style="--state:${state.color}"></i><span>${state.id}. ${esc(state.name)}${pTermTag(state)}${extinctionMark(state)}</span><b></b></button>`).join('');
     }
 
     // Fixed for every ending: zero to the highest figure any one sample from
@@ -1132,7 +1186,7 @@
     $('#state-grid').innerHTML = orderedStates.map(state => {
       const providerValues = entries.map(entry => ({ ...entry, value: stateValue(entry, state) })).sort((a, b) => b.value - a.value);
       return `<article class="state-card" id="state-${state.id}" style="--state:${state.color}" data-state="${state.id}" tabindex="0" role="button">
-        <div class="state-card-head"><span>${String(state.id).padStart(2, '0')}</span><h3>${esc(state.name)}</h3><div class="state-card-meta"><strong></strong>${extinctionMark(state)}</div></div>
+        <div class="state-card-head"><span>${String(state.id).padStart(2, '0')}</span><h3>${esc(state.name)}</h3><div class="state-card-meta"><strong></strong>${extinctionMark(state)}</div>${pTermPhrase(state) ? `<p class="state-card-pterm">${esc(pTermPhrase(state))}</p>` : ''}</div>
         <p>${esc(state.description)}</p>
         <div class="state-strip">
           <div class="strip-axis">
@@ -1255,7 +1309,7 @@
       segment.title = `${state.name}: ${displayed}${spread ? ` (${spread[0]}–${spread[1]}% across samples)` : ''}${state.extinction ? ` · ${extinctionLabels[state.extinction]}` : ''}`;
       segment.setAttribute('aria-label', `${state.name}: ${displayed}. Jump to this ${outcomeTerm(false)}`);
 
-      legend.children[index].querySelector('span').innerHTML = `${state.id}. ${esc(state.name)}${extinctionMark(state)}`;
+      legend.children[index].querySelector('span').innerHTML = `${state.id}. ${esc(state.name)}${pTermTag(state)}${extinctionMark(state)}`;
       const value = legend.children[index].querySelector('b');
       animate ? tweenNumber(value, state.probability, '%', showingAggregate ? 1 : undefined) : (value.textContent = displayed);
     });
@@ -1382,7 +1436,7 @@
 
     $('#dialog-content').style.setProperty('--state', state.color);
     $('#dialog-content').innerHTML = `
-      <div class="dialog-kicker"><span>${String(state.id).padStart(2, '0')}</span>${esc(state.family)} &middot; ${esc(horizon.label)}</div>
+      <div class="dialog-kicker"><span>${String(state.id).padStart(2, '0')}</span>${pTermPhrase(state) ? `${esc(pTermPhrase(state))} &middot; ` : ''}${esc(state.family)} &middot; ${esc(horizon.label)}</div>
       <h2 id="dialog-title">${esc(state.name)}${extinctionMark(state)}</h2>
       <div class="dialog-summary">
         <div><strong>${aggregatePercent(consensus)}</strong><span>${esc(allModels ? 'Lab-balanced mean' : selectionLabel())}</span></div>
@@ -1550,6 +1604,7 @@
       '.leader-unit', '.leader-timeline', '.leader-description', '.leader-method',
       '#pdoom-title', '.pdoom-name', '#pdoom-value', '#pdoom-unit',
       '#pdoom-description', '.pdoom-method',
+      '#pterms-title', '#pterms-note', '#pterms-unit', '.pterms-grid',
       '#end-forecast-title', '#forecast-note', '#end-forecast-toggle',
       '#consensus-bar', '#consensus-legend', '.doomer-key', '#horizon-chart-title',
       '#horizon-chart-legend', '#horizon-chart-svg', '.horizon-chart-caption',
@@ -1558,7 +1613,7 @@
 
     // Broad sections are fallbacks for whitespace between the smaller blocks.
     [
-      '.end-hero', '.end-leader-section', '.pdoom-section', '.end-intro',
+      '.end-hero', '.end-leader-section', '.pdoom-section', '.end-intro', '.pterms-section',
       '.states-section', '.matrix-section', '.model-mix', '.horizon-chart-section', '#method', '.site-footer'
     ].forEach(selector => add($(selector), () => $(selector), 2));
 

@@ -232,6 +232,19 @@
   // lab-balanced share as pDoom, taken over the futures it names.
   const pTerms = Array.isArray(payload.pTerms) ? payload.pTerms : [];
   const pTermOf = (runList, term) => labBalancedShare(runList, state => term.ids.includes(state.id));
+  // Each future's term, for labelling it wherever the page names it. A future
+  // that shares its term (Terminal Silence in pDoom) reads "part of pDoom" in
+  // a full sentence and just "pDoom" in a compact label.
+  const pTermByState = new Map(pTerms.flatMap(term => term.ids.map(id => [id, term])));
+  const pTermPhrase = state => {
+    const term = pTermByState.get(state.id);
+    if (!term) return '';
+    return term.ids.length > 1 ? `part of ${term.key}` : term.key;
+  };
+  const pTermTag = state => {
+    const term = pTermByState.get(state.id);
+    return term ? `<small class="pterm-tag">${esc(term.key)}</small>` : '';
+  };
 
   const SVG_NS = 'http://www.w3.org/2000/svg';
   const horizonChartActive = new Set(baseStates.map(state => state.id));
@@ -440,7 +453,7 @@
       button.style.setProperty('--state', state.color);
       button.setAttribute('aria-pressed', String(horizonChartActive.has(state.id)));
       button.setAttribute('aria-label', `Hide ${state.name}`);
-      button.innerHTML = `<span class="horizon-chart-legend-line" aria-hidden="true"></span><span>${state.id}. ${esc(state.name)}</span>`;
+      button.innerHTML = `<span class="horizon-chart-legend-line" aria-hidden="true"></span><span>${state.id}. ${esc(state.name)}${pTermTag(state)}</span>`;
       button.addEventListener('click', () => {
         if (horizonChartActive.has(state.id)) horizonChartActive.delete(state.id);
         else horizonChartActive.add(state.id);
@@ -979,7 +992,7 @@
       <div class="matrix-row" role="row" data-state="${state.id}">
         <div class="matrix-rowheader" role="rowheader">
           <button class="matrix-state" type="button" data-state="${state.id}" style="--state:${state.color}" aria-label="${esc(state.name)}: see each model's reasoning">
-            <i></i><span class="matrix-state-name">${state.id}. ${esc(state.name)}</span>${extinctionMark(state)}
+            <i></i><span class="matrix-state-name">${state.id}. ${esc(state.name)}</span>${pTermTag(state)}${extinctionMark(state)}
           </button>
         </div>
         ${entries.map((entry, col) => {
@@ -1154,7 +1167,7 @@
       $('#consensus-bar').innerHTML = orderedStates.map(state =>
         `<button type="button" style="--state:${state.color}" data-state-jump="${state.id}"><span>${state.id}</span></button>`).join('');
       $('#consensus-legend').innerHTML = orderedStates.map(state =>
-        `<button data-state-jump="${state.id}"><i style="--state:${state.color}"></i><span>${state.id}. ${esc(state.name)}${extinctionMark(state)}</span><b></b></button>`).join('');
+        `<button data-state-jump="${state.id}"><i style="--state:${state.color}"></i><span>${state.id}. ${esc(state.name)}${pTermTag(state)}${extinctionMark(state)}</span><b></b></button>`).join('');
     }
 
     // Fixed for every ending: zero to the highest figure any one sample from
@@ -1165,7 +1178,7 @@
     $('#state-grid').innerHTML = orderedStates.map(state => {
       const providerValues = entries.map(entry => ({ ...entry, value: stateValue(entry, state) })).sort((a, b) => b.value - a.value);
       return `<article class="state-card" id="state-${state.id}" style="--state:${state.color}" data-state="${state.id}" tabindex="0" role="button">
-        <div class="state-card-head"><span>${String(state.id).padStart(2, '0')}</span><h3>${esc(state.name)}</h3><div class="state-card-meta"><strong></strong>${extinctionMark(state)}</div></div>
+        <div class="state-card-head"><span>${String(state.id).padStart(2, '0')}</span><h3>${esc(state.name)}</h3><div class="state-card-meta"><strong></strong>${extinctionMark(state)}</div>${pTermPhrase(state) ? `<p class="state-card-pterm">${esc(pTermPhrase(state))}</p>` : ''}</div>
         <p>${esc(state.description)}</p>
         <div class="state-strip">
           <div class="strip-axis">
@@ -1288,7 +1301,7 @@
       segment.title = `${state.name}: ${displayed}${spread ? ` (${spread[0]}–${spread[1]}% across samples)` : ''}${state.extinction ? ` · ${extinctionLabels[state.extinction]}` : ''}`;
       segment.setAttribute('aria-label', `${state.name}: ${displayed}. Jump to this ${outcomeTerm(false)}`);
 
-      legend.children[index].querySelector('span').innerHTML = `${state.id}. ${esc(state.name)}${extinctionMark(state)}`;
+      legend.children[index].querySelector('span').innerHTML = `${state.id}. ${esc(state.name)}${pTermTag(state)}${extinctionMark(state)}`;
       const value = legend.children[index].querySelector('b');
       animate ? tweenNumber(value, state.probability, '%', showingAggregate ? 1 : undefined) : (value.textContent = displayed);
     });
@@ -1415,7 +1428,7 @@
 
     $('#dialog-content').style.setProperty('--state', state.color);
     $('#dialog-content').innerHTML = `
-      <div class="dialog-kicker"><span>${String(state.id).padStart(2, '0')}</span>${esc(state.family)} &middot; ${esc(horizon.label)}</div>
+      <div class="dialog-kicker"><span>${String(state.id).padStart(2, '0')}</span>${pTermPhrase(state) ? `${esc(pTermPhrase(state))} &middot; ` : ''}${esc(state.family)} &middot; ${esc(horizon.label)}</div>
       <h2 id="dialog-title">${esc(state.name)}${extinctionMark(state)}</h2>
       <div class="dialog-summary">
         <div><strong>${aggregatePercent(consensus)}</strong><span>${esc(allModels ? 'Lab-balanced mean' : selectionLabel())}</span></div>

@@ -147,3 +147,14 @@ test('what readers use is counted without anything about the reader, and capped'
   for (const [, event] of sent) expect(Object.keys(event.data).sort()).toEqual(allowed[event.name]);
   expect(errors).toEqual([]);
 });
+
+test('each future card names its p-term under its title', async ({ page }) => {
+  const errors = await open(page);
+  const terms = await page.locator('#future-list .state-card').evaluateAll(cards =>
+    Object.fromEntries(cards.map(card => [card.dataset.future, card.querySelector('.state-coined .state-pterm')?.textContent])));
+  expect(terms).toEqual({
+    1: 'part of pDoom', 2: 'part of pDoom', 3: 'part of pDoom', 4: 'pJungle', 5: 'pScatter', 6: 'pMerge',
+    7: 'pZoo', 8: 'pCoexist', 9: 'pControl', 10: 'pFreeze', 11: 'pUnplug'
+  });
+  expect(errors).toEqual([]);
+});

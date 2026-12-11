@@ -52,7 +52,7 @@
     const yearOf = id => summary.horizons.find(horizon => horizon.id === id);
     const byGroup = groupPoints => summary.groups.map(group => ({ group: group.label, points: groupPoints[group.key], future_ids: group.future_ids }));
     const byFuture = (points, extra = () => ({})) => summary.futures.map(future => ({
-      id: future.id, name: future.name, plain_name: future.plain_name, points: points[future.id], ...extra(future.id)
+      id: future.id, name: future.name, plain_name: future.plain_name, p_term: future.p_term, points: points[future.id], ...extra(future.id)
     }));
     // pDoom and its siblings. The combined figures come precomputed in the
     // summary; a single model's are plain sums of its whole-number points.
@@ -76,7 +76,7 @@
           years,
           groups: summary.groups,
           p_terms: pTerms,
-          futures: summary.futures.map(future => ({ id: future.id, name: future.name, plain_name: future.plain_name, group: future.group, extinction_tier: future.extinction_tier })),
+          futures: summary.futures.map(future => ({ id: future.id, name: future.name, plain_name: future.plain_name, group: future.group, p_term: future.p_term, extinction_tier: future.extinction_tier })),
           models: summary.models.map(model => ({ id: model.id, name: model.name, lab: model.lab })),
           source: sourceOf('summary.json')
         })
@@ -181,7 +181,7 @@
           return {
             year,
             futures: summary.futures.map(future => ({
-              id: future.id, name: future.name, plain_name: future.plain_name, group: future.group,
+              id: future.id, name: future.name, plain_name: future.plain_name, group: future.group, p_term: future.p_term,
               extinction_tier: future.extinction_tier, definition: future[field]
             })),
             question: yearOf(year).question,

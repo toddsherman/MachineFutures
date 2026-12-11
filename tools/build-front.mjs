@@ -37,6 +37,10 @@ const site = {};
 new Function('window', await read('public/data.js'))(site);
 const stateColor = Object.fromEntries(site.MF_DATA.states.map(state => [state.id, state.color]));
 const stateTier = Object.fromEntries(site.MF_DATA.states.map(state => [state.id, state.extinction || null]));
+// Each future's p-term (pDoom and its siblings), defined in the same file.
+// A future that shares its term reads "part of pDoom".
+const termOf = id => site.MF_DATA.pTerms.find(term => term.ids.includes(id));
+const termPhrase = id => (termOf(id).ids.length > 1 ? `part of ${termOf(id).key}` : termOf(id).key);
 const HORIZONS = ['2030', '2035', '2040', '2050', '2060', '2070', '2080', '2090', '2100', '2200', 'long-term'];
 const IDS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11];
 const r1 = x => Math.round(x * 10) / 10;
@@ -80,6 +84,8 @@ const futures = source.endings.map(e => ({
   group: GROUPS.find(g => g.ids.includes(e.id)).key,
   color: stateColor[e.id],
   tier: stateTier[e.id],
+  pTerm: termOf(e.id).key,
+  pTermPhrase: termPhrase(e.id),
   dated: describe('2030')[e.id],
   longTerm: describe('long-term')[e.id],
 }));

@@ -99,7 +99,7 @@
           <span class="row-val"></span>
         </summary>
         <div class="row-inside">${g.ids.map(id => { const f = D.futures[id - 1]; return `
-          <div class="inside-item" style="--c:${f.color}"><i></i><span>${id}. ${esc(f.plain)} <small>· ${esc(f.name)}</small></span><b data-future="${id}"></b></div>`; }).join('')}
+          <div class="inside-item" style="--c:${f.color}"><i></i><span>${id}. ${esc(f.plain)} <small>· ${esc(f.name)}${f.pTerm ? ` · ${esc(f.pTerm)}` : ''}</small></span><b data-future="${id}"></b></div>`; }).join('')}
         </div>
       </details>`).join('');
     $('#footer-note').textContent = C.footerNote();
@@ -342,7 +342,7 @@
       const [first, second] = crux.quotes;
       return `
         <article class="crux">
-          <div class="quote-kicker"><span>${esc(yearOf(crux.horizon))}</span>${esc(future.name)}</div>
+          <div class="quote-kicker"><span>${esc(yearOf(crux.horizon))}</span>${esc(future.name)}${future.pTerm ? `<b class="kicker-pterm">${esc(future.pTerm)}</b>` : ''}</div>
           <h3>${esc(crux.question)}</h3>
           <p class="crux-about">${esc(future.plain)}</p>
           ${crux.quotes.map(quote => `
@@ -460,7 +460,7 @@
             <div class="state-card-meta"><strong></strong>${f.tier ? MARK[f.tier] : ''}</div>
             <h3>${esc(f.plain)}</h3>
           </div>
-          <p class="state-coined">${esc(f.name)} · ${esc(g.label)}</p>
+          <p class="state-coined">${esc(f.name)}${f.pTermPhrase ? ` · <b class="state-pterm">${esc(f.pTermPhrase)}</b>` : ''} · ${esc(g.label)}</p>
           <details class="desc-wrap"><summary>What this means</summary><p class="desc"></p></details>
           <div class="state-foot">
             <div class="meter"><i></i><b></b></div>

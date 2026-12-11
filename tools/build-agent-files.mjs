@@ -119,6 +119,7 @@ const summary = {
     name: ending.name,
     plain_name: front.futures.find(future => future.id === ending.id).plain,
     group: groupOf(ending.id),
+    p_term: P_TERMS.find(term => term.ids.includes(ending.id)).key,
     extinction_tier: ending.extinction_tier,
     definition_for_dated_years: datedWording[ending.id].description,
     definition_for_long_term: longTermWording[ending.id].description,

@@ -1643,4 +1643,16 @@ test.describe('p-terms', () => {
     await page.locator('.pterm[data-pterm="pZoo"] .pterm-futures button').click();
     await expect(page.locator('#state-7')).toBeInViewport();
   });
+
+  test('every place that names a future also names its p-term', async ({ page }) => {
+    await settle(page);
+    const phrases = ['part of pDoom', 'part of pDoom', 'part of pDoom', 'pJungle', 'pScatter', 'pMerge', 'pZoo', 'pCoexist', 'pControl', 'pFreeze', 'pUnplug'];
+    const tags = phrases.map(phrase => phrase.replace('part of ', ''));
+    await expect(page.locator('.state-card .state-card-pterm')).toHaveText(phrases);
+    await expect(page.locator('#consensus-legend .pterm-tag')).toHaveText(tags);
+    await expect(page.locator('#matrix .matrix-state .pterm-tag')).toHaveText(tags);
+    await expect(page.locator('#horizon-chart-legend .pterm-tag')).toHaveText(tags);
+    await page.locator('#state-7').click();
+    await expect(page.locator('#dialog-content .dialog-kicker')).toContainText('pZoo · ');
+  });
 });

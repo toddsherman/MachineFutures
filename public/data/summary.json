@@ -32,6 +32,17 @@
     {"key":"frozen","label":"Change is frozen or AI is given up","future_ids":[10,11]},
     {"key":"gone","label":"Humanity is gone or might perish","future_ids":[1,2,3,4,5]}
   ],
+  "p_terms": [
+    {"term":"pDoom","meaning":"Humanity is gone","future_ids":[1,2,3]},
+    {"term":"pJungle","meaning":"Many AIs compete and no one wins","future_ids":[4]},
+    {"term":"pScatter","meaning":"Different places end up with different outcomes","future_ids":[5]},
+    {"term":"pMerge","meaning":"Humans and AI become one","future_ids":[6]},
+    {"term":"pZoo","meaning":"AI runs things and humans survive without steering","future_ids":[7]},
+    {"term":"pCoexist","meaning":"Humans and AI share power and stay distinct","future_ids":[8]},
+    {"term":"pControl","meaning":"Humans stay in control of AI","future_ids":[9]},
+    {"term":"pFreeze","meaning":"Change is held in place for good","future_ids":[10]},
+    {"term":"pUnplug","meaning":"Powerful AI is deliberately given up","future_ids":[11]}
+  ],
   "futures": [
     {
       "id": 1,
@@ -136,47 +147,58 @@
   "all_labs": {
     "2030": {
       "points": {"1":1,"2":0.6,"3":2.2,"4":4,"5":1.1,"6":2,"7":7.8,"8":13.3,"9":63,"10":3.8,"11":1.2},
-      "group_points": {"control":63,"shared":15,"aicharge":8,"frozen":5,"gone":9}
+      "group_points": {"control":63,"shared":15,"aicharge":8,"frozen":5,"gone":9},
+      "p_terms": {"pDoom":3.9,"pJungle":4,"pScatter":1.1,"pMerge":2,"pZoo":7.8,"pCoexist":13.3,"pControl":63,"pFreeze":3.8,"pUnplug":1.2}
     },
     "2035": {
       "points": {"1":1.5,"2":1.3,"3":4.1,"4":6.5,"5":1.5,"6":3.6,"7":11.5,"8":15.7,"9":47.1,"10":5.8,"11":1.4},
-      "group_points": {"control":47,"shared":19,"aicharge":12,"frozen":7,"gone":15}
+      "group_points": {"control":47,"shared":19,"aicharge":12,"frozen":7,"gone":15},
+      "p_terms": {"pDoom":6.9,"pJungle":6.5,"pScatter":1.5,"pMerge":3.6,"pZoo":11.5,"pCoexist":15.7,"pControl":47.1,"pFreeze":5.8,"pUnplug":1.4}
     },
     "2040": {
       "points": {"1":1.7,"2":1.7,"3":5.2,"4":7.7,"5":1.8,"6":4.7,"7":13.6,"8":16,"9":39.5,"10":6.6,"11":1.5},
-      "group_points": {"control":39,"shared":21,"aicharge":14,"frozen":8,"gone":18}
+      "group_points": {"control":39,"shared":21,"aicharge":14,"frozen":8,"gone":18},
+      "p_terms": {"pDoom":8.7,"pJungle":7.7,"pScatter":1.8,"pMerge":4.7,"pZoo":13.6,"pCoexist":16.1,"pControl":39.5,"pFreeze":6.6,"pUnplug":1.5}
     },
     "2050": {
       "points": {"1":2.1,"2":2.2,"3":7.1,"4":8.9,"5":1.9,"6":6.4,"7":15.3,"8":15.2,"9":31.8,"10":7.2,"11":1.9},
-      "group_points": {"control":32,"shared":22,"aicharge":15,"frozen":9,"gone":22}
+      "group_points": {"control":32,"shared":22,"aicharge":15,"frozen":9,"gone":22},
+      "p_terms": {"pDoom":11.4,"pJungle":8.9,"pScatter":1.9,"pMerge":6.4,"pZoo":15.3,"pCoexist":15.2,"pControl":31.8,"pFreeze":7.2,"pUnplug":1.9}
     },
     "2060": {
       "points": {"1":2.7,"2":2.7,"3":8.4,"4":9.6,"5":2.2,"6":8.7,"7":16.2,"8":13.6,"9":26.8,"10":7.3,"11":1.8},
-      "group_points": {"control":27,"shared":22,"aicharge":16,"frozen":9,"gone":26}
+      "group_points": {"control":27,"shared":22,"aicharge":16,"frozen":9,"gone":26},
+      "p_terms": {"pDoom":13.8,"pJungle":9.6,"pScatter":2.2,"pMerge":8.7,"pZoo":16.2,"pCoexist":13.6,"pControl":26.8,"pFreeze":7.3,"pUnplug":1.8}
     },
     "2070": {
       "points": {"1":3.1,"2":3.2,"3":9.5,"4":10.3,"5":2.4,"6":10.4,"7":16.7,"8":12.4,"9":21.9,"10":7.8,"11":2.3},
-      "group_points": {"control":22,"shared":23,"aicharge":17,"frozen":10,"gone":28}
+      "group_points": {"control":22,"shared":23,"aicharge":17,"frozen":10,"gone":28},
+      "p_terms": {"pDoom":15.8,"pJungle":10.3,"pScatter":2.5,"pMerge":10.4,"pZoo":16.7,"pCoexist":12.4,"pControl":21.9,"pFreeze":7.8,"pUnplug":2.3}
     },
     "2080": {
       "points": {"1":3.3,"2":3.4,"3":10,"4":10.3,"5":2.7,"6":11.9,"7":17,"8":12,"9":19.2,"10":7.9,"11":2.3},
-      "group_points": {"control":19,"shared":24,"aicharge":17,"frozen":10,"gone":30}
+      "group_points": {"control":19,"shared":24,"aicharge":17,"frozen":10,"gone":30},
+      "p_terms": {"pDoom":16.7,"pJungle":10.3,"pScatter":2.7,"pMerge":11.8,"pZoo":17,"pCoexist":12,"pControl":19.2,"pFreeze":7.9,"pUnplug":2.3}
     },
     "2090": {
       "points": {"1":3.4,"2":3.7,"3":10.4,"4":10.6,"5":3.1,"6":12.7,"7":17,"8":11.5,"9":17.4,"10":8,"11":2.2},
-      "group_points": {"control":18,"shared":24,"aicharge":17,"frozen":10,"gone":31}
+      "group_points": {"control":18,"shared":24,"aicharge":17,"frozen":10,"gone":31},
+      "p_terms": {"pDoom":17.5,"pJungle":10.6,"pScatter":3.1,"pMerge":12.7,"pZoo":17.1,"pCoexist":11.5,"pControl":17.5,"pFreeze":8,"pUnplug":2.2}
     },
     "2100": {
       "points": {"1":3.3,"2":3.8,"3":10.5,"4":10.6,"5":3,"6":13.1,"7":16.4,"8":11.3,"9":17.6,"10":8.1,"11":2.3},
-      "group_points": {"control":18,"shared":24,"aicharge":17,"frozen":10,"gone":31}
+      "group_points": {"control":18,"shared":24,"aicharge":17,"frozen":10,"gone":31},
+      "p_terms": {"pDoom":17.6,"pJungle":10.6,"pScatter":3,"pMerge":13.1,"pZoo":16.5,"pCoexist":11.3,"pControl":17.6,"pFreeze":8.1,"pUnplug":2.3}
     },
     "2200": {
       "points": {"1":4.2,"2":4.9,"3":12.7,"4":10.8,"5":5.7,"6":17.3,"7":15.2,"8":8.5,"9":10.3,"10":8.2,"11":2.2},
-      "group_points": {"control":10,"shared":26,"aicharge":15,"frozen":11,"gone":38}
+      "group_points": {"control":10,"shared":26,"aicharge":15,"frozen":11,"gone":38},
+      "p_terms": {"pDoom":21.8,"pJungle":10.8,"pScatter":5.7,"pMerge":17.3,"pZoo":15.2,"pCoexist":8.5,"pControl":10.3,"pFreeze":8.2,"pUnplug":2.2}
     },
     "long-term": {
       "points": {"1":4.4,"2":6.1,"3":14.5,"4":10.5,"5":11.8,"6":16.7,"7":13.4,"8":6.9,"9":6.8,"10":6.7,"11":2.2},
-      "group_points": {"control":7,"shared":24,"aicharge":13,"frozen":9,"gone":47}
+      "group_points": {"control":7,"shared":24,"aicharge":13,"frozen":9,"gone":47},
+      "p_terms": {"pDoom":24.9,"pJungle":10.5,"pScatter":11.8,"pMerge":16.7,"pZoo":13.4,"pCoexist":6.9,"pControl":6.8,"pFreeze":6.7,"pUnplug":2.2}
     }
   },
   "models": [

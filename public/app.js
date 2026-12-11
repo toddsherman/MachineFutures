@@ -228,6 +228,11 @@
 
   const pDoomOf = runList => labBalancedShare(runList, state => state.extinction === 'gone');
 
+  // pDoom and its eight siblings, defined in data.js. Each term is the same
+  // lab-balanced share as pDoom, taken over the futures it names.
+  const pTerms = Array.isArray(payload.pTerms) ? payload.pTerms : [];
+  const pTermOf = (runList, term) => labBalancedShare(runList, state => term.ids.includes(state.id));
+
   const SVG_NS = 'http://www.w3.org/2000/svg';
   const horizonChartActive = new Set(baseStates.map(state => state.id));
   let horizonChartLayout = null;
@@ -1071,6 +1076,32 @@
     settlePdoom(panel, value);
   }
 
+  // Each figure is rounded on its own, the same way as pDoom above, so the
+  // pDoom cell always matches the large figure. The nine can therefore add
+  // up to a few tenths either side of 100.0. The bar under each figure is on
+  // a 0 to 100 scale and is split by the futures the term covers.
+  function renderPterms(entries) {
+    const panel = $('#pterms');
+    if (!panel) return;
+    // A data.js without terms (an older cached copy) leaves no empty heading.
+    panel.closest('.pterms-section').hidden = !pTerms.length;
+    if (!pTerms.length) return;
+    const byId = new Map(endingOrder().map(state => [state.id, state]));
+    const plural = (count, word) => `${count} ${word}${count === 1 ? '' : 's'}`;
+    const cells = pTerms.map(term => {
+      const included = term.ids.map(id => byId.get(id)).filter(Boolean);
+      const value = pTermOf(entries, term);
+      const segments = included.map(state => {
+        const share = labBalancedShare(entries, candidate => candidate.id === state.id);
+        return `<i style="--state:${state.color};width:${share.toFixed(2)}%"></i>`;
+      }).join('');
+      const futures = included.map(state =>
+        `<button type="button" style="--state:${state.color}" data-state-jump="${state.id}"><span>${state.id}</span>${esc(state.name)}</button>`).join('');
+      return `<li class="pterm" data-pterm="${esc(term.key)}"><h3 class="pterm-name">${esc(term.key)}</h3><strong class="pterm-value" aria-label="${value.toFixed(1)} percent">${aggregatePercent(value)}</strong><span class="pterm-track" aria-hidden="true">${segments}</span><p class="pterm-meaning">${esc(term.meaning)}</p><p class="pterm-futures">${futures}</p></li>`;
+    }).join('');
+    panel.innerHTML = `<p class="leader-unit" id="pterms-unit"><span>${esc(selectionLabel())} across ${plural(runsByLab(entries).length, 'lab')} (${plural(entries.length, 'model')})</span><span>&middot; ${esc(horizonMeta().label)}</span><span>&middot; each rounded on its own</span></p><ol class="pterms-grid">${cells}</ol>`;
+  }
+
   function renderEmptyDataset() {
     const horizon = horizonMeta();
     const heading = horizon.id === 'long-term'
@@ -1098,6 +1129,7 @@
     $('#pdoom').removeAttribute('data-pdoom-value');
     $('#pdoom').removeAttribute('data-rendered-horizon');
     $('#pdoom').innerHTML = `${pdoomTitleMarkup()}<p class="data-empty" id="pdoom-description" role="status">${esc(emptyMessage())}</p>`;
+    $('#pterms').innerHTML = `<p class="data-empty" role="status">${esc(emptyMessage())}</p>`;
   }
 
   function renderEndStates({ animate = false } = {}) {
@@ -1111,6 +1143,7 @@
     }
     renderLabToggle(entries);
     renderPdoom(scopedEntries(entries));
+    renderPterms(scopedEntries(entries));
 
     // The visible glyph is just the ending's number, so the name and the
     // current share go in an aria-label, refreshed per selection below.
@@ -1550,6 +1583,7 @@
       '.leader-unit', '.leader-timeline', '.leader-description', '.leader-method',
       '#pdoom-title', '.pdoom-name', '#pdoom-value', '#pdoom-unit',
       '#pdoom-description', '.pdoom-method',
+      '#pterms-title', '#pterms-note', '#pterms-unit', '.pterms-grid',
       '#end-forecast-title', '#forecast-note', '#end-forecast-toggle',
       '#consensus-bar', '#consensus-legend', '.doomer-key', '#horizon-chart-title',
       '#horizon-chart-legend', '#horizon-chart-svg', '.horizon-chart-caption',
@@ -1558,7 +1592,7 @@
 
     // Broad sections are fallbacks for whitespace between the smaller blocks.
     [
-      '.end-hero', '.end-leader-section', '.pdoom-section', '.end-intro',
+      '.end-hero', '.end-leader-section', '.pdoom-section', '.end-intro', '.pterms-section',
       '.states-section', '.matrix-section', '.model-mix', '.horizon-chart-section', '#method', '.site-footer'
     ].forEach(selector => add($(selector), () => $(selector), 2));
 

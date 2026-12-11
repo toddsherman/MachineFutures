@@ -61,6 +61,11 @@ test('an agent asking for the combined answer gets the headline figure', async (
   const answer = await page.evaluate(() => window.__tools.find(tool => tool.name === 'get_model_forecast').execute({ model: 'claude-fable-5-2', year: '2030' }));
   expect(answer.futures.reduce((total, future) => total + future.points, 0)).toBe(100);
   expect(answer.futures.every(future => future.reason.length > 0)).toBe(true);
+  // The nine p-terms cover every future once: a model's whole-number points
+  // add to exactly 100, and the combined tenths to 100 within rounding.
+  expect(combined.p_terms.map(term => term.term)).toEqual(['pDoom', 'pJungle', 'pScatter', 'pMerge', 'pZoo', 'pCoexist', 'pControl', 'pFreeze', 'pUnplug']);
+  expect(Math.abs(combined.p_terms.reduce((total, term) => total + term.points, 0) - 100)).toBeLessThan(.5);
+  expect(answer.p_terms.reduce((total, term) => total + term.points, 0)).toBe(100);
   expect(errors).toEqual([]);
 });
 

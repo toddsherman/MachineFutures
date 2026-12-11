@@ -1587,3 +1587,60 @@ test.describe('lab-balanced pDoom', () => {
     expect(result.filter).toBe('none');
   });
 });
+
+test.describe('p-terms', () => {
+  // Lab-balanced shares derived from the published records, independently of
+  // the UI helpers, for every horizon and for an optional single lab.
+  const expectedTerms = (page, lab = null) => page.evaluate(lab => Object.fromEntries(
+    Object.entries(window.MF_DATA.datasets).map(([horizon, dataset]) => {
+      const labs = new Map();
+      for (const run of Object.values(dataset.endStateRuns)) {
+        if (lab && run.provider !== lab) continue;
+        labs.set(run.provider, [...(labs.get(run.provider) || []), run]);
+      }
+      const share = ids => [...labs.values()].reduce((total, runs) =>
+        total + runs.reduce((sum, run) => sum + ids.reduce((part, id) => part + run.probabilities[id], 0), 0) / runs.length, 0) / labs.size;
+      return [horizon, window.MF_DATA.pTerms.map(term => `${share(term.ids).toFixed(1)}%`)];
+    })), lab);
+
+  test('cover every future once, sit under the forecast and follow every horizon', async ({ page }) => {
+    await settle(page, '/explore.html?horizon=long-term');
+    const terms = await page.evaluate(() => window.MF_DATA.pTerms);
+    expect(terms.map(term => term.key)).toEqual(['pDoom', 'pJungle', 'pScatter', 'pMerge', 'pZoo', 'pCoexist', 'pControl', 'pFreeze', 'pUnplug']);
+    expect(terms.flatMap(term => term.ids).sort((a, b) => a - b), 'every future belongs to exactly one term')
+      .toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]);
+
+    const order = await page.locator('.pterms-section').evaluate(section => ({
+      afterForecast: section.previousElementSibling?.matches('.end-intro'),
+      beforeEndings: section.nextElementSibling?.matches('.states-section')
+    }));
+    expect(order.afterForecast, 'the p-terms should follow the forecast bar').toBe(true);
+    expect(order.beforeEndings, 'the eleven endings should follow the p-terms').toBe(true);
+
+    const expected = await expectedTerms(page);
+    await expect(page.locator('.pterm-name')).toHaveText(terms.map(term => term.key));
+    await expect(page.locator('.pterm-value')).toHaveText(expected['long-term']);
+    await expect(page.locator('.pterm[data-pterm="pDoom"] .pterm-value'), 'the pDoom cell and the large pDoom figure disagree')
+      .toHaveText(await page.locator('#pdoom-value').textContent());
+
+    const toggle = page.getByRole('group', { name: 'Forecast horizon' });
+    for (const horizon of ['2030', '2100']) {
+      await toggle.getByRole('button', { name: horizon, exact: true }).click();
+      await expect(page.locator(`.horizon-button[data-horizon="${horizon}"]`)).toHaveAttribute('aria-pressed', 'true');
+      await expect(page.locator('.pterm-value'), `the p-terms did not update for ${horizon}`).toHaveText(expected[horizon]);
+    }
+  });
+
+  test('follow the selected lab', async ({ page }) => {
+    await settle(page, '/explore.html?horizon=2050&lab=Anthropic');
+    const expected = await expectedTerms(page, 'Anthropic');
+    await expect(page.locator('.pterm-value')).toHaveText(expected['2050']);
+    await expect(page.locator('#pterms-unit')).toContainText('Anthropic');
+  });
+
+  test('a future named in a p-term jumps to its card', async ({ page }) => {
+    await settle(page);
+    await page.locator('.pterm[data-pterm="pZoo"] .pterm-futures button').click();
+    await expect(page.locator('#state-7')).toBeInViewport();
+  });
+});

@@ -14,9 +14,23 @@ Before quoting a number:
 
 ## Data
 
-- [Summary](https://www.machinefutures.ai/data/summary.json): Start here. The combined answer for every year, the 11 futures and what they mean, the five plain groups the front page uses, and the list of models.
+- [Summary](https://www.machinefutures.ai/data/summary.json): Start here. The combined answer for every year, the 11 futures and what they mean, the five plain groups the front page uses, the nine p-terms, and the list of models.
 - [Every model, every year](https://www.machinefutures.ai/data/forecasts.json): How each model split its 100 points for each year. Numbers only.
 - [One model in full](https://www.machinefutures.ai/data/models/claude-fable-5-2.json): This one is Claude Fable 5.2. There is a file like it for every model at `/data/models/{id}.json`, with the ids listed in the summary. It adds the spread across the model's answers and the reason it gave for every number.
+
+## The p-terms
+
+pDoom and eight terms like it. Each is the combined points on the futures it names, and the nine cover all 11 futures once. The combined figure for every year is in the summary, under `all_labs`, as `p_terms`.
+
+- pDoom: Humanity is gone. Futures 1, 2, 3: Terminal Silence, The Inheritance, Bootloader.
+- pJungle: Many AIs compete and no one wins. Future 4: Machine Ecology.
+- pScatter: Different places end up with different outcomes. Future 5: The Diaspora.
+- pMerge: Humans and AI become one. Future 6: The Merger.
+- pZoo: AI runs things and humans survive without steering. Future 7: The Preserve.
+- pCoexist: Humans and AI share power and stay distinct. Future 8: Coexistence.
+- pControl: Humans stay in control of AI. Future 9: The Held Leash.
+- pFreeze: Change is held in place for good. Future 10: The Lock-in.
+- pUnplug: Powerful AI is deliberately given up. Future 11: The Renunciation.
 
 ## Pages
 

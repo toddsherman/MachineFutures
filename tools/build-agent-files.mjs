@@ -34,6 +34,11 @@ new Function('window', await read('public/front-data.js'))(scope);
 new Function('window', await read('public/front-copy.js'))(scope);
 const front = scope.FRONT;
 const copy = scope.FRONT_COPY(front);
+// The p-terms (pDoom and its siblings) are defined once, in public/data.js,
+// for the explorer and these files alike.
+const site = {};
+new Function('window', await read('public/data.js'))(site);
+const P_TERMS = site.MF_DATA.pTerms;
 
 const HORIZONS = front.horizons;
 const IDS = source.endings.map(ending => ending.id);
@@ -70,6 +75,16 @@ const howToRead = [
   `The years are ${dated.join(', ')} and "long-term". A dated year is a snapshot of how things stand at the end of that year. "long-term" is the lasting arrangement by the year 3000.`,
 ];
 
+// Every future must sit in exactly one term, or the terms stop adding to 100.
+const termIds = P_TERMS.flatMap(term => term.ids).sort((a, b) => a - b);
+if (JSON.stringify(termIds) !== JSON.stringify([...IDS].sort((a, b) => a - b))) {
+  throw new Error(`the p-terms in public/data.js must cover every future exactly once; they cover ${termIds.join(', ')}`);
+}
+// Summed from the unrounded combined figures and rounded once, the same way
+// the explorer rounds pDoom, so the page and these files give the same tenths.
+const termPoints = unrounded => Object.fromEntries(P_TERMS.map(term =>
+  [term.key, Number(term.ids.reduce((sum, id) => sum + unrounded[id], 0).toFixed(1))]));
+
 const groupOf = id => front.groups.find(group => group.ids.includes(id)).key;
 const groupPoints = values => Object.fromEntries(front.groups.map((group, index) => [group.key, values[index]]));
 const wording = horizon => Object.fromEntries(source.endings_by_horizon[horizon].map(ending => [ending.id, ending]));
@@ -98,6 +113,7 @@ const summary = {
     question: promptUrl(horizon),
   })),
   groups: front.groups.map(group => ({ key: group.key, label: group.label, future_ids: group.ids })),
+  p_terms: P_TERMS.map(term => ({ term: term.key, meaning: term.meaning, future_ids: term.ids })),
   futures: source.endings.map(ending => ({
     id: ending.id,
     name: ending.name,
@@ -108,10 +124,12 @@ const summary = {
     definition_for_long_term: longTermWording[ending.id].description,
   })),
   // Points of 100, keyed by future id. `points` are the site's published
-  // tenths; `group_points` are the whole numbers the front page shows.
+  // tenths; `group_points` are the whole numbers the front page shows;
+  // `p_terms` are the explorer's pDoom-style figures, each rounded on its own.
   all_labs: Object.fromEntries(HORIZONS.map(horizon => [horizon, {
     points: source.datasets[horizon].aggregate.probabilities,
     group_points: groupPoints(copy.allLabs(horizon)),
+    p_terms: termPoints(source.datasets[horizon].aggregate.unrounded_lab_balanced_probabilities),
   }])),
   models: models.map(model => ({
     id: model.id,
@@ -186,9 +204,15 @@ ${howToRead.map(line => `- ${line}`).join('\n')}
 
 ## Data
 
-- [Summary](${SITE}/data/summary.json): Start here. The combined answer for every year, the 11 futures and what they mean, the five plain groups the front page uses, and the list of models.
+- [Summary](${SITE}/data/summary.json): Start here. The combined answer for every year, the 11 futures and what they mean, the five plain groups the front page uses, the nine p-terms, and the list of models.
 - [Every model, every year](${SITE}/data/forecasts.json): How each model split its 100 points for each year. Numbers only.
 - [One model in full](${modelUrl(example.id)}): This one is ${example.name}. There is a file like it for every model at \`/data/models/{id}.json\`, with the ids listed in the summary. It adds the spread across the model's answers and the reason it gave for every number.
+
+## The p-terms
+
+pDoom and eight terms like it. Each is the combined points on the futures it names, and the nine cover all 11 futures once. The combined figure for every year is in the summary, under \`all_labs\`, as \`p_terms\`.
+
+${P_TERMS.map(term => `- ${term.key}: ${term.meaning}. ${term.ids.length === 1 ? 'Future' : 'Futures'} ${term.ids.join(', ')}: ${term.ids.map(id => source.endings.find(ending => ending.id === id).name).join(', ')}.`).join('\n')}
 
 ## Pages
 

@@ -36,6 +36,20 @@
     const allLabs = h => toHundred(groupVals(D.aggregates[h].p));
     const modelsFor = h => D.models.filter(m => m.h[h]);
     const modelVals = (model, h) => toHundred(groupVals(model.h[h].p));
+    // The p-terms (pDoom and its siblings) in the order of the five groups.
+    // Each group's whole number is split among its own terms, so a term never
+    // disagrees with its group and the nine still add to 100.
+    const termsByGroup = G.map(g => (D.pTerms || [])
+      .filter(term => g.ids.includes(term.ids[0]))
+      .sort((a, b) => g.ids.indexOf(a.ids[0]) - g.ids.indexOf(b.ids[0])));
+    const termVals = h => {
+      const p = D.aggregates[h].p;
+      const groups = allLabs(h);
+      return termsByGroup.flatMap((terms, gi) => {
+        const split = toHundred(terms.map(term => sum(term.ids.map(id => p[id - 1]))), groups[gi]);
+        return terms.map((term, i) => ({ ...term, value: split[i] }));
+      });
+    };
 
     // ---------- Headline ----------
     function leaders(h) {
@@ -174,7 +188,7 @@
 
     return {
       esc, sum, yearOf, forYear, toHundred, distance,
-      groupIndex, groupVals, allLabs, modelsFor, modelVals, leaders, ranking, labRows,
+      groupIndex, groupVals, allLabs, modelsFor, modelVals, termVals, leaders, ranking, labRows,
       kicker, headline, headlineText, dek, yearNote, metaDescription,
       timeTakeaway, wordsTakeaway, cardSay, allTakeaway, labsTakeaway, labsNote,
       futuresTakeaway, steadyTakeaway, steadyCaption, steadySay, footerNote

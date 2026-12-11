@@ -60,6 +60,11 @@ const GROUPS = [
   { key: 'gone', ids: [1, 2, 3, 4, 5], label: 'Humanity is gone or might perish', short: 'Gone or at risk', lead: 'humanity being gone or at risk of it', colorOf: 1 },
 ];
 const GONE = GROUPS.find(g => g.key === 'gone').ids;
+// The front page splits each group's points among its p-terms, so every term
+// has to sit inside one group.
+for (const term of site.MF_DATA.pTerms) {
+  if (!GROUPS.some(g => term.ids.every(id => g.ids.includes(id)))) throw new Error(`${term.key} spans more than one front-page group`);
+}
 
 // Display labels only. The prompts and their coined names are unchanged.
 const PLAIN = {
@@ -254,6 +259,7 @@ const out = {
   defaultHorizon: source.default_horizon,
   datasetDate: source.datasets[source.default_horizon].dataset_date,
   groups: GROUPS.map(({ colorOf, ...group }) => ({ ...group, color: stateColor[colorOf] })),
+  pTerms: site.MF_DATA.pTerms.map(({ key, ids, meaning }) => ({ key, ids, meaning, color: stateColor[ids[0]] })),
   futures,
   aggregates,
   quotes,
@@ -293,6 +299,7 @@ const blocks = {
       `,
   noscript: `
         <ul class="plain-list">${out.groups.map((g, i) => `<li><b>${values[i]}</b> ${attr(g.label)}</li>`).join('')}</ul>
+        <p class="caption">In p-terms: ${copy.termVals(h0).map(t => `${t.key} ${t.value}`).join(' · ')}.</p>
         <p class="caption">For ${h0}, of 100 points. The charts and the other years need JavaScript. Every number is also in the <a href="explore.html">full explorer</a>.</p>
         `,
 };

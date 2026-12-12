@@ -48,6 +48,26 @@ test('the answer names each group\u2019s p-terms and splits its points among the
   expect(errors).toEqual([]);
 });
 
+test('the chart over time draws the nine p-terms and labels the row\u2019s figures', async ({ page }) => {
+  const errors = await open(page);
+  const terms = ['pControl', 'pCoexist', 'pMerge', 'pZoo', 'pFreeze', 'pUnplug', 'pDoom', 'pJungle', 'pScatter'];
+  await expect(page.locator('#chart-legend span')).toHaveText(terms);
+  await expect(page.locator('#chart path.series')).toHaveCount(9);
+  expect(await page.locator('#chart path.series').evaluateAll(paths => paths.map(path => path.dataset.pterm))).toEqual(terms);
+  await expect(page.locator('#time-takeaway')).toContainText('pControl falls from');
+  for (const year of ['2030', 'long-term']) {
+    if (year !== '2030') await page.locator(`.horizon-button[data-year="${year}"]`).click();
+    const row = await page.locator('#pterm-cells .pterm-cell').evaluateAll(cells => cells.map(cell => `${cell.querySelector('b').textContent} ${cell.querySelector('.pterm-cell-val').textContent}`));
+    const labels = await page.locator('#chart .end-val').allTextContents();
+    expect([...labels].sort()).toEqual([...row].sort());
+    // The nudged labels never sit on top of each other.
+    const tops = (await page.locator('#chart .end-val').evaluateAll(nodes => nodes.map(n => n.getBoundingClientRect().top))).sort((a, b) => a - b);
+    for (let i = 1; i < tops.length; i += 1) expect(tops[i] - tops[i - 1]).toBeGreaterThanOrEqual(10);
+  }
+  expect(await fits(page)).toBe(true);
+  expect(errors).toEqual([]);
+});
+
 test('choosing a year moves the whole page and the link', async ({ page }) => {
   const errors = await open(page);
   await page.locator('.horizon-button[data-year="2100"]').click();

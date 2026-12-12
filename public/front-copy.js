@@ -85,16 +85,17 @@
     }
 
     // ---------- Over time ----------
+    // pControl against pDoom, in the whole points the chart labels show.
     function timeTakeaway() {
-      const ci = groupIndex('control'), gi = groupIndex('gone');
-      const control = H.map(h => groupVals(D.aggregates[h].p)[ci]);
-      const gone = H.map(h => groupVals(D.aggregates[h].p)[gi]);
-      const cross = control.findIndex((v, i) => gone[i] > v);
-      const whole = H.map(h => allLabs(h));
+      const pointsOf = key => H.map(h => termVals(h).find(term => term.key === key).value);
+      const control = pointsOf('pControl');
+      const doom = pointsOf('pDoom');
+      const cross = control.findIndex((v, i) => doom[i] > v);
       const last = H.length - 1;
+      const trend = `<b>pControl</b> falls from ${control[0]} points for ${forYear(H[0])} to ${control[last]} for ${forYear(H[last])}, and <b>pDoom</b> rises from ${doom[0]} to ${doom[last]}.`;
       return cross > 0
-        ? `Humans staying in control gets more points than humanity being gone or at risk in every year through <b>${yearOf(H[cross - 1])}</b>. From <b>${yearOf(H[cross])}</b> on it is the other way round: ${whole[cross][gi]} against ${whole[cross][ci]}. For ${forYear(H[last])} it is ${whole[last][gi]} against ${whole[last][ci]}.`
-        : `Humans staying in control goes from ${whole[0][ci]} points for ${forYear(H[0])} to ${whole[last][ci]} for ${forYear(H[last])}.`;
+        ? `${trend} pControl gets more points in every year through <b>${yearOf(H[cross - 1])}</b>. From <b>${yearOf(H[cross])}</b> on, pDoom gets more: ${doom[cross]} against ${control[cross]}.`
+        : trend;
     }
 
     // ---------- In their own words ----------

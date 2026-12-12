@@ -22,6 +22,32 @@ test('the front page states the answer and its five figures total 100', async ({
   expect(errors).toEqual([]);
 });
 
+test('the answer names each group\u2019s p-terms and splits its points among them', async ({ page }) => {
+  const errors = await open(page);
+  await expect(page.locator('#hero-rows .row-name small')).toHaveText([
+    'The Held Leash pControl',
+    'Coexistence pCoexist · The Merger pMerge',
+    'The Preserve pZoo',
+    'The Lock-in pFreeze · The Renunciation pUnplug',
+    'Terminal Silence · The Inheritance · Bootloader pDoom · Machine Ecology pJungle · The Diaspora pScatter',
+  ]);
+  const strip = page.locator('#pterm-strip');
+  await expect(strip).toBeVisible();
+  await expect(strip.locator('.pterm-cell b')).toHaveText(['pControl', 'pCoexist', 'pMerge', 'pZoo', 'pFreeze', 'pUnplug', 'pDoom', 'pJungle', 'pScatter']);
+  // Each group's figure is shared out among its own terms, at every year.
+  const groupsOfTerms = [[0], [1, 2], [3], [4, 5], [6, 7, 8]];
+  for (const year of ['2030', '2100', '3000']) {
+    if (year !== '2030') await page.locator(`.horizon-button[data-year="${year === '3000' ? 'long-term' : year}"]`).click();
+    const groups = (await page.locator('#hero-rows .row-val').allTextContents()).map(Number);
+    const terms = (await strip.locator('.pterm-cell-val').allTextContents()).map(Number);
+    expect(terms.every(Number.isInteger)).toBe(true);
+    expect(terms.reduce((total, value) => total + value, 0)).toBe(100);
+    expect(groupsOfTerms.map(ids => ids.reduce((total, i) => total + terms[i], 0))).toEqual(groups);
+  }
+  expect(await fits(page)).toBe(true);
+  expect(errors).toEqual([]);
+});
+
 test('choosing a year moves the whole page and the link', async ({ page }) => {
   const errors = await open(page);
   await page.locator('.horizon-button[data-year="2100"]').click();

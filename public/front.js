@@ -3,7 +3,7 @@
   // Sentences with numbers, and the arithmetic behind them, live in
   // front-copy.js so the build and the checks can read the same words.
   const C = window.FRONT_COPY(D);
-  const { esc, sum, yearOf, forYear, groupVals, allLabs, modelsFor } = C;
+  const { esc, sum, yearOf, forYear, groupVals, allLabs, modelsFor, termVals } = C;
   const H = D.horizons;
   const G = D.groups;
   const $ = selector => document.querySelector(selector);
@@ -84,6 +84,17 @@
   }
 
   // ---------- Hero and answer ----------
+  // A group's futures by name, each run of futures followed by its p-term:
+  // "Terminal Silence · The Inheritance · Bootloader pDoom · Machine Ecology pJungle".
+  function groupFutures(g) {
+    return g.ids.map((id, i) => {
+      const f = D.futures[id - 1];
+      const next = D.futures[g.ids[i + 1] - 1];
+      const tag = f.pTerm && f.pTerm !== next?.pTerm ? `&nbsp;<span class="row-pterm">${esc(f.pTerm)}</span>` : '';
+      return esc(f.name) + tag;
+    }).join(' · ');
+  }
+
   function buildHero() {
     $('#year-select').innerHTML = H.map(h => `<option value="${h}">${yearOf(h)}</option>`).join('');
     $('#year-toggle').innerHTML = H.map(h =>
@@ -94,7 +105,7 @@
       <details class="row" data-group="${g.key}" style="--c:${g.color}">
         <summary>
           <span class="sw"></span>
-          <span class="row-name"><b>${esc(g.label)}</b><small>${g.ids.map(id => esc(D.futures[id - 1].name)).join(' · ')}</small></span>
+          <span class="row-name"><b>${esc(g.label)}</b><small>${groupFutures(g)}</small></span>
           <span class="row-delta"></span>
           <span class="row-val"></span>
         </summary>
@@ -102,6 +113,13 @@
           <div class="inside-item" style="--c:${f.color}"><i></i><span>${id}. ${esc(f.plain)} <small>· ${esc(f.name)}${f.pTerm ? ` · ${esc(f.pTerm)}` : ''}</small></span><b data-future="${id}"></b></div>`; }).join('')}
         </div>
       </details>`).join('');
+    const terms = termVals(D.defaultHorizon);
+    $('#pterm-strip').hidden = !terms.length;
+    $('#pterm-cells').innerHTML = terms.map(t => `
+      <li class="pterm-cell" data-pterm="${esc(t.key)}" style="--c:${t.color}">
+        <span class="pterm-cell-head"><i></i><b>${esc(t.key)}</b><strong class="pterm-cell-val"></strong></span>
+        <small>${esc(t.meaning)}</small>
+      </li>`).join('');
     $('#footer-note').textContent = C.footerNote();
   }
 
@@ -133,6 +151,11 @@
       row.querySelector('.row-delta').textContent = h === D.defaultHorizon ? 'of 100 points'
         : change === 0 ? 'same as 2030' : `${change > 0 ? 'up' : 'down'} ${Math.abs(change)} from 2030`;
       row.querySelectorAll('[data-future]').forEach(cell => { cell.textContent = `${agg.p[Number(cell.dataset.future) - 1].toFixed(1)}%`; });
+    });
+
+    termVals(h).forEach(t => {
+      const cell = document.querySelector(`#pterm-cells [data-pterm="${t.key}"] .pterm-cell-val`);
+      if (cell) cell.textContent = t.value;
     });
   }
 

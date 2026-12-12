@@ -45,7 +45,7 @@ The files for AI agents are built after the front page. `tools/build-agent-files
 | [`tools/models.json`](tools/models.json) | Model roster, API ids, providers, and lifecycle status | Canonical configuration | No |
 | [`runs/`](runs/) | Raw samples, rationales, recorded failures, within-run sampling summaries, and integrity digests | Canonical forecast evidence; completed batches are preserved | No |
 | [`public/data.js`](public/data.js) | Taxonomy copy plus the generated forecast payload used by the browser | Mixed hand-authored/generated runtime file | Yes |
-| [`public/index.html`](public/index.html), `front.css`, `front.js` | The front page: the answer in five plain groups, one year control, the labs side by side, the models' reasoning, and a way into the explorer | Hand-authored; the text between the `BUILD` markers is generated | Yes |
+| [`public/index.html`](public/index.html), `front.css`, `front.js` | The front page: the answer in five plain groups and nine p-terms, one year control, the labs side by side, the models' reasoning, and a way into the explorer | Hand-authored; the text between the `BUILD` markers is generated | Yes |
 | [`public/front-copy.js`](public/front-copy.js) | Every front-page sentence that carries a number, written from the data | Hand-authored; shared by the page, the build, and the checks | Yes |
 | [`public/front-data.js`](public/front-data.js), `front-why.js` | Compact figures for the front page, and each model's reason for its top future, loaded on demand | Generated from `data/` and `public/data.js` | Yes |
 | [`public/share.png`](public/share.png) | The picture a link to the site unfurls with | Drawn by `npm run share:render` from `tools/share-card.mjs`; stamped with the figures it shows | Yes |

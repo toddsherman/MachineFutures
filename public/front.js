@@ -100,7 +100,7 @@
     $('#year-toggle').innerHTML = H.map(h =>
       `<button type="button" class="horizon-button" data-year="${h}" aria-pressed="false"><span>${yearOf(h)}</span></button>`).join('');
     $('#hero-bar').innerHTML = barMarkup(G.map(() => 20));
-    $('#chart-legend').innerHTML = G.map(g => `<span><i style="--c:${g.color}"></i>${esc(g.label)}</span>`).join('');
+    $('#chart-legend').innerHTML = termVals(D.defaultHorizon).map(t => `<span><i style="--c:${t.color}"></i>${esc(t.key)}</span>`).join('');
     $('#hero-rows').innerHTML = G.map(g => `
       <details class="row" data-group="${g.key}" style="--c:${g.color}">
         <summary>
@@ -201,13 +201,16 @@
     const plotW = width - margin.left - margin.right;
     const plotH = height - margin.top - margin.bottom;
     const inset = 12;
-    const series = G.map((g, gi) => ({ ...g, index: gi, points: H.map(h => groupVals(D.aggregates[h].p)[gi]) }));
+    // One line per p-term, in the order of the p-term row above the chart.
+    const series = termVals(D.defaultHorizon).map((t, index) => ({
+      ...t, index, points: H.map(h => sum(t.ids.map(id => D.aggregates[h].p[id - 1])))
+    }));
     const yMax = Math.ceil(Math.max(...series.flatMap(s => s.points)) * 1.04 / 10) * 10;
     const x = i => margin.left + inset + (i / (H.length - 1)) * (plotW - inset * 2);
     const y = v => margin.top + (1 - v / yMax) * plotH;
     const selected = H.indexOf(state.year);
 
-    const svg = node('svg', { viewBox: `0 0 ${width} ${height}`, role: 'img', 'aria-label': `Points given to each of the five groups, by year asked about. ${forYear(state.year)} is selected.` });
+    const svg = node('svg', { viewBox: `0 0 ${width} ${height}`, role: 'img', 'aria-label': `Points given to each of the nine p-terms, by year asked about. ${forYear(state.year)} is selected.` });
     svg.appendChild(node('rect', { class: 'frame', x: margin.left, y: margin.top, width: plotW, height: plotH }));
     for (let v = 0; v <= yMax; v += 10) {
       if (v > 0 && v < yMax) svg.appendChild(node('line', { class: 'grid', x1: margin.left, x2: width - margin.right, y1: y(v), y2: y(v) }));
@@ -221,21 +224,24 @@
 
     series.forEach(s => {
       const d = smoothPath(s.points.map((v, i) => [x(i), y(v)]));
-      svg.appendChild(node('path', { class: 'series', d, stroke: s.color }));
+      svg.appendChild(node('path', { class: 'series', d, stroke: s.color, 'data-pterm': s.key }));
       s.points.forEach((v, i) => svg.appendChild(node('circle', { cx: x(i), cy: y(v), r: i === selected ? 4.5 : 2, fill: s.color })));
     });
 
-    // Values at the selected year use the headline's rounding and are nudged apart.
-    const shownValues = allLabs(state.year);
+    // Values at the selected year are the p-term row's whole points, named and
+    // nudged apart so that nine labels never overlap.
+    const shownValues = termVals(state.year).map(t => t.value);
     const side = selected > H.length - 4 ? -1 : 1;
     const labels = series.map(s => ({ s, at: y(s.points[selected]) })).sort((a, b) => a.at - b.at);
     for (let i = 1; i < labels.length; i += 1) labels[i].at = Math.max(labels[i].at, labels[i - 1].at + 14);
     const overflow = labels.at(-1).at - (margin.top + plotH - 4);
-    if (overflow > 0) labels.forEach(label => { label.at -= overflow; });
+    // Only the lowest label is pulled back inside; the pass below lifts just the
+    // labels it would then crowd, so a label far above keeps its own height.
+    if (overflow > 0) labels.at(-1).at -= overflow;
     for (let i = labels.length - 2; i >= 0; i -= 1) labels[i].at = Math.min(labels[i].at, labels[i + 1].at - 14);
     labels.forEach(({ s, at }) => svg.appendChild(node('text', {
       class: 'end-val', x: x(selected) + side * 10, y: at + 4, 'text-anchor': side > 0 ? 'start' : 'end', fill: '#11120f'
-    }, shownValues[s.index])));
+    }, `${s.key} ${shownValues[s.index]}`)));
 
     const step = (plotW - inset * 2) / (H.length - 1);
     H.forEach((h, i) => {

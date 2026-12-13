@@ -54,11 +54,9 @@
     const byFuture = (points, extra = () => ({})) => summary.futures.map(future => ({
       id: future.id, name: future.name, plain_name: future.plain_name, p_term: future.p_term, points: points[future.id], ...extra(future.id)
     }));
-    // pDoom and its siblings. The combined figures come precomputed in the
-    // summary; a single model's are plain sums of its whole-number points.
+    // pDoom and its siblings, as the summary and each model's file give them.
     const pTerms = summary.p_terms || [];
     const byTerm = termPoints => pTerms.map(term => ({ term: term.term, meaning: term.meaning, points: termPoints[term.term], future_ids: term.future_ids }));
-    const sumTerms = points => Object.fromEntries(pTerms.map(term => [term.term, term.future_ids.reduce((sum, id) => sum + points[id], 0)]));
     const caveat = summary.how_to_read[0];
 
     const tools = [
@@ -125,7 +123,7 @@
             year,
             times_asked: answer.times_asked,
             groups: byGroup(answer.group_points),
-            p_terms: byTerm(sumTerms(answer.points)),
+            p_terms: byTerm(answer.p_terms),
             futures: byFuture(answer.points, id => ({
               lowest_answer: answer.lowest_and_highest_answer[id][0],
               highest_answer: answer.lowest_and_highest_answer[id][1],

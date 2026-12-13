@@ -184,6 +184,8 @@ const detail = model => ({
       times_asked: answer.samples,
       points: answer.probabilities,
       group_points: groupPoints(copy.modelVals(model, horizon)),
+      // A model's points are whole numbers, so its p-terms are exact sums.
+      p_terms: termPoints(answer.probabilities),
       lowest_and_highest_answer: answer.samples_range,
       middle_half_of_answers: answer.middle_half,
       reasons: answer.rationales,
@@ -207,11 +209,11 @@ ${howToRead.map(line => `- ${line}`).join('\n')}
 
 - [Summary](${SITE}/data/summary.json): Start here. The combined answer for every year, the 11 futures and what they mean, the five plain groups the front page uses, the nine p-terms, and the list of models.
 - [Every model, every year](${SITE}/data/forecasts.json): How each model split its 100 points for each year. Numbers only.
-- [One model in full](${modelUrl(example.id)}): This one is ${example.name}. There is a file like it for every model at \`/data/models/{id}.json\`, with the ids listed in the summary. It adds the spread across the model's answers and the reason it gave for every number.
+- [One model in full](${modelUrl(example.id)}): This one is ${example.name}. There is a file like it for every model at \`/data/models/{id}.json\`, with the ids listed in the summary. It adds the model's own p-terms, the spread across its answers and the reason it gave for every number.
 
 ## The p-terms
 
-pDoom and eight terms like it. Each is the combined points on the futures it names, and the nine cover all 11 futures once. The combined figure for every year is in the summary, under \`all_labs\`, as \`p_terms\`.
+pDoom and eight terms like it. Each is the combined points on the futures it names, and the nine cover all 11 futures once. The combined figure for every year is in the summary, under \`all_labs\`, as \`p_terms\`. Each model's own are in its file, under each year, as \`p_terms\`.
 
 ${P_TERMS.map(term => `- ${term.key}: ${term.meaning}. ${term.ids.length === 1 ? 'Future' : 'Futures'} ${term.ids.join(', ')}: ${term.ids.map(id => source.endings.find(ending => ending.id === id).name).join(', ')}.`).join('\n')}
 

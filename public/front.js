@@ -3,7 +3,7 @@
   // Sentences with numbers, and the arithmetic behind them, live in
   // front-copy.js so the build and the checks can read the same words.
   const C = window.FRONT_COPY(D);
-  const { esc, sum, yearOf, forYear, groupVals, allLabs, modelsFor, termVals } = C;
+  const { esc, sum, yearOf, forYear, groupVals, allLabs, modelsFor, TERMS, termVals } = C;
   const H = D.horizons;
   const G = D.groups;
   const $ = selector => document.querySelector(selector);
@@ -45,11 +45,16 @@
       : `${yearOf(state.year)}: what AI models say about the future of AI · Machine Futures`;
   }
 
-  // A segment shows its number only when there is room for it.
-  const barMarkup = values => G.map((g, i) =>
-    `<i style="--c:${g.color};width:${values[i]}%">${values[i] >= 5 ? `<span>${values[i]}</span>` : ''}</i>`).join('');
-  const barLabel = values => G.map((g, i) => `${g.label} ${values[i]}`).join(', ');
-  const slimBar = values => `<div class="stacked-bar slim" role="img" aria-label="${esc(barLabel(values))}">${barMarkup(values)}</div>`;
+  // A segment shows its number only when there is room for it. A bar is split
+  // into the five groups unless it is given the nine p-terms instead.
+  const TERM_PARTS = TERMS.map(term => ({ label: term.key, color: term.color }));
+  const barMarkup = (values, parts = G) => parts.map((part, i) =>
+    `<i style="--c:${part.color};width:${values[i]}%">${values[i] >= 5 ? `<span>${values[i]}</span>` : ''}</i>`).join('');
+  const barLabel = (values, parts = G) => parts.map((part, i) => `${part.label} ${values[i]}`).join(', ');
+  const slimBar = (values, parts = G) => `<div class="stacked-bar slim" role="img" aria-label="${esc(barLabel(values, parts))}">${barMarkup(values, parts)}</div>`;
+  // The p-term buttons carry their colour, so they double as the bars' key.
+  const termButtons = attribute => TERMS.map((term, i) =>
+    `<button type="button" ${attribute}="${i}" aria-pressed="false" title="${esc(term.meaning)}"><i style="--c:${term.color}" aria-hidden="true"></i>${esc(term.key)}</button>`).join('');
 
   // The site's two extinction marks: a skull for "gone", a warning for "might perish".
   const MARK = {
@@ -330,14 +335,13 @@
 
   // ---------- Every AI, side by side ----------
   function buildRanks() {
-    $('#sort-toggle').innerHTML = G.map((g, i) =>
-      `<button type="button" data-sort="${i}" aria-pressed="false">${esc(g.short)}</button>`).join('');
+    $('#sort-toggle').innerHTML = termButtons('data-sort');
   }
 
   function renderRanks() {
     const h = state.year;
     const by = state.sort;
-    const everyone = allLabs(h);
+    const everyone = termVals(h).map(term => term.value);
     const rows = C.ranking(h, by);
     document.querySelectorAll('#sort-toggle button').forEach(button => button.setAttribute('aria-pressed', String(Number(button.dataset.sort) === by)));
     $('#all-takeaway').innerHTML = C.allTakeaway(h, by);
@@ -347,13 +351,13 @@
     const rowMarkup = (name, sub, values, attributes, cls = '') => `
       <button type="button" class="rank-row ${cls}" ${attributes}>
         <span class="rank-label"><b>${esc(name)}</b><small>${esc(sub)}</small></span>
-        ${slimBar(values)}
+        ${slimBar(values, TERM_PARTS)}
         <span class="rank-total">${values[by]}%</span>
       </button>`;
     $('#ranks').innerHTML =
-      `<div class="rank-row is-all"><span class="rank-label"><b>All labs</b><small>Each lab counted once</small></span>${slimBar(everyone)}<span class="rank-total">${everyone[by]}%</span></div>`
+      `<div class="rank-row is-all"><span class="rank-label"><b>All labs</b><small>Each lab counted once</small></span>${slimBar(everyone, TERM_PARTS)}<span class="rank-total">${everyone[by]}%</span></div>`
       + visible.map(row => rowMarkup(row.model.name, row.model.lab, row.values,
-        `data-open-model="${esc(row.model.id)}" aria-label="${esc(row.model.name)}: ${row.values[by]} of 100 on ${esc(G[by].label)}. Open its answer."`,
+        `data-open-model="${esc(row.model.id)}" aria-label="${esc(row.model.name)}: ${row.values[by]} of 100 on ${esc(TERMS[by].key)}. Open its answer."`,
         row.model.id === state.model ? 'is-picked' : '')).join('');
     const more = $('#ranks-more');
     more.hidden = rows.length <= RANKS_SHOWN;
@@ -386,28 +390,27 @@
 
   // ---------- Lab by lab ----------
   function buildLabs() {
-    $('#labs-toggle').innerHTML = G.map((g, i) =>
-      `<button type="button" data-labs-by="${i}" aria-pressed="false">${esc(g.short)}</button>`).join('');
+    $('#labs-toggle').innerHTML = termButtons('data-labs-by');
   }
 
   function renderLabs() {
     const h = state.year;
     const by = state.labsBy;
     const rows = C.labRows(h);
-    const everyone = allLabs(h)[by];
-    // The axis stretches to the highest answer, so groups that get few points
+    const everyone = termVals(h)[by].value;
+    // The axis stretches to the highest answer, so terms that get few points
     // are not squeezed into the left edge.
     const highest = Math.max(everyone, ...rows.flatMap(row => row.models.map(entry => entry.values[by])));
     const scale = Math.max(20, Math.ceil(highest / 20) * 20);
     const at = value => `${(value / scale * 100).toFixed(1)}%`;
     document.querySelectorAll('#labs-toggle button').forEach(button => button.setAttribute('aria-pressed', String(Number(button.dataset.labsBy) === by)));
     $('#labs-takeaway').innerHTML = C.labsTakeaway(h, by);
-    $('#labs').style.setProperty('--c', G[by].color);
+    $('#labs').style.setProperty('--c', TERMS[by].color);
     $('#lab-rows').innerHTML = rows.map(row => {
       const values = row.models.map(entry => entry.values[by]);
       const count = `${row.models.length} model${row.models.length === 1 ? '' : 's'}`;
       return `
-        <div class="lab-row" role="img" aria-label="${esc(row.lab)}: an average of ${row.values[by]} of 100 points on ${esc(G[by].label)} for ${esc(forYear(h))}. ${count}, from ${Math.min(...values)} to ${Math.max(...values)}.">
+        <div class="lab-row" role="img" aria-label="${esc(row.lab)}: an average of ${row.values[by]} of 100 points on ${esc(TERMS[by].key)} for ${esc(forYear(h))}. ${count}, from ${Math.min(...values)} to ${Math.max(...values)}.">
           <span class="rank-label"><b>${esc(row.lab)}</b><small>${esc(PRODUCT[row.lab] || row.lab)} \u00b7 ${count}</small></span>
           <span class="lab-track">
             <i class="lab-all" style="left:${at(everyone)}"></i>

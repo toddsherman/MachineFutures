@@ -42,14 +42,22 @@
     const termsByGroup = G.map(g => (D.pTerms || [])
       .filter(term => g.ids.includes(term.ids[0]))
       .sort((a, b) => g.ids.indexOf(a.ids[0]) - g.ids.indexOf(b.ids[0])));
-    const termVals = h => {
-      const p = D.aggregates[h].p;
-      const groups = allLabs(h);
-      return termsByGroup.flatMap((terms, gi) => {
-        const split = toHundred(terms.map(term => sum(term.ids.map(id => p[id - 1]))), groups[gi]);
-        return terms.map((term, i) => ({ ...term, value: split[i] }));
-      });
+    const TERMS = termsByGroup.flat();
+    // Any split of 100 points across the eleven futures, as nine whole p-term
+    // figures in TERMS order.
+    const termSplit = p => {
+      const groups = toHundred(groupVals(p));
+      return termsByGroup.flatMap((terms, gi) => toHundred(terms.map(term => sum(term.ids.map(id => p[id - 1]))), groups[gi]));
     };
+    const termVals = h => {
+      const split = termSplit(D.aggregates[h].p);
+      return TERMS.map((term, i) => ({ ...term, value: split[i] }));
+    };
+    const modelTerms = (model, h) => termSplit(model.h[h].p);
+    // "Humans stay in control of AI" reads as "humans stay in control of AI"
+    // mid-sentence, but "AI runs things" keeps its capitals.
+    const meaningOf = term => term.meaning.replace(/^[A-Z](?=[a-z])/, c => c.toLowerCase());
+    const termName = by => `<b>${esc(TERMS[by].key)}</b> (${esc(meaningOf(TERMS[by]))})`;
 
     // ---------- Headline ----------
     function leaders(h) {
@@ -113,37 +121,40 @@
     }
 
     // ---------- Every AI, side by side ----------
+    // Models ranked by one p-term; `by` is its place in TERMS.
     function ranking(h, by) {
       return modelsFor(h)
-        .map(model => ({ model, values: modelVals(model, h) }))
+        .map(model => ({ model, values: modelTerms(model, h) }))
         .sort((a, b) => b.values[by] - a.values[by] || a.model.name.localeCompare(b.model.name));
     }
     function allTakeaway(h, by) {
       const rows = ranking(h, by);
       const high = rows[0], low = rows.at(-1);
-      return `For ${esc(forYear(h))}, points on ${esc(G[by].lead)} run from <b>${low.values[by]}</b> (${esc(low.model.name)}) to <b>${high.values[by]}</b> (${esc(high.model.name)}). All labs together: <b>${allLabs(h)[by]}</b>. Select a model to open its answer.`;
+      return `For ${esc(forYear(h))}, points on ${termName(by)} run from <b>${low.values[by]}</b> (${esc(low.model.name)}) to <b>${high.values[by]}</b> (${esc(high.model.name)}). All labs together: <b>${termVals(h)[by].value}</b>. Select a model to open its answer.`;
     }
 
     // ---------- Lab by lab ----------
     // A lab's figure is the average of its models, the same first step the
-    // all-labs figure takes before weighting every lab equally.
+    // all-labs figure takes before weighting every lab equally. `mean` holds
+    // the unrounded p-terms and `values` the whole points the page shows.
     function labRows(h) {
       return D.labs.map(lab => {
         const models = modelsFor(h).filter(model => model.lab === lab);
         if (!models.length) return null;
-        const mean = G.map((_, gi) => sum(models.map(model => groupVals(model.h[h].p)[gi])) / models.length);
-        return { lab, mean, values: toHundred(mean), models: models.map(model => ({ model, values: modelVals(model, h) })) };
+        const p = D.futures.map((_, i) => sum(models.map(model => model.h[h].p[i])) / models.length);
+        const mean = TERMS.map(term => sum(term.ids.map(id => p[id - 1])));
+        return { lab, mean, values: termSplit(p), models: models.map(model => ({ model, values: modelTerms(model, h) })) };
       }).filter(Boolean);
     }
     function labsTakeaway(h, by) {
       const rows = labRows(h);
       const ranked = [...rows].sort((a, b) => b.mean[by] - a.mean[by]);
       const high = ranked[0], low = ranked.at(-1);
-      const everyone = allLabs(h)[by];
+      const everyone = termVals(h)[by].value;
       if (high.values[by] === low.values[by]) {
-        return `For ${esc(forYear(h))}, every lab’s models average <b>${high.values[by]}</b> of 100 points on ${esc(G[by].lead)}.`;
+        return `For ${esc(forYear(h))}, every lab’s models average <b>${high.values[by]}</b> of 100 points on ${termName(by)}.`;
       }
-      return `For ${esc(forYear(h))}, ${esc(high.lab)}’s models put the most on ${esc(G[by].lead)}, an average of <b>${high.values[by]}</b> of 100 points. ${esc(low.lab)}’s put the least, <b>${low.values[by]}</b>. All labs together: <b>${everyone}</b>.`;
+      return `For ${esc(forYear(h))}, ${esc(high.lab)}’s models put the most on ${termName(by)}, an average of <b>${high.values[by]}</b> of 100 points. ${esc(low.lab)}’s put the least, <b>${low.values[by]}</b>. All labs together: <b>${everyone}</b>.`;
     }
     function labsNote(h) {
       const rows = labRows(h);
@@ -189,7 +200,7 @@
 
     return {
       esc, sum, yearOf, forYear, toHundred, distance,
-      groupIndex, groupVals, allLabs, modelsFor, modelVals, termVals, leaders, ranking, labRows,
+      groupIndex, groupVals, allLabs, modelsFor, modelVals, TERMS, termSplit, termVals, modelTerms, leaders, ranking, labRows,
       kicker, headline, headlineText, dek, yearNote, metaDescription,
       timeTakeaway, wordsTakeaway, cardSay, allTakeaway, labsTakeaway, labsNote,
       futuresTakeaway, steadyTakeaway, steadyCaption, steadySay, footerNote

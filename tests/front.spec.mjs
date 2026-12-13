@@ -125,14 +125,38 @@ test('a model\u2019s reason is fetched when its answer opens, and the explorer d
   expect(errors).toEqual([]);
 });
 
-test('lab by lab shows every lab and follows the group that is chosen', async ({ page }) => {
+test('every AI side by side ranks the models by the p-term that is chosen', async ({ page }) => {
+  const errors = await open(page);
+  const terms = ['pControl', 'pCoexist', 'pMerge', 'pZoo', 'pFreeze', 'pUnplug', 'pDoom', 'pJungle', 'pScatter'];
+  await expect(page.locator('#sort-toggle button')).toHaveText(terms);
+  await expect(page.locator('#sort-toggle [data-sort="0"]')).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('#all-takeaway')).toContainText('pControl (humans stay in control of AI)');
+  // Every bar is split into the nine terms, and the all-labs row is the answer's p-term row.
+  await expect(page.locator('#ranks .rank-row.is-all .stacked-bar > i')).toHaveCount(9);
+  const row = (await page.locator('#pterm-cells .pterm-cell-val').allTextContents()).map(Number);
+  const widths = await page.locator('#ranks .rank-row.is-all .stacked-bar > i').evaluateAll(parts => parts.map(part => parseFloat(part.style.width)));
+  expect(widths).toEqual(row);
+  await page.locator('#sort-toggle [data-sort="6"]').click();
+  await expect(page.locator('#sort-toggle [data-sort="6"]')).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('#all-takeaway')).toContainText('pDoom (humanity is gone)');
+  await expect(page.locator('#ranks .rank-row.is-all .rank-total')).toHaveText(`${row[6]}%`);
+  const totals = (await page.locator('#ranks button.rank-row .rank-total').allTextContents()).map(value => parseInt(value, 10));
+  expect(totals.every((value, i) => i === 0 || totals[i - 1] >= value)).toBe(true);
+  expect(await fits(page)).toBe(true);
+  expect(errors).toEqual([]);
+});
+
+test('lab by lab shows every lab and follows the p-term that is chosen', async ({ page }) => {
   const errors = await open(page);
   const labs = await page.evaluate(() => window.FRONT.labs.length);
   await expect(page.locator('#lab-rows .lab-row:not(.lab-axis)')).toHaveCount(labs);
-  await expect(page.locator('#labs-takeaway')).toContainText('humans staying in control');
-  await page.locator('#labs-toggle [data-labs-by="4"]').click();
-  await expect(page.locator('#labs-toggle [data-labs-by="4"]')).toHaveAttribute('aria-pressed', 'true');
-  await expect(page.locator('#labs-takeaway')).toContainText('humanity being gone or at risk of it');
+  await expect(page.locator('#labs-toggle button')).toHaveCount(9);
+  await expect(page.locator('#labs-takeaway')).toContainText('pControl (humans stay in control of AI)');
+  await page.locator('#labs-toggle [data-labs-by="6"]').click();
+  await expect(page.locator('#labs-toggle [data-labs-by="6"]')).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('#labs-takeaway')).toContainText('pDoom (humanity is gone)');
+  const doom = await page.locator('#pterm-cells .pterm-cell-val').nth(6).textContent();
+  await expect(page.locator('#labs-key')).toContainText(`All labs together: ${doom}`);
   // Every dot and average sits on its own track, whatever the scale.
   const inside = await page.evaluate(() => [...document.querySelectorAll('#lab-rows .lab-dot, #lab-rows .lab-avg')].every(mark => {
     const track = mark.parentElement.getBoundingClientRect();

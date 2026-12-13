@@ -110,9 +110,9 @@ test('every sentence renders for every year and every choice, with no holes', ()
     for (const name of ['kicker', 'headline', 'headlineText', 'dek', 'yearNote', 'metaDescription', 'wordsTakeaway', 'futuresTakeaway', 'labsNote']) {
       check(`${name} ${h}`, copy[name](h));
     }
-    front.groups.forEach((group, by) => {
-      check(`allTakeaway ${h} ${group.key}`, copy.allTakeaway(h, by));
-      check(`labsTakeaway ${h} ${group.key}`, copy.labsTakeaway(h, by));
+    copy.TERMS.forEach((term, by) => {
+      check(`allTakeaway ${h} ${term.key}`, copy.allTakeaway(h, by));
+      check(`labsTakeaway ${h} ${term.key}`, copy.labsTakeaway(h, by));
     });
     for (const model of copy.modelsFor(h)) check(`cardSay ${model.id} ${h}`, copy.cardSay(model, h));
   }
@@ -199,7 +199,9 @@ test('every quote in a disagreement card is word for word, with its real number'
 
 // ---------- Lab by lab ----------
 
-test('a lab’s figure is the plain average of its models', () => {
+test('a lab’s p-terms are the plain average of its models', () => {
+  const terms = copy.TERMS;
+  assert.deepEqual(terms.map(term => term.key), ['pControl', 'pCoexist', 'pMerge', 'pZoo', 'pFreeze', 'pUnplug', 'pDoom', 'pJungle', 'pScatter']);
   for (const h of front.horizons) {
     const published = exported.datasets[h];
     const rows = copy.labRows(h);
@@ -207,20 +209,29 @@ test('a lab’s figure is the plain average of its models', () => {
     for (const row of rows) {
       const members = published.models.filter(model => model.provider === row.lab);
       assert.equal(row.models.length, members.length);
-      front.groups.forEach((group, by) => {
-        const average = sum(members.map(model => sum(group.ids.map(id => Number(model.probabilities[id]))))) / members.length;
+      terms.forEach((term, by) => {
+        const average = sum(members.map(model => sum(term.ids.map(id => Number(model.probabilities[id]))))) / members.length;
         assert.ok(Math.abs(row.mean[by] - average) < 1e-9);
-        assert.ok(Math.abs(row.values[by] - average) < 1, `${h} ${row.lab} ${group.key}`);
+        // Whole points: each group is rounded first, then split among its terms.
+        assert.ok(Math.abs(row.values[by] - average) < 2, `${h} ${row.lab} ${term.key}`);
       });
       assert.equal(sum(row.values), 100);
+      // A model's points are whole, so its p-terms are exact sums.
+      for (const { model, values } of row.models) {
+        const answer = published.models.find(candidate => candidate.api_model_id === model.id);
+        assert.deepEqual(values, terms.map(term => sum(term.ids.map(id => Number(answer.probabilities[id])))), `${h} ${model.id}`);
+      }
     }
-    front.groups.forEach((group, by) => {
+    terms.forEach((term, by) => {
       const ranked = [...rows].sort((a, b) => b.mean[by] - a.mean[by]);
       const said = text(copy.labsTakeaway(h, by));
+      assert.ok(said.includes(`${term.key} (`), `${h} ${term.key}: ${said}`);
       if (ranked[0].values[by] !== ranked.at(-1).values[by]) {
-        assert.ok(said.includes(`${ranked[0].lab}’s models put the most`), `${h} ${group.key}: ${said}`);
-        assert.ok(said.includes(`${ranked.at(-1).lab}’s put the least`), `${h} ${group.key}: ${said}`);
+        assert.ok(said.includes(`${ranked[0].lab}’s models put the most`), `${h} ${term.key}: ${said}`);
+        assert.ok(said.includes(`${ranked.at(-1).lab}’s put the least`), `${h} ${term.key}: ${said}`);
       }
+      const ranks = copy.ranking(h, by);
+      assert.ok(ranks.every((row, i) => i === 0 || ranks[i - 1].values[by] >= row.values[by]), `${h} ${term.key}: models in order`);
     });
   }
 });

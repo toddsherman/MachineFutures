@@ -93,6 +93,10 @@ test('every model file repeats the export word for word and number for number', 
       for (const group of summary.groups) {
         assert.equal(answer.group_points[group.key], sum(group.future_ids.map(id => published.probabilities[id])), `${where} ${group.key}`);
       }
+      assert.deepEqual(Object.keys(answer.p_terms), summary.p_terms.map(term => term.term), where);
+      for (const term of summary.p_terms) {
+        assert.equal(answer.p_terms[term.term], sum(term.future_ids.map(id => published.probabilities[id])), `${where} ${term.term}`);
+      }
       assert.deepEqual(answer.lowest_and_highest_answer, published.samples_range, where);
       assert.deepEqual(answer.middle_half_of_answers, published.middle_half, where);
       assert.deepEqual(answer.reasons, published.rationales, `${where}: reasons are verbatim`);

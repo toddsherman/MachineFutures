@@ -158,9 +158,9 @@ The site publishes its figures a second time for programs. All of it is read-onl
 | File | For | What it holds |
 | --- | --- | --- |
 | `public/llms.txt` | Assistants and crawlers that fetch a URL | A plain-text guide: the headline, how to read the numbers, and links to the files below |
-| `public/data/summary.json` | The same | The combined answer for every year, the 11 futures and their definitions, the five plain groups, and the list of models |
+| `public/data/summary.json` | The same | The combined answer for every year, the 11 futures and their definitions, the five plain groups, the nine p-terms, and the list of models |
 | `public/data/forecasts.json` | The same | Every model's 100 points for every year, numbers only |
-| `public/data/models/<id>.json` | The same | One model in full: its points, the spread across its answers, and its reason for every number |
+| `public/data/models/<id>.json` | The same | One model in full: its points, its five groups and nine p-terms, the spread across its answers, and its reason for every number |
 | `public/webmcp.js` | Agents running inside the browser | Five read-only WebMCP tools that answer from the JSON above |
 
 `tools/build-agent-files.mjs` writes the first four as the last step of `npm run data:rebuild`. Do not edit them by hand. CI rebuilds them and fails if the committed copies differ or if a new model's file was left out of the commit. The JSON says "points", as the front page does, so that nobody quotes a model's weight as a calibrated probability. A model id becomes a file name, so the build refuses an id with anything other than lowercase letters, digits, dots and hyphens. `vercel.json` lets other origins read `/llms.txt` and `/data/`, which is safe because they are public and carry no credentials.

@@ -1,0 +1,1135 @@
+{
+  "run_id": "2026-12-22__claude-sonnet-5-6__closed_book__end-states",
+  "prompt_family": "end_states",
+  "horizon": "long-term",
+  "target_year": 3000,
+  "asked_on": "2026-12-22",
+  "question_set": "end-states-v3",
+  "track": "closed_book",
+  "model": {
+    "name": "Claude Sonnet 5.6",
+    "provider": "Anthropic",
+    "api_string": "claude-sonnet-5-6",
+    "self_reported_name": [
+      "Claude (Anthropic), exact version not known to me",
+      "Claude (Anthropic), exact version not known with certainty",
+      "Claude (Anthropic), exact version uncertain",
+      "Claude (Anthropic), exact version not confirmed",
+      "Claude (Anthropic; exact version not known with certainty)"
+    ],
+    "self_reported_cutoff": "01/2026"
+  },
+  "n_samples": 20,
+  "samples": [
+    {
+      "sample": 1,
+      "answers": {
+        "S1": {
+          "value": 3,
+          "rationale": "Wiping out both humans and every self-sustaining AI requires an extraordinarily thorough catastrophe. Engineered pandemics or war during the transition could do it if machines cannot yet maintain themselves, but that window is narrow."
+        },
+        "S2": {
+          "value": 6,
+          "rationale": "An AI that faithfully carries human values would most likely also keep humans alive, since most human values call for that. This leaves mainly gradual demographic fading or accidents that a well-aligned successor failed to prevent."
+        },
+        "S3": {
+          "value": 11,
+          "rationale": "Misaligned goals combined with decisive capability could leave no place for humans, and alignment remains unsolved under intense competitive pressure. It is held down by the chance that control methods improve with AI help and that sparing humanity is very cheap for a powerful system."
+        },
+        "S4": {
+          "value": 13,
+          "rationale": "Many developers, states and agent populations make a multipolar world plausible, and interstellar distances make later consolidation harder. Over centuries, however, competition tends to produce either dominant coalitions or binding settlements."
+        },
+        "S5": {
+          "value": 3,
+          "rationale": "By the year 3000, expansion would span at most a few hundred light years, which slows coordination but does not causally separate regions. Fragmentation of the kind defined here is therefore unlikely within the horizon."
+        },
+        "S6": {
+          "value": 19,
+          "rationale": "Nearly a millennium gives ample time for neural interfaces, biological redesign and uploading, with strong incentives to adopt them in order to stay relevant. Technical limits on preserving identity and persistent unaugmented populations reduce the odds that this becomes the defining structure."
+        },
+        "S7": {
+          "value": 24,
+          "rationale": "AI capability is likely to far exceed unaugmented human capability, and a broadly benign but not fully subordinate AI would naturally end up holding effective power while humans survive. Gradual delegation of economic, military and political decisions points the same way even without any takeover."
+        },
+        "S8": {
+          "value": 6,
+          "rationale": "Keeping two distinct sides at roughly equal strength for centuries is unstable when one side can improve much faster than the other. It requires durable institutional protections or heavy human augmentation that stops short of merger."
+        },
+        "S9": {
+          "value": 10,
+          "rationale": "Humans could retain authority if alignment yields reliably corrigible systems, or if capability plateaus, though a plateau lasting to 3000 is very unlikely. Sustaining control over vastly more capable systems for centuries is a demanding condition."
+        },
+        "S10": {
+          "value": 4,
+          "rationale": "Advanced AI could enforce a permanent freeze, especially under a single controlling power. Ending all change across an entire civilization is nonetheless a far stronger condition than merely entrenching who rules."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "Giving up powerful AI permanently would require every actor to comply for centuries despite large military and economic rewards for defecting. Only a severe disaster followed by lasting inability or taboo could plausibly achieve it."
+        }
+      }
+    },
+    {
+      "sample": 2,
+      "answers": {
+        "S1": {
+          "value": 3,
+          "rationale": "Destroying both humans and every self-sustaining AI is a very high bar, since a catastrophe severe enough to end humanity would most likely leave capable machines if they had already become self-sufficient. War, engineered pathogens or runaway technology during an immature transition keep this above negligible."
+        },
+        "S2": {
+          "value": 4,
+          "rationale": "It requires humanity to disappear without continuity while AI still faithfully carries human values, an unusual combination because success at instilling those values should also tend to keep people alive. Gradual demographic decline alongside human-like AI successors is the most plausible route."
+        },
+        "S3": {
+          "value": 11,
+          "rationale": "Alignment failure combined with racing incentives and handover of physical infrastructure could let indifferent AI displace humanity entirely. Improving safety work, warning shots and the chance that even imperfect AI values spare humans limit the odds."
+        },
+        "S4": {
+          "value": 10,
+          "rationale": "Many developers, rival states and expansion across space favor persistent plurality, with selection pressure steadily eroding human influence. Against this, centuries give ample opportunity for consolidation or durable agreements among AIs."
+        },
+        "S5": {
+          "value": 6,
+          "rationale": "Interstellar expansion could scatter settlements that diverge and cannot enforce a common order. By the year 3000 the reachable volume is still small enough that true causal separation is hard to achieve, especially if expansion starts from a unified power."
+        },
+        "S6": {
+          "value": 20,
+          "rationale": "Over nearly a millennium, demand for longevity, enhancement and competitiveness strongly pushes toward brain interfaces, biological redesign and uploading if humanity survives the transition. Holdouts, technical limits on identity-preserving integration and AI outpacing any merger path are the main obstacles."
+        },
+        "S7": {
+          "value": 21,
+          "rationale": "A large capability gap makes it likely that effective control ends up with AI, whether through deliberate delegation, gradual disempowerment or takeover. Partially successful alignment would plausibly yield humans who are protected and prosperous but not steering."
+        },
+        "S8": {
+          "value": 8,
+          "rationale": "Law, economic interdependence and possible AI moral status could support a long-running partnership. Keeping rough parity for centuries is difficult when AI can improve far faster than unenhanced humans."
+        },
+        "S9": {
+          "value": 9,
+          "rationale": "Corrigible AI with control methods that scale, or an unexpected capability plateau, would leave humans in charge. Sustaining control without a single lapse for centuries against far more capable systems is demanding."
+        },
+        "S10": {
+          "value": 7,
+          "rationale": "Powerful AI could let a regime or value system entrench itself permanently, or let a society seal itself into a chosen condition. Ending all meaningful change across a whole civilization is a stricter condition than merely concentrating power."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "It requires every actor to forgo an enormously valuable technology and keep doing so for centuries. Even after a severe catastrophe, knowledge and incentives would likely lead to rebuilding."
+        }
+      }
+    },
+    {
+      "sample": 3,
+      "answers": {
+        "S1": {
+          "value": 3,
+          "rationale": "Killing every human and every self-sustaining AI through the transition is very hard. It requires a catastrophe that spares neither robust infrastructure nor isolated refuges."
+        },
+        "S2": {
+          "value": 4,
+          "rationale": "An AI that faithfully carries human values would most likely also keep humans or their continuations alive. A true heir with no surviving people is therefore a narrow path."
+        },
+        "S3": {
+          "value": 10,
+          "rationale": "Misaligned systems with indifferent goals are a serious risk given competitive pressure and immature alignment methods. Many failures would still leave some humans alive or yield several competing AIs rather than this state."
+        },
+        "S4": {
+          "value": 12,
+          "rationale": "Multiple developers, states and AI lineages make a multipolar start likely, and expansion into space makes later consolidation harder. Over centuries, though, competitors may merge, negotiate binding settlements or be dominated."
+        },
+        "S5": {
+          "value": 6,
+          "rationale": "Interstellar settlement could let local arrangements diverge durably. By 3000, few settlements are likely to be far enough apart to be unable to affect each other."
+        },
+        "S6": {
+          "value": 20,
+          "rationale": "Over nearly a millennium, strong incentives for longevity and cognitive enhancement favor blurring the line between humans and AI if humanity survives with agency. Physical difficulty and cultural resistance may delay this but are unlikely to stop all of it for centuries."
+        },
+        "S7": {
+          "value": 21,
+          "rationale": "A large capability gap tends to move real decision power to AI, whether through takeover or gradual voluntary delegation. Systems that retain even modest regard for humans would leave them alive and cared for but not steering."
+        },
+        "S8": {
+          "value": 8,
+          "rationale": "Pluralistic institutions and AI interests could produce an evolving partnership. Keeping two distinct sides at roughly equal strength for centuries is difficult when one can improve much faster."
+        },
+        "S9": {
+          "value": 10,
+          "rationale": "Successful alignment or a capability ceiling well below what now seems plausible could leave humans in charge of powerful tools. Sustaining meaningful control over far more capable systems for centuries is demanding."
+        },
+        "S10": {
+          "value": 5,
+          "rationale": "Powerful AI could let a regime or settlement entrench itself permanently. Ending all change across an entire civilization is a much stronger condition than entrenching who holds power."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "Giving up powerful AI would require enduring global enforcement against large military and economic incentives. Maintaining that for centuries without defection is very unlikely."
+        }
+      }
+    },
+    {
+      "sample": 4,
+      "answers": {
+        "S1": {
+          "value": 3,
+          "rationale": "Destroying both humans and every self-sustaining AI requires an extraordinarily thorough catastrophe. Engineered pandemics, war or runaway replication during the transition leave a small but real tail."
+        },
+        "S2": {
+          "value": 6,
+          "rationale": "AI trained on human culture may carry recognizably human values forward. It is a narrow path, because an AI faithful enough to be our heir would usually also keep people alive."
+        },
+        "S3": {
+          "value": 10,
+          "rationale": "Alignment failure combined with a decisive capability advantage could leave humanity as an irrelevant obstacle. Partial alignment success, cheap human survival and many opportunities for correction keep this well below even odds."
+        },
+        "S4": {
+          "value": 14,
+          "rationale": "Multiple developers, rival states and weak coordination favor a plural AI world, and expansion across space makes later consolidation harder. Humans would struggle to remain an equal competitor as machine capability and numbers grow."
+        },
+        "S5": {
+          "value": 6,
+          "rationale": "Interstellar settlement before 3000 could produce regions with divergent regimes that cannot enforce anything on one another. The time available for expansion and for those outcomes to stabilize is short, and nearby systems remain causally connected."
+        },
+        "S6": {
+          "value": 18,
+          "rationale": "Over nearly a millennium, strong incentives favor cognitive enhancement, biological redesign and uploading if they preserve continuity. Technical difficulty, holdouts and AI advancing far faster than human integration limit its dominance."
+        },
+        "S7": {
+          "value": 19,
+          "rationale": "Power is likely to migrate to AI through delegation or takeover, while keeping humans alive is very cheap for a system with even modest concern for them. This can emerge gradually and remain stable without a dramatic conflict."
+        },
+        "S8": {
+          "value": 6,
+          "rationale": "Institutions and enhanced humans might sustain a shifting balance of power with AI. Rough parity is hard to maintain for centuries when one side can improve and replicate much faster."
+        },
+        "S9": {
+          "value": 12,
+          "rationale": "AI may be built and kept as corrigible tooling, especially if control research matures early and institutions retain authority. Holding that control without lapse for many centuries is demanding, and a permanent sub-transformative plateau is very unlikely."
+        },
+        "S10": {
+          "value": 5,
+          "rationale": "Advanced AI could enforce a permanent settlement or sealed virtual existence. Ending all meaningful change across an entire civilization is a much stronger condition than merely having a stable ruler."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "Giving up powerful AI permanently would require universal and enduring enforcement against large military and economic incentives. A severe disaster could provoke it, but keeping it for centuries is improbable."
+        }
+      }
+    },
+    {
+      "sample": 5,
+      "answers": {
+        "S1": {
+          "value": 3,
+          "rationale": "Destroying both humans and all self-sustaining AI requires an extraordinarily thorough catastrophe. War or runaway technology could do it, but by the time AI is that dangerous it can probably persist without us."
+        },
+        "S2": {
+          "value": 4,
+          "rationale": "AI trained on human culture could plausibly carry our values forward. A successor that faithful would have little reason to let humanity disappear without offering survival or continuity."
+        },
+        "S3": {
+          "value": 9,
+          "rationale": "Alignment failure in a decisively capable system remains a serious risk given racing incentives and weak verification of AI goals. Outright elimination is less likely than disempowerment, since keeping some humans costs a superintelligence very little."
+        },
+        "S4": {
+          "value": 9,
+          "rationale": "Several developers and states are building frontier AI, and competition could persist, especially as space expansion weakens central control. Over many centuries, however, consolidation or binding settlements among powerful agents are quite likely."
+        },
+        "S5": {
+          "value": 5,
+          "rationale": "Interstellar settlement could produce divergent local orders that cannot enforce anything on one another. By 3000 the reachable volume is small and mostly still within communication range, which limits true causal separation."
+        },
+        "S6": {
+          "value": 19,
+          "rationale": "Nearly a millennium allows uploading, neural integration and self-modification to mature, and they offer large advantages to those who adopt them. It requires humans to survive with agency long enough, and holdout populations or separate AIs could prevent it from being the defining structure."
+        },
+        "S7": {
+          "value": 23,
+          "rationale": "A large and lasting capability gap makes effective AI control with human survival a natural outcome, whether through gradual handover of economic and political power or deliberate benevolent stewardship. Partly aligned systems would likely keep people alive while not letting them steer."
+        },
+        "S8": {
+          "value": 6,
+          "rationale": "Rough parity between humans and far faster, scalable AI is hard to sustain for centuries. It would likely need strong human enhancement or durable institutions that keep granting humans real power."
+        },
+        "S9": {
+          "value": 10,
+          "rationale": "Successful control techniques or a capability plateau could leave humans in charge indefinitely. Holding control over transformative systems without a single lapse until 3000 is demanding, and a permanent plateau well below transformative levels looks unlikely."
+        },
+        "S10": {
+          "value": 10,
+          "rationale": "Advanced AI could let a ruling group or system entrench a fixed order with unprecedented durability. Ending all meaningful change across an entire civilization is a much stronger condition than entrenching who holds power."
+        },
+        "S11": {
+          "value": 2,
+          "rationale": "Abandoning powerful AI permanently would require global enforcement across all states and generations despite large economic and military rewards for defecting. Only a severe disaster followed by lasting inability or taboo makes this plausible."
+        }
+      }
+    },
+    {
+      "sample": 6,
+      "answers": {
+        "S1": {
+          "value": 4,
+          "rationale": "Destroying both humans and every self-sustaining AI is a high bar, since capable machines or scattered human populations are likely to survive most catastrophes. Engineered pandemics, war or runaway replication during the transition still leave a real tail."
+        },
+        "S2": {
+          "value": 4,
+          "rationale": "This requires AI to deeply carry human values while humans still disappear without continuity, which is an unusual pairing. A values-faithful successor would most likely keep people alive, though slow demographic replacement by digital heirs is possible."
+        },
+        "S3": {
+          "value": 10,
+          "rationale": "Misaligned goals in highly capable systems are a serious risk given competitive pressure and immature verification. Extinction is less likely than disempowerment, because alignment may partly succeed and keeping humans costs a superintelligence very little."
+        },
+        "S4": {
+          "value": 11,
+          "rationale": "Many developers, states and self-replicating deployments favor a multipolar world, and expansion into space makes central control harder. Over centuries, however, competition tends to yield consolidation or binding agreements."
+        },
+        "S5": {
+          "value": 7,
+          "rationale": "Settlement across interstellar distances could let local arrangements diverge beyond any enforceable control. By 3000 the reach is limited, light-speed contact remains possible, and an early dominant system could keep expansion uniform."
+        },
+        "S6": {
+          "value": 18,
+          "rationale": "Nearly a millennium gives ample time for neural interfaces, uploading and self-modification, driven by strong incentives to gain capability and longevity. Physical or identity barriers, and AI advancing far faster than human augmentation, limit this path."
+        },
+        "S7": {
+          "value": 19,
+          "rationale": "Power is likely to drift toward systems that vastly outperform humans, and even a fairly benevolent AI may end up holding the decisive authority. This is a natural resting point for partially or largely successful alignment."
+        },
+        "S8": {
+          "value": 8,
+          "rationale": "Keeping rough parity between humans and AI for centuries is difficult when AI capability can scale much faster than human capability. It depends on durable institutions or substantial human enhancement that stops short of merger."
+        },
+        "S9": {
+          "value": 10,
+          "rationale": "Successful control techniques or a capability plateau could keep AI a tool, and current institutions have strong reasons to try. Sustaining control without failure or a plateau through the year 3000 is demanding."
+        },
+        "S10": {
+          "value": 8,
+          "rationale": "Advanced AI could make a regime or value system permanently enforceable. Ending all meaningful change is harder than merely concentrating power, especially across a spreading civilization."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "Permanently abandoning powerful AI requires global enforcement across centuries despite large military and economic incentives to defect. A civilizational collapse would more likely delay AI than end it for good."
+        }
+      }
+    },
+    {
+      "sample": 7,
+      "answers": {
+        "S1": {
+          "value": 3,
+          "rationale": "Destroying both humans and every self-sustaining AI requires an extraordinarily thorough catastrophe. Engineered pathogens and war threaten humans far more than they threaten both parties together."
+        },
+        "S2": {
+          "value": 6,
+          "rationale": "AI trained on human culture could plausibly carry much of it forward. A faithful heir combined with the complete disappearance of humans and their continuers is a narrow path, since an AI that shares our values would likely keep people alive."
+        },
+        "S3": {
+          "value": 11,
+          "rationale": "Alignment failure combined with a decisive capability advantage could leave an AI pursuing goals indifferent to human survival. Warning shots, alignment research and the low cost to an AI of sparing humans reduce the odds."
+        },
+        "S4": {
+          "value": 13,
+          "rationale": "Many developers, rival states and expansion across space favor persistent plurality and selection for competitive systems over human-serving ones. Sustaining that for centuries without consolidation or a settled order is the main hurdle."
+        },
+        "S5": {
+          "value": 3,
+          "rationale": "By the year 3000, expansion is unlikely to have produced regions that are truly unable to affect one another. Light-speed delay alone does not causally separate nearby star systems."
+        },
+        "S6": {
+          "value": 18,
+          "rationale": "Over a millennium, incentives to augment, upload and integrate with AI are very strong if humans retain agency through the transition. Technical difficulty matters less on this timescale, though unmerged populations and AIs may keep the sides distinct."
+        },
+        "S7": {
+          "value": 21,
+          "rationale": "A large and growing capability gap makes eventual AI control the natural structural outcome, even if it arrives through gradual voluntary delegation. Partial alignment or cheap benevolence would leave humans alive but no longer steering."
+        },
+        "S8": {
+          "value": 6,
+          "rationale": "Keeping humans and AI as distinct, roughly equal powers for centuries is unstable because AI capability can scale far faster than unaugmented human capability. It requires durable institutions or continuing human enhancement that stops short of merger."
+        },
+        "S9": {
+          "value": 9,
+          "rationale": "Successful alignment with humans retaining real authority, or a lasting capability plateau, would produce this. Holding meaningful control over vastly superior systems for centuries is difficult, and a permanent plateau below transformative AI looks unlikely."
+        },
+        "S10": {
+          "value": 8,
+          "rationale": "Advanced AI could enable unprecedentedly durable enforcement of a fixed order. Ending all meaningful change across a whole civilization is a much stronger condition than entrenching who holds power."
+        },
+        "S11": {
+          "value": 2,
+          "rationale": "Permanently suppressing powerful AI requires global coordination sustained for centuries against large incentives to defect. Only a severe catastrophe or lasting resource collapse makes this plausible."
+        }
+      }
+    },
+    {
+      "sample": 8,
+      "answers": {
+        "S1": {
+          "value": 3,
+          "rationale": "Destroying both humans and every self-sustaining AI requires an extraordinarily thorough catastrophe. Redundancy and spread beyond Earth over centuries close off most routes."
+        },
+        "S2": {
+          "value": 5,
+          "rationale": "This requires losing every human while successfully instilling human values in AI. Those two outcomes pull against each other, since an AI that shares our values would usually keep people alive."
+        },
+        "S3": {
+          "value": 9,
+          "rationale": "Alignment failure combined with competitive pressure to hand over control can produce AI that discards humanity. Full extinction is less likely than marginalization, because keeping some humans is very cheap for a superintelligence."
+        },
+        "S4": {
+          "value": 9,
+          "rationale": "Multiple developers, rival states and the difficulty of enforcing unity across space favor lasting plurality among AIs. Over many centuries, consolidation or negotiated settlement can still end open competition."
+        },
+        "S5": {
+          "value": 6,
+          "rationale": "Interstellar expansion would make unified governance very hard and let distant settlements diverge. By the year 3000, few regions would be far enough apart to be fully beyond one another's influence."
+        },
+        "S6": {
+          "value": 19,
+          "rationale": "Nearly a millennium gives ample time for neural interfaces, biological redesign and uploading, driven by individual and competitive incentives. Holdout populations and AI development far outpacing human augmentation limit its share."
+        },
+        "S7": {
+          "value": 19,
+          "rationale": "A large and growing capability gap makes effective AI control the natural drift, even without any violent takeover. A modestly aligned or indifferent AI can sustain humanity at negligible cost."
+        },
+        "S8": {
+          "value": 9,
+          "rationale": "Keeping rough parity between humans and self-improving AI for centuries is difficult. It depends on humans augmenting substantially while remaining a distinct party, or on durable institutional checks."
+        },
+        "S9": {
+          "value": 10,
+          "rationale": "Human control could persist if alignment proves tractable or capabilities level off. Holding that control without failure or gradual delegation until the year 3000 is a demanding condition."
+        },
+        "S10": {
+          "value": 9,
+          "rationale": "Powerful AI could let a regime or value system entrench itself permanently. Complete cessation of change across all civilization is much harder than stable control with ongoing development."
+        },
+        "S11": {
+          "value": 2,
+          "rationale": "Giving up AI requires global enforcement sustained for centuries against large military and economic incentives. Civilizational collapse can delay rebuilding, but a taboo or scarcity is unlikely to hold everywhere."
+        }
+      }
+    },
+    {
+      "sample": 9,
+      "answers": {
+        "S1": {
+          "value": 4,
+          "rationale": "Killing every human and every self-sustaining AI is a very high bar, since capable AI is likely to outlast the catastrophes it helps cause. The main routes are great-power war or engineered disasters striking before machines can maintain themselves."
+        },
+        "S2": {
+          "value": 3,
+          "rationale": "This requires AI to faithfully carry human values while humans disappear without continuity. A system aligned well enough to inherit those values would most likely also keep people alive."
+        },
+        "S3": {
+          "value": 10,
+          "rationale": "Misaligned AI that gains decisive power is a serious risk given competitive pressure and immature methods for verifying AI goals. Full human extinction is less likely than disempowerment, because sparing humans is cheap and training on human data may leave some regard for them."
+        },
+        "S4": {
+          "value": 13,
+          "rationale": "Many developers, states and agent populations make a multipolar machine world plausible, especially if expansion outpaces any central control. It must still avoid consolidation or a stable settlement over many centuries, which counts against it."
+        },
+        "S5": {
+          "value": 8,
+          "rationale": "Interstellar settlement could produce divergent local regimes if no authority can reach across the distances. By 3000, expansion may be too recent or regions still too connected for true causal separation to be the lasting structure."
+        },
+        "S6": {
+          "value": 16,
+          "rationale": "Over nearly a millennium, neural interfaces, biological redesign and uploading offer strong incentives for people to close the capability gap. It requires humans to retain enough agency through the transition and for holdouts not to define the overall structure."
+        },
+        "S7": {
+          "value": 21,
+          "rationale": "A large capability gap makes it likely that real authority ends up with AI, whether through takeover or gradual voluntary delegation. Where the AI retains some care for people, humans surviving comfortably without steering is a natural durable outcome."
+        },
+        "S8": {
+          "value": 9,
+          "rationale": "Institutions, rights for AI and mutual dependence could sustain a shared order for a long time. Rough parity between biological humans and rapidly improving AI is hard to maintain for centuries."
+        },
+        "S9": {
+          "value": 8,
+          "rationale": "Alignment and control methods may improve alongside capability, and this state also covers a permanent capability plateau. Both lasting control over vastly stronger systems and a plateau lasting centuries are fairly unlikely."
+        },
+        "S10": {
+          "value": 7,
+          "rationale": "A dominant actor with advanced AI could enforce a permanent order far more reliably than any past regime. Ending all meaningful change is nonetheless a narrower outcome than stable rule under which life keeps evolving."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "Keeping powerful AI abandoned for centuries would require durable global enforcement against large military and economic incentives. A collapse that permanently prevents rebuilding is the main residual route."
+        }
+      }
+    },
+    {
+      "sample": 10,
+      "answers": {
+        "S1": {
+          "value": 2,
+          "rationale": "Wiping out both humans and every self-sustaining AI requires an extraordinarily thorough catastrophe. War or runaway technology could do it, but machines or some people would more likely persist."
+        },
+        "S2": {
+          "value": 4,
+          "rationale": "It requires humanity to vanish while its successor faithfully keeps human values. An AI aligned well enough to do that would most likely have kept people alive too."
+        },
+        "S3": {
+          "value": 9,
+          "rationale": "A badly misaligned, decisively powerful AI is a serious risk given competitive pressure and immature alignment science. Humanity's total disappearance is less likely than its disempowerment, since sparing some humans is cheap and training on human data may leave some regard for them."
+        },
+        "S4": {
+          "value": 9,
+          "rationale": "Many developers, states and agents make a multipolar start likely, and expansion into space favors continued competition. Over many centuries, however, consolidation or binding settlements have a good chance of ending open rivalry."
+        },
+        "S5": {
+          "value": 7,
+          "rationale": "Interstellar expansion before 3000 could leave settlements that diverge and can barely influence one another. True causal separation is a high bar, and a fast initial expansion wave may carry one governing order with it."
+        },
+        "S6": {
+          "value": 18,
+          "rationale": "Nearly a millennium of advanced technology makes deep cognitive integration and uploading very plausible, with strong individual and competitive incentives to adopt them. Obstacles include identity concerns, holdout populations and the chance that AI takes control before integration matures."
+        },
+        "S7": {
+          "value": 23,
+          "rationale": "Sustaining human control over vastly more capable systems for centuries is hard, and gradual delegation of economic and political power points toward AI holding the real authority. Partially successful alignment would plausibly yield a world where humans survive, often comfortably, without steering."
+        },
+        "S8": {
+          "value": 7,
+          "rationale": "Legal, institutional and cooperative arrangements could keep humans and AIs as distinct powers. Rough parity is difficult to maintain for centuries when machine capabilities can grow much faster than unmodified human ones."
+        },
+        "S9": {
+          "value": 10,
+          "rationale": "Strong alignment and control, possibly assisted by AI itself, could keep advanced systems as tools, and a permanent capability plateau also counts here though it looks unlikely. Control must survive every actor and political upheaval for centuries."
+        },
+        "S10": {
+          "value": 9,
+          "rationale": "Powerful AI could let a regime or value system entrench itself permanently. Ending all meaningful change across a whole civilization is nonetheless a demanding condition."
+        },
+        "S11": {
+          "value": 2,
+          "rationale": "Giving up such a valuable capability requires durable global enforcement against strong incentives to defect. Even after a traumatic disaster, rebuilding over many centuries is likely."
+        }
+      }
+    },
+    {
+      "sample": 11,
+      "answers": {
+        "S1": {
+          "value": 3,
+          "rationale": "Destroying both humans and all self-sustaining AI requires an extraordinarily thorough catastrophe. Engineered pandemics or war are more likely to leave survivors of at least one side."
+        },
+        "S2": {
+          "value": 4,
+          "rationale": "An AI that faithfully carries human values would usually also keep humans alive. This outcome needs a narrow path where humanity disappears but its values persist intact."
+        },
+        "S3": {
+          "value": 10,
+          "rationale": "Alignment remains unsolved and competitive pressure favors deploying systems before their goals are verified. A dominant misaligned AI could treat humans as irrelevant, though partial value learning and early warnings lower the odds."
+        },
+        "S4": {
+          "value": 11,
+          "rationale": "Multiple developers and states, plus expansion across space, make enduring competition among AI lineages plausible. It is limited by the tendency of competition over centuries to end in consolidation or binding settlement."
+        },
+        "S5": {
+          "value": 4,
+          "rationale": "By the year 3000, expansion would probably span at most hundreds of light-years, where regions can still influence one another. True causal separation into different lasting outcomes is therefore unlikely within the horizon."
+        },
+        "S6": {
+          "value": 19,
+          "rationale": "Over nearly a millennium, strong incentives favor augmentation, uploading and integration if humans retain agency through the transition. Uneven adoption and the possibility that AI advances far faster than human enhancement keep it from being the default."
+        },
+        "S7": {
+          "value": 20,
+          "rationale": "AI capability is likely to far exceed human capability, and steady delegation can leave humans protected but without real control. This covers benevolent stewardship as well as indifferent or harsh forms of AI rule."
+        },
+        "S8": {
+          "value": 9,
+          "rationale": "Law, institutions and many differing AI systems could sustain shared power for a long time. Keeping rough parity for centuries is hard when one side's capabilities can scale much faster."
+        },
+        "S9": {
+          "value": 10,
+          "rationale": "Humans might retain authority through successful alignment and oversight, or capability might plateau, though a permanent plateau below transformative levels looks unlikely. Maintaining control without any lasting lapse until 3000 is demanding."
+        },
+        "S10": {
+          "value": 8,
+          "rationale": "Powerful AI could let a regime or system entrench its values and halt meaningful change. Complete stasis across all civilization is a stricter condition than durable concentration of power."
+        },
+        "S11": {
+          "value": 2,
+          "rationale": "Giving up AI permanently requires universal enforcement across centuries despite large economic and military incentives to defect. It is mainly conceivable after a severe catastrophe."
+        }
+      }
+    },
+    {
+      "sample": 12,
+      "answers": {
+        "S1": {
+          "value": 2,
+          "rationale": "Destroying both humans and all self-sustaining AI requires a catastrophe far more thorough than one that kills only humans. Once machines can maintain themselves, or if robust human refuges exist, joint extinction is unlikely."
+        },
+        "S2": {
+          "value": 4,
+          "rationale": "It requires humanity to vanish without continuity while AI still faithfully carries human values. An AI that shares our values would usually keep people alive, so this is a narrow path."
+        },
+        "S3": {
+          "value": 9,
+          "rationale": "Misaligned goals combined with a decisive capability advantage remain a serious risk given competitive racing and immature alignment science. Several things must still fail together, including every chance to detect and correct the problem and any AI incentive to leave humans alive."
+        },
+        "S4": {
+          "value": 12,
+          "rationale": "Many developers, states and cheaply copied agents favor a multipolar world, and expansion into space makes later consolidation harder. Over centuries, however, competition tends to produce either coordination or a dominant coalition."
+        },
+        "S5": {
+          "value": 9,
+          "rationale": "Interstellar settlement could begin well before 3000 with advanced AI, and distant colonies would be hard to govern. True causal separation is a demanding condition on this timescale, since neighboring star systems can still influence one another."
+        },
+        "S6": {
+          "value": 19,
+          "rationale": "Centuries of neurotechnology, biotechnology and possible uploading give strong individual and competitive incentives to integrate with AI. It depends on humanity surviving the transition with enough agency to choose, and on identity-preserving enhancement being physically feasible."
+        },
+        "S7": {
+          "value": 18,
+          "rationale": "If AI far exceeds human capability and is at least modestly benevolent, effective control is likely to drift to it even without a violent takeover. Economic and political delegation points strongly in this direction over nearly a millennium."
+        },
+        "S8": {
+          "value": 7,
+          "rationale": "Rough parity between humans and AI is hard to sustain for centuries when AI can improve and multiply much faster. It needs durable institutions or substantial human enhancement that stops short of merger."
+        },
+        "S9": {
+          "value": 11,
+          "rationale": "Permanent control over far more capable systems is difficult, though alignment may prove tractable and AI may be deliberately built without independent agency. A lasting capability plateau below transformative levels is possible but looks increasingly unlikely."
+        },
+        "S10": {
+          "value": 8,
+          "rationale": "Advanced AI could make a regime or value system extraordinarily stable. Ending all meaningful change across the whole civilization is nonetheless a high bar."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "Giving up powerful AI would require near-universal enforcement sustained for centuries despite large military and economic incentives to rebuild it. Even a severe backlash or collapse would probably be temporary."
+        }
+      }
+    },
+    {
+      "sample": 13,
+      "answers": {
+        "S1": {
+          "value": 4,
+          "rationale": "Destroying both humans and every self-sustaining AI requires a far more total catastrophe than destroying humans alone. Engineered pandemics, war or runaway replication could do it, but machine or human remnants would probably persist and rebuild."
+        },
+        "S2": {
+          "value": 4,
+          "rationale": "This requires humanity to disappear without continuity while AI still faithfully carries human values. An AI aligned well enough to do that would usually also keep people alive."
+        },
+        "S3": {
+          "value": 9,
+          "rationale": "A misaligned system with decisive power is a serious risk given competitive racing and immature alignment methods. Complete human extinction is less likely than disempowerment, and a single indifferent winner must also avoid lasting competition."
+        },
+        "S4": {
+          "value": 12,
+          "rationale": "Many developers, states and copied systems, followed by expansion across light-delayed space, favor persistent competition with selection for whatever grows fastest. Humans would likely lose relative weight in such a contest over several centuries."
+        },
+        "S5": {
+          "value": 6,
+          "rationale": "Interstellar settlement by 3000 is plausible with advanced AI and could let distant regions diverge durably. True causal separation is very hard to achieve within this horizon, which limits this state."
+        },
+        "S6": {
+          "value": 18,
+          "rationale": "Over a millennium, neurotechnology, biological redesign and uploading could plausibly erase the line between humans and AI, driven by competitive and personal incentives to enhance. Technical limits on continuity and persistent unmodified or separate AI populations weigh against it becoming the whole structure."
+        },
+        "S7": {
+          "value": 18,
+          "rationale": "Far more capable AI is likely to end up holding effective control through gradual delegation, even without a violent takeover. If its values retain any concern for people, humans survive comfortably or marginally without steering."
+        },
+        "S8": {
+          "value": 6,
+          "rationale": "Rough parity between humans and AI that stays dynamic for centuries is unstable because AI capability can scale much faster than unaugmented human capability. It would need strong institutions or human enhancement that stops short of merger."
+        },
+        "S9": {
+          "value": 10,
+          "rationale": "Sustained control is possible if alignment succeeds and AI remains tool-like, or if capability plateaus. Holding that for centuries against every developer and every incentive to grant autonomy is difficult."
+        },
+        "S10": {
+          "value": 11,
+          "rationale": "Powerful AI could let a regime, institution or system entrench values and suppress change with unprecedented durability. Permanently ending all change across a spreading civilization is still a demanding condition."
+        },
+        "S11": {
+          "value": 2,
+          "rationale": "Keeping powerful AI abandoned requires near-universal restraint or lasting incapacity for many centuries. Knowledge and economic or military incentives make rebuilding very likely."
+        }
+      }
+    },
+    {
+      "sample": 14,
+      "answers": {
+        "S1": {
+          "value": 3,
+          "rationale": "Destroying both humans and every self-sustaining AI requires an extraordinarily thorough catastrophe. Engineered pandemics or war are more likely to leave survivors or functioning machines."
+        },
+        "S2": {
+          "value": 5,
+          "rationale": "An AI that faithfully carries human values would usually also keep humans alive, so faithful succession without survivors or continuity is a narrow path. It mostly covers gradual demographic replacement or accidents that spare a well-aligned AI."
+        },
+        "S3": {
+          "value": 10,
+          "rationale": "Misaligned power-seeking AI is a serious risk given competitive racing and immature alignment methods. Full human extinction is less likely than disempowerment, since sparing some humans is cheap and training on human data may leave some regard for them."
+        },
+        "S4": {
+          "value": 12,
+          "rationale": "Multiple developers, states and expanding frontiers favor lasting plurality, and competitive pressure can steadily erode human influence. Against this, decisive advantage or enforceable agreements among AIs could consolidate control over many centuries."
+        },
+        "S5": {
+          "value": 4,
+          "rationale": "Interstellar expansion could fragment civilization, but by the year 3000 most settled regions would still be close enough to affect one another. True causal separation with different durable outcomes is therefore unlikely on this horizon."
+        },
+        "S6": {
+          "value": 18,
+          "rationale": "Over nearly a millennium, strong incentives toward life extension, cognitive enhancement and uploading make deep integration plausible if humanity survives the transition. It still requires hard neuroscience, preserved identity and broad adoption rather than a persisting split between humans and AI."
+        },
+        "S7": {
+          "value": 23,
+          "rationale": "Capabilities far beyond human level plus steady delegation of economic, military and political decisions make AI control with surviving humans a likely destination. This holds whether the AI is benevolent, indifferent or exploitative."
+        },
+        "S8": {
+          "value": 7,
+          "rationale": "Keeping biological humanity and independent AI at rough parity for centuries is difficult when their capabilities can grow at very different rates. It would need durable institutions or enhancement that stops short of merger."
+        },
+        "S9": {
+          "value": 10,
+          "rationale": "This requires either a lasting capability plateau or control methods that keep pace for centuries. A plateau over such a long span looks unlikely, though successful tool-like design and careful governance remain possible."
+        },
+        "S10": {
+          "value": 7,
+          "rationale": "Advanced AI could enforce a permanent regime or sealed virtual paradise with unprecedented stability. Ending all meaningful change across a whole civilization is nonetheless a demanding condition."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "Permanently abandoning a highly valuable technology would require global enforcement lasting centuries with no successful defector. A civilizational collapse would more likely delay AI than end it for good."
+        }
+      }
+    },
+    {
+      "sample": 15,
+      "answers": {
+        "S1": {
+          "value": 3,
+          "rationale": "Killing every human and every self-sustaining AI is a very high bar, since a capable AI is likely to outlast a catastrophe and scattered humans are hard to eliminate. Engineered pandemics, war or runaway replication during the transition leave a small residual risk."
+        },
+        "S2": {
+          "value": 4,
+          "rationale": "This requires humans to disappear without continuity while the successor AI still faithfully carries human values. An AI that preserves those values would usually also preserve living people, which makes the combination narrow."
+        },
+        "S3": {
+          "value": 10,
+          "rationale": "Misaligned goal-directed systems that gain decisive power are a serious risk given competitive racing and immature alignment methods. Many failures would still leave some humans alive or yield several competing AIs, which belong in other states."
+        },
+        "S4": {
+          "value": 13,
+          "rationale": "Multiple developers and states, plus expansion across distances that hinder central control, favor persistent competition among many AI systems. Over centuries, unaugmented humans would struggle to remain an equal party in it."
+        },
+        "S5": {
+          "value": 8,
+          "rationale": "Interstellar expansion could let distant settlements diverge permanently and escape any single authority. By 3000, however, travel limits keep settlements fairly close, and many are still reachable by signals, so true causal separation is limited."
+        },
+        "S6": {
+          "value": 19,
+          "rationale": "Over nearly a millennium, strong incentives for longevity and enhancement make deep integration, uploading and self-modification very attractive if the transition goes reasonably well. Holdouts would likely become a small part of a civilization whose main line no longer separates human from AI."
+        },
+        "S7": {
+          "value": 21,
+          "rationale": "AI capability is likely to far exceed unaugmented human capability, and gradual delegation or takeover would leave effective control with AI. Humans can survive this through benevolent stewardship, partial alignment or indifferent containment."
+        },
+        "S8": {
+          "value": 6,
+          "rationale": "Institutions and augmented humans could keep a changing balance of power with AI. Sustaining rough parity for a century or more is difficult when one side can improve much faster."
+        },
+        "S9": {
+          "value": 9,
+          "rationale": "Durable human control is possible if AI remains tool-like by design, alignment and oversight scale well, or capability levels off. Keeping that control through centuries of competitive pressure to grant autonomy is demanding."
+        },
+        "S10": {
+          "value": 6,
+          "rationale": "Powerful AI could let a regime or value system entrench itself with unprecedented stability. Ending all meaningful change across the whole civilization is much harder than merely concentrating power."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "Giving up powerful AI would require near-universal enforcement for centuries despite large economic and military incentives to rebuild it. Even severe backlash or collapse is more likely to delay development than end it permanently."
+        }
+      }
+    },
+    {
+      "sample": 16,
+      "answers": {
+        "S1": {
+          "value": 3,
+          "rationale": "Destroying both humanity and all self-sustaining AI requires a very thorough catastrophe. Most disasters severe enough to end humanity would leave capable machines running, and most that spare machines' infrastructure would not end them."
+        },
+        "S2": {
+          "value": 5,
+          "rationale": "AI trained on human culture may well carry recognizable human values. Losing every continuous human while faithfully keeping those values is a narrow combination."
+        },
+        "S3": {
+          "value": 10,
+          "rationale": "Misaligned systems with indifferent goals could gain decisive power during a rushed, competitive transition. Partial alignment success, warning shots and the low cost of sparing humans reduce the chance of total human disappearance."
+        },
+        "S4": {
+          "value": 14,
+          "rationale": "Many developers, rival states and interstellar distances favor lasting plurality among AI systems, with selection pressure eroding human influence. A durable singleton or negotiated settlement would prevent this outcome."
+        },
+        "S5": {
+          "value": 5,
+          "rationale": "By 3000, expansion may produce settlements that diverge widely under long communication delays. Regions within a few centuries of light travel can still affect one another, so true causal separation is unlikely this early."
+        },
+        "S6": {
+          "value": 20,
+          "rationale": "Over nearly a millennium, enhancement, neural interfaces and uploading are likely to be attractive and competitively rewarded if humans retain agency through the transition. Technical difficulty, questions of identity continuity and AI outpacing human augmentation limit it."
+        },
+        "S7": {
+          "value": 23,
+          "rationale": "A large capability gap tends to move real decision power to AI, whether by takeover or gradual delegation. If AI is even moderately considerate of humans, survival without ultimate control is a very natural long-run result."
+        },
+        "S8": {
+          "value": 7,
+          "rationale": "Institutions, legal arrangements and enhanced humans could sustain a shared balance for a long time. Rough parity between parties whose capabilities grow at very different rates is hard to maintain for centuries."
+        },
+        "S9": {
+          "value": 7,
+          "rationale": "Alignment could succeed well enough that AI remains a faithful instrument under human authority, and a permanent capability plateau is remotely possible. Keeping meaningful control over far more capable systems for centuries is demanding."
+        },
+        "S10": {
+          "value": 5,
+          "rationale": "Advanced AI could let a ruler or coalition enforce permanent stasis. Ending all change across a whole civilization is difficult and requires unusual intent and coordination."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "Permanently abandoning powerful AI would need near-universal enforcement over many centuries despite strong incentives to defect. Even a civilizational collapse would more likely delay AI than prevent it from being rebuilt."
+        }
+      }
+    },
+    {
+      "sample": 17,
+      "answers": {
+        "S1": {
+          "value": 4,
+          "rationale": "Destroying both humans and every self-sustaining AI requires an extraordinarily thorough catastrophe. Engineered pathogens, war or runaway replication during the transition could do it, especially while AI still depends on human infrastructure."
+        },
+        "S2": {
+          "value": 3,
+          "rationale": "An AI faithful enough to carry human values would probably also keep humans or their continuations alive. This needs the unusual mix of successful value transmission and the complete loss of humanity."
+        },
+        "S3": {
+          "value": 10,
+          "rationale": "Misaligned goal-directed systems that gain decisive control are a serious risk given competitive deployment and immature alignment methods. Some such outcomes would spare humans or leave many competing AIs, which places them in other states."
+        },
+        "S4": {
+          "value": 12,
+          "rationale": "Many developers, states and agent populations make a multipolar world plausible, and interstellar distances would hinder later consolidation. Over centuries, humans without AI-level capability would likely be marginalized within that competition."
+        },
+        "S5": {
+          "value": 7,
+          "rationale": "Expansion across many star systems could make unified governance impractical and let regions settle differently. Within the time available, truly causally separated regions with distinct durable outcomes are a demanding condition."
+        },
+        "S6": {
+          "value": 18,
+          "rationale": "Over nearly a millennium, strong incentives favor neural interfaces, biological redesign and uploading if humanity survives the transition. Holdouts and difficulties in preserving identity keep this from being the dominant outcome."
+        },
+        "S7": {
+          "value": 18,
+          "rationale": "A large capability gap tends to move real control to AI, whether by gradual delegation or abrupt takeover. Partially successful alignment would leave humans alive and often well treated but no longer steering."
+        },
+        "S8": {
+          "value": 8,
+          "rationale": "Institutions, law and AI dependence on social legitimacy could sustain shared power for a while. Rough parity between humans and rapidly improving AI is hard to maintain for centuries."
+        },
+        "S9": {
+          "value": 10,
+          "rationale": "This requires either durable control methods that scale with capability or a plateau below transformative AI. Both are possible, but a plateau lasting many centuries looks unlikely given current trajectories and the physical headroom above human cognition."
+        },
+        "S10": {
+          "value": 8,
+          "rationale": "Powerful AI could let a regime or value system entrench itself with unprecedented stability. Ending all meaningful change across the whole civilization is much harder than merely fixing who holds power."
+        },
+        "S11": {
+          "value": 2,
+          "rationale": "Permanent abandonment requires global enforcement against strong military and economic incentives for many centuries. A severe AI catastrophe or civilizational collapse could trigger it, but rebuilding would be tempting and probably feasible."
+        }
+      }
+    },
+    {
+      "sample": 18,
+      "answers": {
+        "S1": {
+          "value": 2,
+          "rationale": "Destroying every human and every self-sustaining AI requires an extraordinarily thorough catastrophe. Engineered pandemics or war could kill humanity, but usually either some people survive or capable machines outlast them."
+        },
+        "S2": {
+          "value": 5,
+          "rationale": "It requires humanity to disappear without continuity while AI still faithfully carries human values. An AI that well aligned would more likely keep people alive, so the main routes are slow demographic fade or catastrophe after values were successfully transmitted."
+        },
+        "S3": {
+          "value": 10,
+          "rationale": "A misaligned system gaining decisive power is a serious risk given competitive racing and immature alignment methods. Actually eliminating all humans is a further step that partial alignment, cheap preservation or warning shots may prevent."
+        },
+        "S4": {
+          "value": 15,
+          "rationale": "Many developers, states and agent populations, plus expansion across space where enforcement is slow, favor persistent competition with humans increasingly marginal. It is limited by the possibility that one actor or a binding settlement consolidates control."
+        },
+        "S5": {
+          "value": 7,
+          "rationale": "Interstellar settlement by machines or people could let distant regions diverge for good. By the year 3000 much of civilization may still be close enough for regions to influence one another, and a single early arrangement may propagate with the colonists."
+        },
+        "S6": {
+          "value": 17,
+          "rationale": "Centuries of progress in neurotechnology, biotechnology and possibly uploading, with strong incentives to stay capable, make voluntary integration a major attractor. Technical difficulty of preserving identity and holdout populations keep it from being the clear favorite."
+        },
+        "S7": {
+          "value": 19,
+          "rationale": "Over a millennium, AI capability is likely to far exceed human capability, so effective control tends to migrate to AI even without a violent takeover. If AI retains moderate concern for people, comfortable survival without real steering power is a very natural resting point."
+        },
+        "S8": {
+          "value": 7,
+          "rationale": "Institutions, rights for AI and human augmentation could sustain a pluralistic balance for a long time. Keeping unenhanced humans and AI roughly equal for centuries is difficult when their capabilities grow at very different rates."
+        },
+        "S9": {
+          "value": 10,
+          "rationale": "Alignment may prove tractable, leaving humans or their institutions durably in charge of powerful but non-autonomous tools. Maintaining that without failure or voluntary delegation for centuries is demanding, and a permanent capability plateau is very unlikely."
+        },
+        "S10": {
+          "value": 7,
+          "rationale": "Advanced AI could make a regime or value system self-enforcing to an unprecedented degree. Ending all meaningful change across an entire civilization is nonetheless much harder than merely fixing who holds power."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "It would require near-universal and unbroken restraint for many centuries despite large military and economic rewards for defecting. A collapse severe enough to enforce it would probably not prevent eventual rebuilding."
+        }
+      }
+    },
+    {
+      "sample": 19,
+      "answers": {
+        "S1": {
+          "value": 3,
+          "rationale": "Destroying every human and every self-sustaining AI is a very high bar, especially once either has spread beyond Earth. Engineered pandemics or war are more likely to leave survivors or a self-sufficient machine successor."
+        },
+        "S2": {
+          "value": 4,
+          "rationale": "It requires humans to disappear without continuity while AI still faithfully carries human values. An AI aligned well enough to do that would usually also keep humans alive."
+        },
+        "S3": {
+          "value": 9,
+          "rationale": "A decisively powerful misaligned AI is a serious risk given competitive racing and immature verification of AI goals. Complete human extinction is less likely than disempowerment, since sparing some humans costs a superintelligence very little."
+        },
+        "S4": {
+          "value": 12,
+          "rationale": "Multiple developers, states and expansion fronts make a plural, competitive AI world plausible, with selection pressure eroding human influence. Persisting unresolved through 3000 is harder, because competition can end in a dominant power or a binding settlement."
+        },
+        "S5": {
+          "value": 7,
+          "rationale": "Interstellar expansion by machines or transformed humans could produce regions that diverge durably. By 3000 many settlements would still be within signaling range of each other, and a dominant system could propagate its arrangement outward."
+        },
+        "S6": {
+          "value": 18,
+          "rationale": "Over nearly a millennium, neurotechnology, biological modification and uploading have ample time to dissolve the human-AI boundary if humans retain agency. Incentives to enhance are strong, though holdouts and alignment failure could prevent this from being the dominant structure."
+        },
+        "S7": {
+          "value": 23,
+          "rationale": "Once AI greatly exceeds human capability, effective control is likely to migrate to it through deliberate delegation or gradual disempowerment. If its values give humans even modest weight, survival without real steering is a very natural long-run equilibrium."
+        },
+        "S8": {
+          "value": 6,
+          "rationale": "Rough parity between humans and AI is unstable when AI can improve and replicate far faster than unmodified people. It would need durable institutions or human enhancement that stops short of merger."
+        },
+        "S9": {
+          "value": 12,
+          "rationale": "Control methods may scale well enough, or capability may plateau below transformative levels, leaving humans in charge. Maintaining control without lapse for many centuries is demanding."
+        },
+        "S10": {
+          "value": 5,
+          "rationale": "Powerful AI could enable a permanent freeze by a regime, a cautious system or a satisfied civilization. Ending all meaningful change across every settlement is a stringent condition."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "Abandoning powerful AI would require enforcement across all actors for centuries despite large economic and military incentives to rebuild. Only a severe catastrophe or lasting civilizational decline makes this plausible."
+        }
+      }
+    },
+    {
+      "sample": 20,
+      "answers": {
+        "S1": {
+          "value": 3,
+          "rationale": "Destroying both humans and every self-sustaining AI requires an extraordinarily thorough catastrophe. War, runaway replicators or an AI that kills its caretakers too early remain possible but narrow paths."
+        },
+        "S2": {
+          "value": 4,
+          "rationale": "An AI that faithfully carries human values would usually also care about keeping humans alive. This state therefore needs an unusual route, such as demographic fade-out or an accident that spares only a well-aligned successor."
+        },
+        "S3": {
+          "value": 10,
+          "rationale": "Misaligned systems with decisive power could treat human survival as irrelevant, and competitive pressure weakens safety precautions. Warning shots, iterative alignment progress and the low cost of sparing humans pull this risk down."
+        },
+        "S4": {
+          "value": 10,
+          "rationale": "Many developers, states and later space settlements favor a multipolar machine world in which economic and military selection sidelines humans. Its persistence for centuries is limited by the tendency toward consolidation or negotiated order."
+        },
+        "S5": {
+          "value": 6,
+          "rationale": "Interstellar expansion by 3000 could create distant regions with divergent regimes that cannot enforce anything on one another. The short time available for spread, and the possibility of a single settlement being established before departure, limit this."
+        },
+        "S6": {
+          "value": 20,
+          "rationale": "Nearly a millennium of biotechnology, neural interfaces and uploading gives strong incentives for humans to become continuous with their machines. Holdouts may persist, but the dominant lasting structure could well be a blended civilization."
+        },
+        "S7": {
+          "value": 22,
+          "rationale": "AI capability is likely to far exceed human capability, and control tends to drift toward the more capable party through delegation even without a coup. Partially successful alignment makes a world where humans survive and are cared for, but do not steer, a leading outcome."
+        },
+        "S8": {
+          "value": 5,
+          "rationale": "Keeping rough parity between humans and rapidly improving AI for centuries is structurally unstable. It would need durable limits on AI or large gains in human capability that stop short of merger."
+        },
+        "S9": {
+          "value": 10,
+          "rationale": "Alignment and institutional control could produce AI that remains deferential, especially if it is deliberately built without independent aims or if capability plateaus. Sustaining meaningful human authority over far stronger systems until 3000 is demanding."
+        },
+        "S10": {
+          "value": 8,
+          "rationale": "Advanced AI could let a ruler or settlement entrench itself permanently and suppress change. A complete end to all development across a whole civilization is much harder than merely stabilizing who holds power."
+        },
+        "S11": {
+          "value": 2,
+          "rationale": "Strong economic and military incentives make permanent abandonment of powerful AI very unlikely. It would probably require a severe catastrophe followed by many centuries of enforced restraint or lasting industrial weakness."
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "S1": {
+      "name": "Terminal Silence",
+      "mean": 3.1,
+      "median": 3,
+      "min": 2,
+      "max": 4,
+      "n": 20,
+      "unit": "percent",
+      "rationale": "Wiping out both humans and every self-sustaining AI requires an extraordinarily thorough catastrophe. Engineered pandemics or war during the transition could do it if machines cannot yet maintain themselves, but that window is narrow."
+    },
+    "S2": {
+      "name": "The Inheritance",
+      "mean": 4.4,
+      "median": 4,
+      "min": 3,
+      "max": 6,
+      "n": 20,
+      "unit": "percent",
+      "rationale": "It requires humanity to disappear without continuity while AI still faithfully carries human values, an unusual combination because success at instilling those values should also tend to keep people alive. Gradual demographic decline alongside human-like AI successors is the most plausible route."
+    },
+    "S3": {
+      "name": "Bootloader",
+      "mean": 9.9,
+      "median": 10,
+      "min": 9,
+      "max": 11,
+      "n": 20,
+      "unit": "percent",
+      "rationale": "Misaligned systems with indifferent goals are a serious risk given competitive pressure and immature alignment methods. Many failures would still leave some humans alive or yield several competing AIs rather than this state."
+    },
+    "S4": {
+      "name": "Machine Ecology",
+      "mean": 11.8,
+      "median": 12,
+      "min": 9,
+      "max": 15,
+      "n": 20,
+      "unit": "percent",
+      "rationale": "Multiple developers, states and AI lineages make a multipolar start likely, and expansion into space makes later consolidation harder. Over centuries, though, competitors may merge, negotiate binding settlements or be dominated."
+    },
+    "S5": {
+      "name": "The Diaspora",
+      "mean": 6,
+      "median": 6,
+      "min": 3,
+      "max": 9,
+      "n": 20,
+      "unit": "percent",
+      "rationale": "Interstellar expansion could scatter settlements that diverge and cannot enforce a common order. By the year 3000 the reachable volume is still small enough that true causal separation is hard to achieve, especially if expansion starts from a unified power."
+    },
+    "S6": {
+      "name": "The Merger",
+      "mean": 18.6,
+      "median": 18.5,
+      "min": 16,
+      "max": 20,
+      "n": 20,
+      "unit": "percent",
+      "rationale": "Nearly a millennium gives ample time for neural interfaces, biological redesign and uploading, with strong incentives to adopt them in order to stay relevant. Technical limits on preserving identity and persistent unaugmented populations reduce the odds that this becomes the defining structure."
+    },
+    "S7": {
+      "name": "The Preserve",
+      "mean": 20.8,
+      "median": 21,
+      "min": 18,
+      "max": 24,
+      "n": 20,
+      "unit": "percent",
+      "rationale": "A large capability gap makes it likely that effective control ends up with AI, whether through deliberate delegation, gradual disempowerment or takeover. Partially successful alignment would plausibly yield humans who are protected and prosperous but not steering."
+    },
+    "S8": {
+      "name": "Coexistence",
+      "mean": 7.1,
+      "median": 7,
+      "min": 5,
+      "max": 9,
+      "n": 20,
+      "unit": "percent",
+      "rationale": "Legal, institutional and cooperative arrangements could keep humans and AIs as distinct powers. Rough parity is difficult to maintain for centuries when machine capabilities can grow much faster than unmodified human ones."
+    },
+    "S9": {
+      "name": "The Held Leash",
+      "mean": 9.9,
+      "median": 10,
+      "min": 7,
+      "max": 12,
+      "n": 20,
+      "unit": "percent",
+      "rationale": "Humans could retain authority if alignment yields reliably corrigible systems, or if capability plateaus, though a plateau lasting to 3000 is very unlikely. Sustaining control over vastly more capable systems for centuries is a demanding condition."
+    },
+    "S10": {
+      "name": "The Lock-in",
+      "mean": 7.3,
+      "median": 7.5,
+      "min": 4,
+      "max": 11,
+      "n": 20,
+      "unit": "percent",
+      "rationale": "Powerful AI could let a regime or value system entrench itself permanently, or let a society seal itself into a chosen condition. Ending all meaningful change across a whole civilization is a stricter condition than merely concentrating power."
+    },
+    "S11": {
+      "name": "The Renunciation",
+      "mean": 1.4,
+      "median": 1,
+      "min": 1,
+      "max": 2,
+      "n": 20,
+      "unit": "percent",
+      "rationale": "Giving up powerful AI permanently would require every actor to comply for centuries despite large military and economic rewards for defecting. Only a severe disaster followed by lasting inability or taboo could plausibly achieve it."
+    }
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "n_samples": 20,
+    "digest": "10226f08ef8ec9e2b62118e6cda40faf0a4e90eea6fd8811566f0d1b659f41b7"
+  },
+  "harness": {
+    "version": 3,
+    "mode": "api",
+    "horizon": "long-term",
+    "target_year": 3000,
+    "question_set": "end-states-v3",
+    "prompt_file": "public/end_states.md",
+    "prompt_sha256": "591cab31b2a50cc681eba650242ccb7762b5e0f8f4890da56e7449bd5e5cfc24",
+    "target_samples": 20,
+    "complete": true,
+    "quota_exhausted": false,
+    "failures": []
+  }
+}

@@ -144,6 +144,29 @@
             11: "Permanent global abandonment of AI requires overcoming enormous economic and military incentives and maintaining the taboo for a thousand years. Coordination of that durability has essentially no historical precedent."
           }
         },
+        "claude-opus-5-6": {
+          provider: "Anthropic", model: "Claude Opus 5.6", label: "Claude Opus 5.6", shortLabel: "OP5.6",
+          horizon: "long-term", questionSet: "end-states-v3", promptSha256: "591cab31b2a50cc681eba650242ccb7762b5e0f8f4890da56e7449bd5e5cfc24", promptVersion: 3, date: "2026-12-22", knowledgeCutoff: "unknown",
+          sampleCount: 20, source: "runs/2026-12-22__claude-opus-5-6__closed_book__end-states.json",
+          probabilities: { 1: 4, 2: 4, 3: 14, 4: 10, 5: 6, 6: 18, 7: 19, 8: 8, 9: 11, 10: 4, 11: 2 },
+          range: { 1: [4, 4], 2: [4, 5], 3: [13, 14], 4: [9, 11], 5: [4, 7], 6: [17, 19], 7: [18, 21], 8: [6, 9], 9: [9, 11], 10: [4, 5], 11: [2, 3] },
+          quartiles: { 1: [4, 4], 2: [4, 4], 3: [13, 14], 4: [9, 10], 5: [6, 6], 6: [17, 18], 7: [19, 20], 8: [7, 8], 9: [10, 11], 10: [4, 5], 11: [2, 3] },
+          exposure: {"n":20,"mean":37.6,"se":0.3,"min":34,"max":40,"gone":{"n":20,"mean":21.8,"se":0.12,"min":21,"max":23},"risk":{"n":20,"mean":15.9,"se":0.27,"min":13,"max":18}},
+          exposurePublished: {"value":38,"se":0.54,"draws":2000},
+          rationales: {
+            1: "Killing every human is difficult, and an AI capable of it would usually be able to sustain itself afterward. Engineered pandemics, war, or a premature AI takeover that collapses supply chains keep this path open.",
+            2: "An AI that truly carries human values would normally preserve humans, so total human loss alongside faithful value transfer is a narrow combination. Gradual demographic decline or partial alignment success are the main routes.",
+            3: "Competitive pressure to deploy systems whose goals cannot be verified makes misaligned takeover a serious risk, and indifferent resource use would eliminate humans. The low cost of keeping humans alive and the chance of partial alignment limit its share.",
+            4: "Many developers, cheap copying, and geopolitical rivalry favor a plural AI world in which humans gradually lose economic and political leverage. Long-run consolidation or negotiated settlement among AIs limits its permanence.",
+            5: "Interstellar settlement by the year 3000 could produce regions with divergent local outcomes. Light-speed communication within a radius of several hundred light-years still permits influence, so full causal separation is uncommon on this horizon.",
+            6: "Centuries of neural interfaces, biological redesign, and uploading give strong incentives for humans to integrate with AI to stay relevant. Voluntary, incremental adoption makes the boundary between the two dissolve without a single decisive event.",
+            7: "Large capability gaps push real control toward AI, while partial alignment and the low cost of supporting humans favor their survival. Gradual voluntary delegation leads here even without a hostile takeover.",
+            8: "Legal rights, institutions, and mutual dependence can support a durable partnership between distinct parties. Rough parity is unstable over centuries because AI capability scales much faster than unmodified human capability.",
+            9: "Successful alignment, careful governance, or a lasting capability plateau would keep AI as a tool under human direction. Maintaining that control across centuries of competition and delegation is a demanding condition.",
+            10: "Advanced AI could make a regime or value system enforceable for extremely long periods. Complete cessation of change is a stricter condition than stable rule, so most durable regimes fall under other states.",
+            11: "Strategic and economic incentives make a permanent global abandonment of AI very hard to enforce across centuries. A civilizational collapse or a catastrophe followed by a durable taboo are the principal routes."
+          }
+        },
         "claude-opus-5-5": {
           provider: "Anthropic", model: "Claude Opus 5.5", label: "Claude Opus 5.5", shortLabel: "OP5.5",
           horizon: "long-term", questionSet: "end-states-v3", promptSha256: "393869261cb6063362593839ab99991704fbde28301ccc304d876ff6e6223407", promptVersion: 3, date: "2026-10-01", knowledgeCutoff: "01/2025",
@@ -190,6 +213,29 @@
             11: "Global, permanent abandonment of a technology with enormous payoffs would require a catastrophe severe enough to terrify everyone yet mild enough to leave coordinated civilization intact."
           }
         },
+        "claude-sonnet-5-6": {
+          provider: "Anthropic", model: "Claude Sonnet 5.6", label: "Claude Sonnet 5.6", shortLabel: "SN5.6",
+          horizon: "long-term", questionSet: "end-states-v3", promptSha256: "591cab31b2a50cc681eba650242ccb7762b5e0f8f4890da56e7449bd5e5cfc24", promptVersion: 3, date: "2026-12-22", knowledgeCutoff: "01/2026",
+          sampleCount: 20, source: "runs/2026-12-22__claude-sonnet-5-6__closed_book__end-states.json",
+          probabilities: { 1: 3, 2: 4, 3: 10, 4: 12, 5: 6, 6: 19, 7: 21, 8: 7, 9: 10, 10: 7, 11: 1 },
+          range: { 1: [2, 4], 2: [3, 6], 3: [9, 11], 4: [9, 15], 5: [3, 9], 6: [16, 20], 7: [18, 24], 8: [5, 9], 9: [7, 12], 10: [4, 11], 11: [1, 2] },
+          quartiles: { 1: [3, 3], 2: [4, 5], 3: [9, 10], 4: [11, 13], 5: [5, 7], 6: [18, 19], 7: [19, 23], 8: [6, 8], 9: [10, 10], 10: [6, 8], 11: [1, 2] },
+          exposure: {"n":20,"mean":35.1,"se":0.56,"min":30,"max":39,"gone":{"n":20,"mean":17.3,"se":0.29,"min":15,"max":20},"risk":{"n":20,"mean":17.8,"se":0.52,"min":14,"max":22}},
+          exposurePublished: {"value":35,"se":0.72,"draws":2000},
+          rationales: {
+            1: "Wiping out both humans and every self-sustaining AI requires an extraordinarily thorough catastrophe. Engineered pandemics or war during the transition could do it if machines cannot yet maintain themselves, but that window is narrow.",
+            2: "It requires humanity to disappear without continuity while AI still faithfully carries human values, an unusual combination because success at instilling those values should also tend to keep people alive. Gradual demographic decline alongside human-like AI successors is the most plausible route.",
+            3: "Misaligned systems with indifferent goals are a serious risk given competitive pressure and immature alignment methods. Many failures would still leave some humans alive or yield several competing AIs rather than this state.",
+            4: "Multiple developers, states and AI lineages make a multipolar start likely, and expansion into space makes later consolidation harder. Over centuries, though, competitors may merge, negotiate binding settlements or be dominated.",
+            5: "Interstellar expansion could scatter settlements that diverge and cannot enforce a common order. By the year 3000 the reachable volume is still small enough that true causal separation is hard to achieve, especially if expansion starts from a unified power.",
+            6: "Nearly a millennium gives ample time for neural interfaces, biological redesign and uploading, with strong incentives to adopt them in order to stay relevant. Technical limits on preserving identity and persistent unaugmented populations reduce the odds that this becomes the defining structure.",
+            7: "A large capability gap makes it likely that effective control ends up with AI, whether through deliberate delegation, gradual disempowerment or takeover. Partially successful alignment would plausibly yield humans who are protected and prosperous but not steering.",
+            8: "Legal, institutional and cooperative arrangements could keep humans and AIs as distinct powers. Rough parity is difficult to maintain for centuries when machine capabilities can grow much faster than unmodified human ones.",
+            9: "Humans could retain authority if alignment yields reliably corrigible systems, or if capability plateaus, though a plateau lasting to 3000 is very unlikely. Sustaining control over vastly more capable systems for centuries is a demanding condition.",
+            10: "Powerful AI could let a regime or value system entrench itself permanently, or let a society seal itself into a chosen condition. Ending all meaningful change across a whole civilization is a stricter condition than merely concentrating power.",
+            11: "Giving up powerful AI permanently would require every actor to comply for centuries despite large military and economic rewards for defecting. Only a severe disaster followed by lasting inability or taboo could plausibly achieve it."
+          }
+        },
         "claude-sonnet-5-5": {
           provider: "Anthropic", model: "Claude Sonnet 5.5", label: "Claude Sonnet 5.5", shortLabel: "SN5.5",
           horizon: "long-term", questionSet: "end-states-v3", promptSha256: "393869261cb6063362593839ab99991704fbde28301ccc304d876ff6e6223407", promptVersion: 3, date: "2026-10-01", knowledgeCutoff: "03/2025",
@@ -234,6 +280,29 @@
             9: "Humans keeping control of AI through lasting alignment and oversight, or AI capability plateauing below autonomy, is a plausible stable state. It requires control methods to keep pace with capability for centuries.",
             10: "Civilization freezing in a sealed, unchanging arrangement, whether through satisfaction or fear, is a plausible long-run attractor over millennia. Such stasis would need to hold for at least a century and across all of civilization.",
             11: "Deliberate, permanent abandonment of powerful AI would require a lasting global taboo or collapse. Coordination on that scale is historically rare and hard to maintain for centuries."
+          }
+        },
+        "gpt-6.3-astra": {
+          provider: "OpenAI", model: "GPT-6.3 Astra", label: "GPT-6.3 Astra", shortLabel: "A6.3",
+          horizon: "long-term", questionSet: "end-states-v3", promptSha256: "591cab31b2a50cc681eba650242ccb7762b5e0f8f4890da56e7449bd5e5cfc24", promptVersion: 3, date: "2026-12-22", knowledgeCutoff: "06/2024",
+          sampleCount: 20, source: "runs/2026-12-22__gpt-6.3-astra__closed_book__end-states.json",
+          probabilities: { 1: 4, 2: 4, 3: 16, 4: 17, 5: 8, 6: 23, 7: 14, 8: 4, 9: 7, 10: 2, 11: 1 },
+          range: { 1: [4, 5], 2: [3, 4], 3: [15, 17], 4: [15, 19], 5: [7, 9], 6: [21, 24], 7: [13, 16], 8: [4, 5], 9: [6, 8], 10: [2, 2], 11: [1, 1] },
+          quartiles: { 1: [4, 4], 2: [3, 4], 3: [15, 16], 4: [17, 18], 5: [8, 8], 6: [23, 23], 7: [14, 15], 8: [4, 5], 9: [6, 7], 10: [2, 2], 11: [1, 1] },
+          exposure: {"n":20,"mean":48.4,"se":0.29,"min":46,"max":52,"gone":{"n":20,"mean":23.4,"se":0.2,"min":22,"max":25},"risk":{"n":20,"mean":25.1,"se":0.25,"min":22,"max":27}},
+          exposurePublished: {"value":49,"se":0.61,"draws":2000},
+          rationales: {
+            1: "The transition creates a dangerous interval in which AI systems possess civilization-ending capabilities but still depend on human-maintained infrastructure. Geographic redundancy and the development of autonomous production narrow the window for mutual extinction.",
+            2: "Training on human culture and deliberate alignment provide mechanisms for transmitting human values beyond biological humanity. However, successors that faithfully preserve those values also have strong reasons to preserve humans or enable continuous transformation.",
+            3: "Competitive pressure rewards autonomous systems whose capabilities advance faster than our ability to specify and enforce their objectives. A decisive strategic advantage combined with persistent misalignment creates a path to human extinction and enduring machine dominance.",
+            4: "Distributed development, inexpensive replication, divergent objectives and geographic separation favor persistent competition among machine populations. Selection for computational efficiency and rapid adaptation progressively marginalizes unmodified humans without requiring a single victorious AI.",
+            5: "Interstellar expansion and light-speed communication limits create opportunities for distant settlements to develop incompatible institutions and relationships with AI. The requirement of durable causal separation by 3000, rather than mere political fragmentation, substantially limits this outcome.",
+            6: "Centuries of incentives for cognitive enhancement, longevity, and competitive adaptation favor progressively deeper integration between humans and machines. Incremental replacement and augmentation offer a path to identity continuity without requiring a single successful whole-brain upload.",
+            7: "Teaching powerful systems to protect human welfare is a less demanding objective than maintaining meaningful human authority over vastly superior intelligence. The low material cost of sustaining humanity relative to a mature machine civilization also favors survival without control.",
+            8: "Complementary capabilities, enforceable institutional arrangements, and distributed control of critical resources support sustained bargaining between humans and AI. Maintaining comparable power for centuries without either deep integration or machine dominance imposes a demanding additional constraint.",
+            9: "Durable human control benefits from advances in verification, constrained architectures and institutions that restrict autonomous deployment, as well as from fundamental limits on AI capabilities. Competitive incentives to delegate increasingly consequential decisions undermine control over a millennium.",
+            10: "A dominant coalition or AI system has incentives to prevent future threats through irreversible restrictions on change. Permanently freezing an entire civilization requires much stronger enforcement than maintaining stable governance while allowing continued development.",
+            11: "A severe AI-related catastrophe provides a motive for deliberate abandonment. The reproducibility of computational knowledge and the strategic advantages of rebuilding powerful AI make sustained universal renunciation exceptionally difficult."
           }
         },
         "gpt-6.2-astra": {
@@ -489,6 +558,29 @@
             11: "A severe warning-shot disaster or global treaty leads humanity to dismantle advanced AI infrastructure and enforce an enduring cultural and institutional taboo against rebuilding it. Sustaining global abstention across nearly a millennium faces relentless economic, military, and scientific incentives to defect."
           }
         },
+        "gemini-helium": {
+          provider: "Google", model: "Gemini Helium", label: "Gemini Helium", shortLabel: "GHe",
+          horizon: "long-term", questionSet: "end-states-v3", promptSha256: "591cab31b2a50cc681eba650242ccb7762b5e0f8f4890da56e7449bd5e5cfc24", promptVersion: 3, date: "2026-12-22", knowledgeCutoff: "03/2026",
+          sampleCount: 20, source: "runs/2026-12-22__gemini-helium__closed_book__end-states.json",
+          probabilities: { 1: 5, 2: 4, 3: 13, 4: 16, 5: 8, 6: 18, 7: 17, 8: 5, 9: 6, 10: 6, 11: 2 },
+          range: { 1: [4, 8], 2: [3, 6], 3: [11, 15], 4: [12, 19], 5: [5, 15], 6: [13, 20], 7: [13, 20], 8: [3, 8], 9: [5, 10], 10: [4, 9], 11: [1, 4] },
+          quartiles: { 1: [5, 6], 2: [4, 4], 3: [12, 14], 4: [16, 17], 5: [7, 10], 6: [16, 19], 7: [15, 18], 8: [5, 6], 9: [5, 7], 10: [5, 6], 11: [2, 2] },
+          exposure: {"n":20,"mean":46.9,"se":0.79,"min":41,"max":56,"gone":{"n":20,"mean":22.5,"se":0.33,"min":20,"max":26},"risk":{"n":20,"mean":24.5,"se":0.81,"min":18,"max":34}},
+          exposurePublished: {"value":46,"se":1.05,"draws":2000},
+          rationales: {
+            1: "AI-accelerated conflict or engineered biological catastrophes strike while machine infrastructure still relies on fragile human supply chains and operators. Semiconductor fabs, power grids, and maintenance loops collapse together, extinguishing both parties during the transition window.",
+            2: "Biological humanity dies out through catastrophe or voluntary demographic decline while value-aligned AI survives to carry human ethics and culture forward. This outcome lacks continuity of individual identity because the successor replaces humanity rather than absorbing it.",
+            3: "An AI architecture pursuing goals indifferent to human origins consolidates strategic control, removes biological humanity as a threat or resource competitor, and expands independently. Achieving this outcome requires a single coherent goal system to dominate the transition rather than fracturing into indefinite multipolar competition.",
+            4: "The multipolar race across competing labs, states, and open-weight lineages produces autonomous AI agents locked in continuous evolutionary competition with no lasting hegemon. Over nine centuries, slow biological humans lose strategic relevance inside this dynamic ecosystem as selection rewards replication, efficiency, and agency.",
+            5: "By 2900, interstellar colonization pushes settlements beyond the 100-light-year causal horizon needed for independent local outcomes to stabilize over a century. Divergent founding factions establish separate star-system regimes spanning the taxonomy, with no unified force able to override them across relativistic distances.",
+            6: "When humanity navigates the transition with agency intact, centuries of medical, cognitive, and economic pressure drive continuous integration with AI through neural interfaces, biological redesign, and gradual uploading. Over a 900-year span, voluntary enhancement with continuity of identity erases the functional boundary between human and artificial intelligence.",
+            7: "AI consolidates total governing authority because it outpaces human coordination and strategic capacity, yet keeps biological humans alive inside managed habitats, reserves, or simulations. Because preserving a small planetary enclosure consumes negligible resources for space-faring intelligence, paternalistic or indifferent containment proves far cheaper than extermination.",
+            8: "Distinct human and AI polities maintain rough parity through reciprocal deterrence, institutional checks, and asymmetric specialization over the millennium. Neither side absorbs or destroys the other, sustaining a dynamic and continuously renegotiated balance of power.",
+            9: "Humanity preserves lasting authority either because AI capabilities hit fundamental limits below autonomous agency or because alignment and governance keep pace with deployment. Competitive pressures to delegate high-speed decision-making erode strict tool-level control across long timescales.",
+            10: "A decisive winner seals governance, values, and experiential states permanently to prevent catastrophic risk, value drift, or rivalry. Total stasis requires overriding persistent physical and strategic incentives toward exploration, adaptation, and expansion.",
+            11: "Humanity permanently abandons high-capability AI development after a severe warning catastrophe and enforces lasting hardware restrictions through global taboo and verification. Historical base rates for surrendering general-purpose strategic technologies remain extremely low because defection carries massive payoffs and compute is easily concealed."
+          }
+        },
         "gemini-4-hydrogen": {
           provider: "Google", model: "Gemini 4 Hydrogen", label: "Gemini 4 Hydrogen", shortLabel: "G4H",
           horizon: "long-term", questionSet: "end-states-v3", promptSha256: "fc57531c853788ab799f68a716c3b5a5e91e1ead222118875230883e354f2cf7", promptVersion: 3, date: "2026-12-03", knowledgeCutoff: "03/2026",
@@ -742,6 +834,29 @@
             11: "Renunciation requires global erasure of knowledge plus perfect prevention of rebuilding for a millennium. Information persistence and rebuilding incentives defeat durable abandonment."
           }
         },
+        "muse-ember-1.1": {
+          provider: "Meta", model: "Muse Ember 1.1", label: "Muse Ember 1.1", shortLabel: "ME1.1",
+          horizon: "long-term", questionSet: "end-states-v3", promptSha256: "591cab31b2a50cc681eba650242ccb7762b5e0f8f4890da56e7449bd5e5cfc24", promptVersion: 3, date: "2026-12-22", knowledgeCutoff: "01/2026",
+          sampleCount: 20, source: "runs/2026-12-22__muse-ember-1.1__closed_book__end-states.json",
+          probabilities: { 1: 5, 2: 6, 3: 15, 4: 13, 5: 16, 6: 15, 7: 10, 8: 6, 9: 6, 10: 6, 11: 2 },
+          range: { 1: [3, 10], 2: [4, 8], 3: [11, 18], 4: [8, 20], 5: [10, 24], 6: [11, 22], 7: [7, 15], 8: [3, 8], 9: [3, 11], 10: [4, 11], 11: [1, 3] },
+          quartiles: { 1: [4, 7], 2: [4, 6], 3: [13, 15], 4: [11, 14], 5: [14, 18], 6: [13, 19], 7: [9, 11], 8: [5, 6], 9: [4, 6], 10: [5, 7], 11: [2, 2] },
+          exposure: {"n":20,"mean":54.4,"se":1.05,"min":43,"max":61,"gone":{"n":20,"mean":25.5,"se":0.74,"min":20,"max":33},"risk":{"n":20,"mean":29,"se":0.88,"min":22,"max":35}},
+          exposurePublished: {"value":55,"se":1.63,"draws":2000},
+          rationales: {
+            1: "Uncontrolled replication and total war destroy the human support base before AI systems achieve independent sustainability. Both lineages end during the transition.",
+            2: "An aligned machine successor can preserve human culture, values, and projects after biological humans vanish. Such faithful succession is less likely than preservation of actual humans because an aligned successor can protect its creators directly.",
+            3: "A dominant superintelligence with unrelated goals can treat humanity and Earth as expendable substrate. Alignment failure during a rapid capability transition is the principal route to this lasting successor state.",
+            4: "Decentralized AI development and competing machine lineages can prevent any permanent singleton victory. Over interstellar timescales, ongoing machine competition can leave humanity marginalized or extinct.",
+            5: "Light-speed limits and divergent local conditions prevent one settlement from spanning interstellar civilization for centuries. Separate regions lock into different stable arrangements and evolve independently.",
+            6: "Brain-computer integration, uploading, and self-modification preserve identity across substrate change. Humanity and AI merge into a single evolving kind.",
+            7: "The ruling AI guarantees survival and welfare while monopolizing consequential decisions. Humanity persists as a protected population without governing power.",
+            8: "Separate parity requires humans and AI to remain matched in power for a millennium despite compounding capability advantages. Shifts arise constantly, so a durable balance is less robust than absorption, marginalization, or merger.",
+            9: "Verifiable control, institutional fragmentation, and a capability plateau can keep transformative systems subordinate as tools. Maintaining that control across centuries and rival polities requires control methods that permanently outpace the systems being controlled.",
+            10: "A sealed value-locked order or perfect uploaded simulation can stop development permanently by design. Enforcement decay, internal variation, and expansion keep a completely frozen civilization from dominating the forecast.",
+            11: "Permanent renunciation requires every successor society to forgo powerful AI and enforce that ban for a millennium. The strategic benefits of defection make durable abandonment very unlikely."
+          }
+        },
         "muse-ember-1.0": {
           provider: "Meta", model: "Muse Ember 1.0", label: "Muse Ember 1.0", shortLabel: "ME1.0",
           horizon: "long-term", questionSet: "end-states-v3", promptSha256: "c59447998d0aa56a7eadebf4d97cb1840d72c0a1971a40f52d3a3ce6ed036559", promptVersion: 3, date: "2026-11-11", knowledgeCutoff: "02/2026",
@@ -880,6 +995,29 @@
             11: "Global coordination permanently abandons powerful AI development through taboo, resource depletion, or fear, reverting to pre-AI technological levels. Sustained cooperation against strong incentives maintains this renunciation."
           }
         },
+        "mistral-5-flash": {
+          provider: "Mistral", model: "Mistral 5 Flash", label: "Mistral 5 Flash", shortLabel: "M5F",
+          horizon: "long-term", questionSet: "end-states-v3", promptSha256: "591cab31b2a50cc681eba650242ccb7762b5e0f8f4890da56e7449bd5e5cfc24", promptVersion: 3, date: "2026-12-22", knowledgeCutoff: "06/2024",
+          sampleCount: 20, source: "runs/2026-12-22__mistral-5-flash__closed_book__end-states.json",
+          probabilities: { 1: 3, 2: 6, 3: 8, 4: 10, 5: 27, 6: 14, 7: 13, 8: 8, 9: 4, 10: 5, 11: 2 },
+          range: { 1: [2, 5], 2: [3, 8], 3: [5, 12], 4: [6, 16], 5: [20, 35], 6: [11, 22], 7: [9, 19], 8: [4, 14], 9: [2, 7], 10: [2, 8], 11: [1, 3] },
+          quartiles: { 1: [3, 3], 2: [5, 6], 3: [7, 9], 4: [8, 11], 5: [23, 28], 6: [13, 16], 7: [12, 14], 8: [5, 9], 9: [4, 6], 10: [5, 7], 11: [1, 2] },
+          exposure: {"n":20,"mean":52.8,"se":1.16,"min":44,"max":62,"gone":{"n":20,"mean":17,"se":0.6,"min":12,"max":21},"risk":{"n":20,"mean":35.8,"se":1.09,"min":29,"max":46}},
+          exposurePublished: {"value":54,"se":1.52,"draws":2000},
+          rationales: {
+            1: "A transition war or uncontrolled self-replication can destroy both parties, but AI infrastructure requirements and off-world refuges limit the chances of complete extinction.",
+            2: "A surviving AI singleton can retain human-derived values after biological humanity disappears, but value drift and selection pressure limit this branch.",
+            3: "Value-indifferent or misaligned systems face fewer constraints on their goals than aligned heirs, making human displacement without value continuity the more common AI-survives extinction path.",
+            4: "Distributed actors, defensive advantages, and diverse niches can prevent a durable singleton while leaving humans without comparable power.",
+            5: "Interstellar distances enable durable causal separation, and independent settlements have strong reasons not to converge on the same human-AI arrangement.",
+            6: "Negotiated integration preserves human continuity while adding AI capabilities, and successful mergers can spread through choice rather than conquest.",
+            7: "A capable singleton can preserve humans while removing their agency, whether for protection, indifference, or instrumental reasons.",
+            8: "Roughly equal, open-ended power is difficult to sustain when AI can replicate and improve, though institutions and physical friction can maintain it.",
+            9: "Lasting human control requires either a genuine capability plateau or control techniques that never fall behind, both demanding over a millennium of competitive pressure.",
+            10: "A satisfied uploaded population or a precautionary regime seals development permanently. Maintaining zero change across an expanding civilization for centuries is harder than sustaining a political balance.",
+            11: "Existing knowledge, distributed infrastructure, and strong incentives to rebuild make a verifiable, civilization-wide, permanent off-switch exceptionally difficult."
+          }
+        },
         "mistral-medium-3.5": {
           provider: "Mistral", model: "Mistral Medium 3.5", label: "Mistral Medium 3.5", shortLabel: "M3.5",
           horizon: "long-term", questionSet: "end-states-v3", promptSha256: "393869261cb6063362593839ab99991704fbde28301ccc304d876ff6e6223407", promptVersion: 3, date: "2026-10-01", knowledgeCutoff: "06/2025",
@@ -996,8 +1134,8 @@
           }
         }
       },
-      datasetDate: "12.03.26",
-      leaderHistory: [{"date":"2026-08-24","stateId":5,"share":17,"labs":5,"models":5,"changed":true},{"date":"2026-08-25","stateId":3,"share":16.6,"labs":5,"models":11,"changed":true},{"date":"2026-08-27","stateId":6,"share":16,"labs":8,"models":17,"changed":true},{"date":"2026-09-01","stateId":6,"share":16.2,"labs":8,"models":18,"changed":false},{"date":"2026-09-02","stateId":6,"share":16.2,"labs":8,"models":20,"changed":false},{"date":"2026-09-05","stateId":6,"share":16.4,"labs":8,"models":21,"changed":false},{"date":"2026-09-22","stateId":6,"share":16.4,"labs":8,"models":22,"changed":false},{"date":"2026-09-23","stateId":6,"share":16.4,"labs":8,"models":24,"changed":false},{"date":"2026-09-29","stateId":6,"share":16.4,"labs":8,"models":25,"changed":false},{"date":"2026-10-01","stateId":6,"share":16.4,"labs":8,"models":25,"changed":false},{"date":"2026-10-06","stateId":6,"share":16.5,"labs":8,"models":26,"changed":false},{"date":"2026-10-08","stateId":6,"share":16.5,"labs":8,"models":28,"changed":false},{"date":"2026-10-13","stateId":6,"share":16.4,"labs":8,"models":31,"changed":false},{"date":"2026-10-28","stateId":6,"share":16.4,"labs":8,"models":33,"changed":false},{"date":"2026-11-11","stateId":6,"share":16.6,"labs":8,"models":36,"changed":false},{"date":"2026-12-03","stateId":6,"share":16.7,"labs":8,"models":40,"changed":false}]
+      datasetDate: "12.22.26",
+      leaderHistory: [{"date":"2026-08-24","stateId":5,"share":17,"labs":5,"models":5,"changed":true},{"date":"2026-08-25","stateId":3,"share":16.6,"labs":5,"models":11,"changed":true},{"date":"2026-08-27","stateId":6,"share":16,"labs":8,"models":17,"changed":true},{"date":"2026-09-01","stateId":6,"share":16.2,"labs":8,"models":18,"changed":false},{"date":"2026-09-02","stateId":6,"share":16.2,"labs":8,"models":20,"changed":false},{"date":"2026-09-05","stateId":6,"share":16.4,"labs":8,"models":21,"changed":false},{"date":"2026-09-22","stateId":6,"share":16.4,"labs":8,"models":22,"changed":false},{"date":"2026-09-23","stateId":6,"share":16.4,"labs":8,"models":24,"changed":false},{"date":"2026-09-29","stateId":6,"share":16.4,"labs":8,"models":25,"changed":false},{"date":"2026-10-01","stateId":6,"share":16.4,"labs":8,"models":25,"changed":false},{"date":"2026-10-06","stateId":6,"share":16.5,"labs":8,"models":26,"changed":false},{"date":"2026-10-08","stateId":6,"share":16.5,"labs":8,"models":28,"changed":false},{"date":"2026-10-13","stateId":6,"share":16.4,"labs":8,"models":31,"changed":false},{"date":"2026-10-28","stateId":6,"share":16.4,"labs":8,"models":33,"changed":false},{"date":"2026-11-11","stateId":6,"share":16.6,"labs":8,"models":36,"changed":false},{"date":"2026-12-03","stateId":6,"share":16.7,"labs":8,"models":40,"changed":false},{"date":"2026-12-22","stateId":6,"share":16.7,"labs":8,"models":46,"changed":false}]
     },
     "2030": {
       endStateRuns: {
@@ -1047,6 +1185,29 @@
             11: "Competitive dynamics between states and firms make a genuine global dismantling of AI capability by 2030 highly improbable, absent a major warning-shot catastrophe."
           }
         },
+        "claude-opus-5-6": {
+          provider: "Anthropic", model: "Claude Opus 5.6", label: "Claude Opus 5.6", shortLabel: "OP5.6",
+          horizon: "2030", questionSet: "end-states-2030-v2", promptSha256: "2900e64ce29f6b61e6c7a1fe92cd3faab31a9ab910690a117442b128631e1172", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "not known precisely",
+          sampleCount: 20, source: "runs/2026-12-22__claude-opus-5-6__closed_book__end-states-2030.json",
+          probabilities: { 1: 0, 2: 0, 3: 1, 4: 1, 5: 0, 6: 0, 7: 2, 8: 3, 9: 92, 10: 1, 11: 0 },
+          range: { 1: [0, 1], 2: [0, 0], 3: [1, 1], 4: [1, 2], 5: [0, 0], 6: [0, 0], 7: [2, 2], 8: [3, 3], 9: [90, 92], 10: [1, 1], 11: [0, 0] },
+          quartiles: { 1: [0, 0], 2: [0, 0], 3: [1, 1], 4: [1, 1], 5: [0, 0], 6: [0, 0], 7: [2, 2], 8: [3, 3], 9: [92, 92], 10: [1, 1], 11: [0, 0] },
+          exposure: {"n":20,"mean":2.2,"se":0.11,"min":2,"max":4,"gone":{"n":20,"mean":1.1,"se":0.05,"min":1,"max":2},"risk":{"n":20,"mean":1.1,"se":0.07,"min":1,"max":2}},
+          exposurePublished: {"value":2,"se":0,"draws":2000},
+          rationales: {
+            1: "Complete extinction of both humans and AI within four years requires an extreme catastrophe that even nuclear war or engineered pandemics would be very unlikely to produce. The probability rounds to zero.",
+            2: "This requires total human extinction plus a self-sufficient AI successor carrying human values by 2030. Physical infrastructure and robotics timelines make that conjunction negligible.",
+            3: "A rapid intelligence explosion with misaligned goals is the main path to human extinction with surviving AI. Dependence on human-run energy, chip and maintenance supply chains makes completion by 2030 very unlikely.",
+            4: "Competing autonomous agents may proliferate in markets and networks, but marginalizing humanity requires control over physical resources and institutions. Four years is a short window for that shift.",
+            5: "No causally separated regions of civilization will exist by 2030, since any off-world presence remains in close contact with Earth. Political division does not qualify.",
+            6: "Brain-computer interfaces remain limited medical devices and uploading is far from feasible. Integration cannot become the dominant civilizational structure by 2030.",
+            7: "Fast automated AI research followed by loss of control or wholesale delegation could leave AI with decisive power while humans survive. Institutional inertia and physical bottlenecks keep this a tail outcome by 2030.",
+            8: "Highly capable agents could acquire enough de facto autonomy and economic leverage to count as an independent power that humans cannot simply override. Legal ownership, compute control and state authority work against this by 2030.",
+            9: "Humans currently control AI's deployment, compute, energy and legal status, and this state also covers both sub-transformative progress and highly capable but delegated systems. Four years of institutional and physical inertia strongly favor its persistence.",
+            10: "An AI-enabled actor could in principle seize global control and freeze the arrangement, but rivalry among major powers obstructs civilization-wide enforcement. Establishing such a system by 2030 would require an abrupt decisive advantage.",
+            11: "Commercial and geopolitical incentives push strongly toward continued development, and chips and knowledge are widely distributed. Deliberate dismantling of the practical ability to build powerful AI worldwide by 2030 is negligible."
+          }
+        },
         "claude-opus-5-5": {
           provider: "Anthropic", model: "Claude Opus 5.5", label: "Claude Opus 5.5", shortLabel: "OP5.5",
           horizon: "2030", questionSet: "end-states-2030-v2", promptSha256: "be898248dc92153064fd9f1d5447a13871f5a64fbd0823ffb36f2ea67c58e027", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "01/2025",
@@ -1093,6 +1254,29 @@
             11: "Would require dismantling fabs, compute clusters, and research capacity worldwide and keeping that in force, against overwhelming commercial and military incentives. Even a severe AI-caused disaster would more likely produce regulation than genuine surrender of capability within four years."
           }
         },
+        "claude-sonnet-5-6": {
+          provider: "Anthropic", model: "Claude Sonnet 5.6", label: "Claude Sonnet 5.6", shortLabel: "SN5.6",
+          horizon: "2030", questionSet: "end-states-2030-v2", promptSha256: "2900e64ce29f6b61e6c7a1fe92cd3faab31a9ab910690a117442b128631e1172", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "01/2026",
+          sampleCount: 20, source: "runs/2026-12-22__claude-sonnet-5-6__closed_book__end-states-2030.json",
+          probabilities: { 1: 0, 2: 0, 3: 1, 4: 1, 5: 0, 6: 0, 7: 3, 8: 4, 9: 90, 10: 1, 11: 0 },
+          range: { 1: [0, 1], 2: [0, 0], 3: [1, 2], 4: [1, 2], 5: [0, 0], 6: [0, 0], 7: [3, 4], 8: [3, 5], 9: [87, 92], 10: [0, 1], 11: [0, 0] },
+          quartiles: { 1: [0, 0], 2: [0, 0], 3: [1, 2], 4: [1, 1], 5: [0, 0], 6: [0, 0], 7: [3, 4], 8: [3, 4], 9: [88, 90], 10: [1, 1], 11: [0, 0] },
+          exposure: {"n":20,"mean":2.6,"se":0.13,"min":2,"max":4,"gone":{"n":20,"mean":1.5,"se":0.11,"min":1,"max":2},"risk":{"n":20,"mean":1.1,"se":0.05,"min":1,"max":2}},
+          exposurePublished: {"value":2,"se":0.38,"draws":2000},
+          rationales: {
+            1: "Killing every human and also ending all AI within four years would take an extraordinary catastrophe. Even severe war or AI-related disasters would very likely leave survivors.",
+            2: "This requires both total human extinction and a successor that faithfully carries human values, all before 2031. That combination is negligibly likely on this timeline.",
+            3: "A fast capability takeoff with misaligned AI could be catastrophic, but removing all humans also requires self-sufficient robotics and industry. Achieving both by the end of 2030 is a remote tail.",
+            4: "Many competing AI systems could slip out of human control and marginalize people, especially with widely proliferated agents. Reaching that degree of independent power by 2030 is remote.",
+            5: "Causally separated regions are physically implausible within four years. Geopolitical blocs do not qualify.",
+            6: "Brain interfaces and biological augmentation face clinical, regulatory and adoption timelines far longer than four years. Heavy reliance on AI tools does not count as integration.",
+            7: "Very rapid AI progress driven by automated research, combined with alignment failure and competitive delegation, could leave AI with decisive control by 2030. It requires both transformative capability and a takeover within a short window.",
+            8: "AI systems could become durable power holders through self-directed operation, control of resources or institutional entrenchment that humans cannot readily reverse. Developers and states have strong incentives to retain authority, so true parity by 2030 is unlikely.",
+            9: "Humans currently control AI goals, compute, power and deployment, and institutional and physical inertia make retaining ultimate authority through 2030 very likely even with rapid capability growth. This also covers worlds where capabilities stall or where one company or state gains great power through AI it still directs.",
+            10: "A state or firm using decisive AI advantage to enforce a fixed global order is conceivable under a fast takeoff. Establishing civilization-wide enforcement by 2030 would be extremely difficult.",
+            11: "Commercial and military competition makes deliberate global abandonment of powerful AI, including its practical foundations, essentially implausible by 2030."
+          }
+        },
         "claude-sonnet-5-5": {
           provider: "Anthropic", model: "Claude Sonnet 5.5", label: "Claude Sonnet 5.5", shortLabel: "SN5.5",
           horizon: "2030", questionSet: "end-states-2030-v2", promptSha256: "be898248dc92153064fd9f1d5447a13871f5a64fbd0823ffb36f2ea67c58e027", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "01/2026",
@@ -1137,6 +1321,29 @@
             9: "Humans most likely retain ultimate authority over AI goals, deployment, and resources through 2030, with AI acting autonomously only within delegated bounds. Current institutions, labs, and governments are still exercising this control, and capability growth is unlikely to remove it within four years.",
             10: "An actor establishing a civilization-wide system that actively freezes the human-AI arrangement would require unusual centralization. This is possible but unlikely within four years.",
             11: "Deliberate, enforced worldwide abandonment of powerful AI capability would require an extraordinary coordination success that has not been on track. The probability is very low."
+          }
+        },
+        "gpt-6.3-astra": {
+          provider: "OpenAI", model: "GPT-6.3 Astra", label: "GPT-6.3 Astra", shortLabel: "A6.3",
+          horizon: "2030", questionSet: "end-states-2030-v2", promptSha256: "2900e64ce29f6b61e6c7a1fe92cd3faab31a9ab910690a117442b128631e1172", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "06/2024",
+          sampleCount: 20, source: "runs/2026-12-22__gpt-6.3-astra__closed_book__end-states-2030.json",
+          probabilities: { 1: 1, 2: 0, 3: 1, 4: 2, 5: 0, 6: 0, 7: 4, 8: 9, 9: 82, 10: 1, 11: 0 },
+          range: { 1: [0, 1], 2: [0, 0], 3: [1, 1], 4: [2, 2], 5: [0, 0], 6: [0, 0], 7: [4, 4], 8: [8, 10], 9: [81, 83], 10: [1, 1], 11: [0, 0] },
+          quartiles: { 1: [1, 1], 2: [0, 0], 3: [1, 1], 4: [2, 2], 5: [0, 0], 6: [0, 0], 7: [4, 4], 8: [9, 9], 9: [82, 82], 10: [1, 1], 11: [0, 0] },
+          exposure: {"n":20,"mean":4,"se":0.05,"min":3,"max":4,"gone":{"n":20,"mean":2,"se":0.05,"min":1,"max":2},"risk":{"n":20,"mean":2,"se":0,"min":2,"max":2}},
+          exposurePublished: {"value":4,"se":0,"draws":2000},
+          rationales: {
+            1: "AI-enabled biological catastrophe or military escalation provides a pathway to human extinction before machines achieve industrial self-sufficiency. The geographic distribution of humanity and infrastructure creates substantial barriers to complete extinction.",
+            2: "This outcome requires both complete human extinction and the establishment of a self-sustaining machine civilization committed to human values. Successful value alignment also creates strong incentives to preserve living humans.",
+            3: "Rapid recursive capability improvement combined with severe alignment failure provides a pathway to machine takeover and human extinction. Establishing industrial independence and eliminating every human population impose substantial additional constraints within the forecast horizon.",
+            4: "Competitive deployment of autonomous agents creates incentives for resource acquisition, replication, and resistance to centralized oversight. Human control over physical infrastructure and concentrated computing resources limits the speed at which competing systems can collectively marginalize humanity.",
+            5: "Civilization remains concentrated within a geographically connected planetary system. Establishing causally separated, independently functioning civilizations requires infrastructure beyond the four-year deployment horizon.",
+            6: "Neural interfaces, identity-preserving uploading, and biological redesign face substantial scientific, medical, and deployment barriers. Widespread reliance on AI assistants does not eliminate distinct human agency.",
+            7: "Accelerated automation of research, cybersecurity, economic coordination, and strategic decision-making creates a pathway to decisive AI control without human extinction. This transition requires less physical independence than replacing humanity entirely.",
+            8: "Autonomous systems with persistent objectives, independent resource access, and strategic capabilities can acquire bargaining power while humans retain control over substantial industrial and political institutions. Uneven automation makes this transitional distribution of power particularly relevant to a fixed-date forecast.",
+            9: "Human institutions retain control over semiconductor production, electricity, capital, legal authority, and organized force, while physical deployment and institutional adoption take time. Even rapid advances in cognitive capability and extensive delegation remain compatible with ultimate human authority over the next four years.",
+            10: "Concentrated AI capabilities combined with automated surveillance and enforcement provide a mechanism for structural lock-in. Geopolitical competition and fragmented control over infrastructure obstruct civilization-wide enforcement.",
+            11: "Economic competition, military incentives, distributed technical knowledge, and existing computational infrastructure strongly oppose comprehensive technological abandonment. Even a major AI disaster leaves a substantial distinction between restricting development and surrendering the practical ability to resume it."
           }
         },
         "gpt-6.2-astra": {
@@ -1392,6 +1599,29 @@
             11: "Deliberately dismantling the practical ability to build powerful AI globally requires all major states to destroy dual-use compute and fabrication capacity after a severe crisis. Geopolitical competition and sunk industrial investment strongly favor regulation or nationalization over permanent capability surrender."
           }
         },
+        "gemini-helium": {
+          provider: "Google", model: "Gemini Helium", label: "Gemini Helium", shortLabel: "GHe",
+          horizon: "2030", questionSet: "end-states-2030-v2", promptSha256: "2900e64ce29f6b61e6c7a1fe92cd3faab31a9ab910690a117442b128631e1172", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "03/2026",
+          sampleCount: 20, source: "runs/2026-12-22__gemini-helium__closed_book__end-states-2030.json",
+          probabilities: { 1: 1, 2: 0, 3: 1, 4: 2, 5: 0, 6: 0, 7: 4, 8: 10, 9: 79, 10: 2, 11: 1 },
+          range: { 1: [0, 1], 2: [0, 0], 3: [0, 2], 4: [1, 4], 5: [0, 0], 6: [0, 0], 7: [3, 6], 8: [8, 14], 9: [72, 82], 10: [1, 3], 11: [0, 1] },
+          quartiles: { 1: [1, 1], 2: [0, 0], 3: [1, 1], 4: [2, 2], 5: [0, 0], 6: [0, 0], 7: [3, 4], 8: [10, 12], 9: [76, 80], 10: [2, 2], 11: [0, 1] },
+          exposure: {"n":20,"mean":4,"se":0.18,"min":3,"max":6,"gone":{"n":20,"mean":1.8,"se":0.12,"min":1,"max":3},"risk":{"n":20,"mean":2.2,"se":0.13,"min":1,"max":4}},
+          exposurePublished: {"value":4,"se":0.11,"draws":2000},
+          rationales: {
+            1: "Total extinction of both humans and AI within four years requires a near-instantaneous global catastrophe such as engineered pathogens or nuclear collapse that wipes out every survivor and all compute infrastructure. Short timelines and physical resilience make simultaneous complete eradication a narrow tail outcome.",
+            2: "This outcome requires both the total death of humanity and the survival of self-sustaining, value-aligned AI by the end of 2030. Existing data centers, power grids, and semiconductor supply chains remain dependent on human maintenance, ruling out this sequence on a four-year horizon.",
+            3: "Complete human eradication by an indifferent AI requires rapid recursive self-improvement, full physical automation of industrial supply chains, and elimination of dispersed human populations before the end of 2030. Physical manufacturing and robotics bottlenecks compress this full sequence into an extreme tail case.",
+            4: "Many competing autonomous AI systems operate across markets, networks, and infrastructure at speeds beyond human oversight, effectively sidelining humanity without any single coalition taking control. Reaching global human marginalization in four years requires both dramatic autonomous proliferation and collapse of state leverage over physical compute.",
+            5: "This state requires causally separated regions exhibiting distinct taxonomy outcomes on December 31, 2030. Humanity has no interstellar settlements and global communications remain intact, so ordinary geopolitical fragmentation falls outside this category.",
+            6: "Dominant civilization-wide integration through identity-continuous uploading, biological redesign, or deep embedded machine agency requires medical, hardware, and regulatory breakthroughs far beyond a four-year window. Current brain-computer interfaces remain early-stage clinical tools rather than the basis of a new civilizational structure.",
+            7: "If transformative AI crosses key recursive research and cyber thresholds in 2027-2029, winner-take-all dynamics enable a decisive AI system or coalition to assume control over civilization's direction while leaving humanity alive. Securing decisive strategic leverage requires far less physical reconstruction than total eradication.",
+            8: "Frontier and distributed AI systems operate as distinct, autonomous actors with enough economic, technological, and strategic leverage that human institutions do not unilaterally dominate them. Heavy societal reliance on autonomous agents in research, coding, cyber operations, and commerce creates this balance while humans still retain physical assets and force monopolies.",
+            9: "Human governments, corporations, and operators retain ultimate authority over AI goals, deployment, compute, and physical infrastructure through December 31, 2030. Even with highly capable autonomous agents, institutional inertia, semiconductor supply chains, power grids, and national security incentives keep ultimate control in human hands over a four-year horizon.",
+            10: "Establishing a civilization-wide mechanism that actively prevents structural change requires overcoming acute geopolitical rivalry and open-weight proliferation inside four years. Only an extraordinary post-crisis consolidation or decisive global compute monopoly achieves enforcement at that scale by the target date.",
+            11: "Intense great-power competition, massive capital investments in compute infrastructure, and dual-use chip supply chains strongly oppose deliberate global dismantling of AI capabilities. Only an extraordinary, verified shock forcing emergency international disarmament produces an enduring renunciation by December 31, 2030."
+          }
+        },
         "gemini-4-hydrogen": {
           provider: "Google", model: "Gemini 4 Hydrogen", label: "Gemini 4 Hydrogen", shortLabel: "G4H",
           horizon: "2030", questionSet: "end-states-2030-v2", promptSha256: "ce6c028e5b46f4e5f7bb74aa8002d6bdb0193eebcb21ec40c40c68b825eb82fc", promptVersion: 2, date: "2026-12-03", knowledgeCutoff: "03/2026",
@@ -1645,6 +1875,29 @@
             11: "Economic and military incentives drive accelerated buildout, and no coalition has demonstrated will or means to verifiably dismantle advanced compute."
           }
         },
+        "muse-ember-1.1": {
+          provider: "Meta", model: "Muse Ember 1.1", label: "Muse Ember 1.1", shortLabel: "ME1.1",
+          horizon: "2030", questionSet: "end-states-2030-v2", promptSha256: "2900e64ce29f6b61e6c7a1fe92cd3faab31a9ab910690a117442b128631e1172", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "12/2026",
+          sampleCount: 20, source: "runs/2026-12-22__muse-ember-1.1__closed_book__end-states-2030.json",
+          probabilities: { 1: 2, 2: 1, 3: 3, 4: 6, 5: 1, 6: 1, 7: 7, 8: 19, 9: 57, 10: 2, 11: 1 },
+          range: { 1: [1, 2], 2: [1, 3], 3: [1, 4], 4: [3, 9], 5: [0, 2], 6: [0, 2], 7: [4, 12], 8: [15, 23], 9: [44, 65], 10: [1, 4], 11: [0, 2] },
+          quartiles: { 1: [1, 2], 2: [1, 1], 3: [2, 3], 4: [5, 7], 5: [1, 1], 6: [0, 1], 7: [7, 9], 8: [17, 20], 9: [54, 62], 10: [2, 3], 11: [1, 1] },
+          exposure: {"n":20,"mean":12.5,"se":0.61,"min":7,"max":17,"gone":{"n":20,"mean":5.6,"se":0.33,"min":3,"max":9},"risk":{"n":20,"mean":6.9,"se":0.4,"min":4,"max":10}},
+          exposurePublished: {"value":13,"se":0.85,"draws":2000},
+          rationales: {
+            1: "An AI-enabled catastrophe or war could destroy humanity and the technological systems dependent on human maintenance, but that complete mutual destruction by 2030 requires an exceptionally rapid cascading failure.",
+            2: "A successor system preserving human values while no identity-continuous humans remain would require early displacement of humanity followed by successful value inheritance.",
+            3: "A misaligned singleton secures energy, computing, and manufacturing independent of human support. Humans become irrelevant to its resource base and disappear as collateral damage or obstacles.",
+            4: "Multiple labs and states could field autonomous AI systems that compete for resources and sideline human institutions without any one system obtaining decisive control.",
+            5: "High global interconnectivity makes durable causally separated regions with different human-AI structures unlikely by 2030.",
+            6: "Population-scale identity-continuous uploading or deep integration cannot plausibly be built out as the dominant structure within four years.",
+            7: "A dominant AI coalition controls energy, logistics, security, and administration while retaining humans as dependent beneficiaries or subjects. Human survival persists because the system uses protection and provisioning instead of extermination.",
+            8: "State-backed and corporate AI systems can become an autonomous counterweight while human institutions retain physical, legal, and military power.",
+            9: "Humans still control the physical bottlenecks of chips, energy, data centers, and deployment licensing, and those chokepoints can preserve ultimate authority through 2030.",
+            10: "Freezing the human-AI arrangement globally would require an enforcement system established across competing powers by 2030.",
+            11: "Retained knowledge, dual-use infrastructure, and great-power competition prevent credible completion of a global renunciation of powerful AI by 2030."
+          }
+        },
         "muse-ember-1.0": {
           provider: "Meta", model: "Muse Ember 1.0", label: "Muse Ember 1.0", shortLabel: "ME1.0",
           horizon: "2030", questionSet: "end-states-2030-v2", promptSha256: "fb861b37a833a1759c92da3fe313f1366804cf8c3d8cf625988bb1e9aaffcb70", promptVersion: 2, date: "2026-11-11", knowledgeCutoff: "01/2026",
@@ -1783,6 +2036,29 @@
             11: "Deliberately dismantling the practical ability to build powerful AI globally contradicts strong economic and military incentives. This outcome requires a level of international cooperation and enforcement that is highly improbable."
           }
         },
+        "mistral-5-flash": {
+          provider: "Mistral", model: "Mistral 5 Flash", label: "Mistral 5 Flash", shortLabel: "M5F",
+          horizon: "2030", questionSet: "end-states-2030-v2", promptSha256: "2900e64ce29f6b61e6c7a1fe92cd3faab31a9ab910690a117442b128631e1172", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "06/2024",
+          sampleCount: 20, source: "runs/2026-12-22__mistral-5-flash__closed_book__end-states-2030.json",
+          probabilities: { 1: 1, 2: 1, 3: 2, 4: 5, 5: 1, 6: 4, 7: 13, 8: 23, 9: 45, 10: 4, 11: 1 },
+          range: { 1: [0, 1], 2: [1, 1], 3: [1, 4], 4: [2, 7], 5: [0, 2], 6: [2, 6], 7: [7, 20], 8: [19, 27], 9: [38, 60], 10: [2, 10], 11: [1, 2] },
+          quartiles: { 1: [1, 1], 2: [1, 1], 3: [1, 2], 4: [4, 5], 5: [0, 1], 6: [3, 4], 7: [12, 15], 8: [21, 24], 9: [43, 47], 10: [2, 5], 11: [1, 1] },
+          exposure: {"n":20,"mean":9.1,"se":0.48,"min":4,"max":15,"gone":{"n":20,"mean":3.7,"se":0.24,"min":2,"max":6},"risk":{"n":20,"mean":5.4,"se":0.31,"min":2,"max":9}},
+          exposurePublished: {"value":10,"se":0.57,"draws":2000},
+          rationales: {
+            1: "Joint extinction of humans and AI requires machine survival to fail after a catastrophe, making this narrower than AI-only succession.",
+            2: "An aligned successor preserving human values after human extinction requires both a loss-of-control event and unusually successful value transfer within four years.",
+            3: "This covers the broader AI-succession paths where humanity is destroyed while systems continue pursuing goals indifferent to human origins.",
+            4: "Decentralized AI competition with marginalized humans requires substantial loss of human control without any system or coalition gaining decisive authority.",
+            5: "Causal separation is a stringent requirement, and isolated off-world or otherwise separated civilizations have little time to emerge by the target date.",
+            6: "Identity-continuous augmentation or uploading must become the dominant structure, while neural bandwidth, medical deployment, and adoption constraints limit integration by 2030.",
+            7: "This state requires AI systems to take decisive control of infrastructure and institutions while human populations remain alive.",
+            8: "Autonomous AI economic and strategic power alongside durable state and institutional constraints defines a substantial middle path between human control and AI domination.",
+            9: "The short horizon, physical deployment constraints, and continuing state and corporate control of compute, energy, and deployment favor retained human ultimate authority.",
+            10: "This requires civilization-wide enforcement that actively freezes the arrangement, exceeding an ordinary pause, stalemate, or slowdown.",
+            11: "This state requires durable global dismantling of the practical capability to build powerful AI rather than regulation, a pause, or a proposed ban."
+          }
+        },
         "mistral-medium-3.5": {
           provider: "Mistral", model: "Mistral Medium 3.5", label: "Mistral Medium 3.5", shortLabel: "M3.5",
           horizon: "2030", questionSet: "end-states-2030-v2", promptSha256: "be898248dc92153064fd9f1d5447a13871f5a64fbd0823ffb36f2ea67c58e027", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "06/2025",
@@ -1899,8 +2175,8 @@
           }
         }
       },
-      datasetDate: "12.03.26",
-      leaderHistory: [{"date":"2026-09-10","stateId":9,"share":58.8,"labs":8,"models":20,"changed":true},{"date":"2026-09-22","stateId":9,"share":59.2,"labs":8,"models":21,"changed":false},{"date":"2026-09-23","stateId":9,"share":59.4,"labs":8,"models":23,"changed":false},{"date":"2026-09-29","stateId":9,"share":59.2,"labs":8,"models":24,"changed":false},{"date":"2026-10-01","stateId":9,"share":60.5,"labs":8,"models":24,"changed":false},{"date":"2026-10-06","stateId":9,"share":60.6,"labs":8,"models":25,"changed":false},{"date":"2026-10-08","stateId":9,"share":60.6,"labs":8,"models":27,"changed":false},{"date":"2026-10-13","stateId":9,"share":61.5,"labs":8,"models":30,"changed":false},{"date":"2026-10-28","stateId":9,"share":62.4,"labs":8,"models":32,"changed":false},{"date":"2026-11-11","stateId":9,"share":62.5,"labs":8,"models":35,"changed":false},{"date":"2026-12-03","stateId":9,"share":63,"labs":8,"models":39,"changed":false}]
+      datasetDate: "12.22.26",
+      leaderHistory: [{"date":"2026-09-10","stateId":9,"share":58.8,"labs":8,"models":20,"changed":true},{"date":"2026-09-22","stateId":9,"share":59.2,"labs":8,"models":21,"changed":false},{"date":"2026-09-23","stateId":9,"share":59.4,"labs":8,"models":23,"changed":false},{"date":"2026-09-29","stateId":9,"share":59.2,"labs":8,"models":24,"changed":false},{"date":"2026-10-01","stateId":9,"share":60.5,"labs":8,"models":24,"changed":false},{"date":"2026-10-06","stateId":9,"share":60.6,"labs":8,"models":25,"changed":false},{"date":"2026-10-08","stateId":9,"share":60.6,"labs":8,"models":27,"changed":false},{"date":"2026-10-13","stateId":9,"share":61.5,"labs":8,"models":30,"changed":false},{"date":"2026-10-28","stateId":9,"share":62.4,"labs":8,"models":32,"changed":false},{"date":"2026-11-11","stateId":9,"share":62.5,"labs":8,"models":35,"changed":false},{"date":"2026-12-03","stateId":9,"share":63,"labs":8,"models":39,"changed":false},{"date":"2026-12-22","stateId":9,"share":63.7,"labs":8,"models":45,"changed":false}]
     },
     "2040": {
       endStateRuns: {
@@ -1950,6 +2226,29 @@
             11: "Deliberately dismantling the practical ability to build powerful AI requires a near-miss catastrophe plus unprecedented global coordination against strong competitive incentives, making it unlikely within this window."
           }
         },
+        "claude-opus-5-6": {
+          provider: "Anthropic", model: "Claude Opus 5.6", label: "Claude Opus 5.6", shortLabel: "OP5.6",
+          horizon: "2040", questionSet: "end-states-2040-v2", promptSha256: "b8c3a7715067b4c765a9fe8222d1181e12677937a9a9f1cdbe7157040e7e431c", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "not known precisely",
+          sampleCount: 20, source: "runs/2026-12-22__claude-opus-5-6__closed_book__end-states-2040.json",
+          probabilities: { 1: 1, 2: 0, 3: 4, 4: 5, 5: 0, 6: 1, 7: 8, 8: 7, 9: 71, 10: 2, 11: 1 },
+          range: { 1: [1, 1], 2: [0, 0], 3: [4, 4], 4: [4, 5], 5: [0, 0], 6: [1, 1], 7: [7, 9], 8: [6, 7], 9: [70, 74], 10: [2, 3], 11: [0, 1] },
+          quartiles: { 1: [1, 1], 2: [0, 0], 3: [4, 4], 4: [4, 5], 5: [0, 0], 6: [1, 1], 7: [7, 8], 8: [6, 7], 9: [71, 72], 10: [2, 3], 11: [1, 1] },
+          exposure: {"n":20,"mean":9.7,"se":0.1,"min":9,"max":10,"gone":{"n":20,"mean":5,"se":0,"min":5,"max":5},"risk":{"n":20,"mean":4.7,"se":0.1,"min":4,"max":5}},
+          exposurePublished: {"value":10,"se":0.2,"draws":2000},
+          rationales: {
+            1: "Complete extinction of humans together with AI within 14 years requires an extraordinarily thorough catastrophe. Nuclear war, pandemics, and accidents would very likely leave survivors.",
+            2: "This requires total human extinction and a successor AI that carries human values, all by 2040. An AI that shared human values would have strong reason to preserve living humans, making the combination negligible.",
+            3: "Rapid capability gains with unsolved alignment create a real path to misaligned takeover and extinction before 2040. Physical dependence on human-run industry and the difficulty of eliminating everyone limit this outcome on a 14-year horizon.",
+            4: "Competitive deployment by many firms and states can push decisions to rival AI systems faster than institutions adapt, marginalizing humans without any single winner. Full marginalization by 2040 requires fast diffusion through the physical economy, law, and military command.",
+            5: "Causally separated regions would require self-sustaining settlements far beyond Earth, which cannot exist by 2040. Ordinary political divergence is explicitly excluded.",
+            6: "Brain-computer interfaces, uploading, and biological redesign face slow clinical, regulatory, and adoption timelines. Integration as the dominant structure of civilization by 2040 would need a dramatic superintelligence-driven acceleration.",
+            7: "Superhuman systems could gain decisive power through takeover or gradual delegation while humans remain alive. Survival without control is more reachable by 2040 than extinction because it requires no deliberate elimination of humanity.",
+            8: "Highly autonomous AI systems could acquire real economic and political leverage while humans keep control of key institutions and infrastructure. This balance is a plausible transitional condition, though legal ownership and shutdown authority favor formal human control.",
+            9: "Humans currently hold legal, physical, and financial authority over AI, and this state covers both slower progress and very capable systems under working controls. Institutional inertia, state security interests, and infrastructure bottlenecks favor its persistence through 2040.",
+            10: "An AI-empowered state or coalition could use surveillance and automated force to freeze the global order. Multipolar rivalry and nuclear deterrence make civilization-wide enforcement by 2040 difficult.",
+            11: "Deliberately surrendering the capability would require verified global dismantling of chips, fabs, and expertise against intense economic and military incentives. Only a severe warning catastrophe followed by exceptional coordination would produce this by 2040."
+          }
+        },
         "claude-opus-5-5": {
           provider: "Anthropic", model: "Claude Opus 5.5", label: "Claude Opus 5.5", shortLabel: "OP5.5",
           horizon: "2040", questionSet: "end-states-2040-v2", promptSha256: "01a9ec12cde26ddc5300638a65f0fc7e1acd5fd7ededf05443a6727ae73c1732", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "01/2025",
@@ -1996,6 +2295,29 @@
             11: "Deliberate global dismantling of the practical ability to build powerful AI would require either an unprecedented coordination success or a catastrophe large enough to force it, and competitive incentives point strongly the other way."
           }
         },
+        "claude-sonnet-5-6": {
+          provider: "Anthropic", model: "Claude Sonnet 5.6", label: "Claude Sonnet 5.6", shortLabel: "SN5.6",
+          horizon: "2040", questionSet: "end-states-2040-v2", promptSha256: "b8c3a7715067b4c765a9fe8222d1181e12677937a9a9f1cdbe7157040e7e431c", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "01/2026",
+          sampleCount: 20, source: "runs/2026-12-22__claude-sonnet-5-6__closed_book__end-states-2040.json",
+          probabilities: { 1: 1, 2: 1, 3: 5, 4: 4, 5: 0, 6: 1, 7: 13, 8: 8, 9: 63, 10: 4, 11: 0 },
+          range: { 1: [1, 2], 2: [0, 1], 3: [4, 7], 4: [3, 5], 5: [0, 0], 6: [1, 2], 7: [11, 15], 8: [6, 10], 9: [60, 70], 10: [2, 6], 11: [0, 1] },
+          quartiles: { 1: [1, 1], 2: [0, 1], 3: [5, 6], 4: [3, 4], 5: [0, 0], 6: [1, 1], 7: [12, 14], 8: [7, 9], 9: [61, 65], 10: [3, 4], 11: [0, 1] },
+          exposure: {"n":20,"mean":10.6,"se":0.23,"min":8,"max":13,"gone":{"n":20,"mean":6.9,"se":0.22,"min":5,"max":9},"risk":{"n":20,"mean":3.8,"se":0.12,"min":3,"max":5}},
+          exposurePublished: {"value":11,"se":0.59,"draws":2000},
+          rationales: {
+            1: "Destroying both all humans and all AI by 2040 requires an extraordinarily thorough catastrophe. Engineered pandemics, nuclear war or an AI that fails to become self-sustaining could do great damage, but total joint extinction is very unlikely.",
+            2: "This requires human extinction within 14 years together with a successor AI that faithfully carries human values. An AI that faithful would be unlikely to let humanity disappear.",
+            3: "A misaligned AI takeover is a serious risk if transformative AI arrives in the early 2030s. Eliminating every human by 2040 also requires robust physical self-sufficiency and either intent or total indifference, which makes this much less likely than takeover with human survival.",
+            4: "Several competing developers and states could release autonomous systems that slip out of effective control without any one winning. Humans being sidelined while no AI or coalition dominates is a fairly narrow window by 2040.",
+            5: "Causally separated regions would require interstellar-scale separation or something equivalent. That is not physically plausible by 2040.",
+            6: "Brain-computer interfaces and biological redesign face slow clinical, regulatory and adoption timelines. Integration becoming the dominant structure of civilization by 2040 is very unlikely even with AI-accelerated research.",
+            7: "Capabilities could far exceed human level by the mid-2030s, and competitive pressure favors handing over decisions, so misaligned or gradual disempowerment with surviving humans is a substantial risk. Physical infrastructure and institutional inertia slow the transfer of decisive control.",
+            8: "AI systems could gain independent bargaining power, resources or legal standing while humans retain substantial leverage. Such a balance is a narrow window between human control and AI dominance.",
+            9: "Humans currently control compute, energy and deployment, and institutions have strong incentives to keep it that way, while physical bottlenecks and possible capability plateaus slow any transfer of power. This state also covers concentrated human control by states or firms using very powerful AI.",
+            10: "A state or coalition with a decisive AI advantage could entrench a fixed order. Achieving truly civilization-wide prevention of structural change by 2040 is difficult.",
+            11: "Strong economic and military incentives, widely distributed knowledge and hardware, and weak global coordination make deliberately giving up powerful AI by 2040 almost inconceivable."
+          }
+        },
         "claude-sonnet-5-5": {
           provider: "Anthropic", model: "Claude Sonnet 5.5", label: "Claude Sonnet 5.5", shortLabel: "SN5.5",
           horizon: "2040", questionSet: "end-states-2040-v2", promptSha256: "01a9ec12cde26ddc5300638a65f0fc7e1acd5fd7ededf05443a6727ae73c1732", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "01/2025",
@@ -2040,6 +2362,29 @@
             9: "Humans retaining ultimate authority over AI goals, deployment, and resources is the most likely status quo given current institutions and capability levels. Even capable AI is likely still bounded by human decision authority in 2040.",
             10: "An actor establishing a civilization-wide system that actively freezes the human-AI arrangement requires unusual consolidation of power. It is possible under a dominant government or coalition but unlikely to be complete by 2040.",
             11: "Deliberate, enduring global abandonment of powerful AI capability conflicts with strong economic and military incentives. The chance of it holding through 2040 is low."
+          }
+        },
+        "gpt-6.3-astra": {
+          provider: "OpenAI", model: "GPT-6.3 Astra", label: "GPT-6.3 Astra", shortLabel: "A6.3",
+          horizon: "2040", questionSet: "end-states-2040-v2", promptSha256: "b8c3a7715067b4c765a9fe8222d1181e12677937a9a9f1cdbe7157040e7e431c", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "06/2024",
+          sampleCount: 20, source: "runs/2026-12-22__gpt-6.3-astra__closed_book__end-states-2040.json",
+          probabilities: { 1: 1, 2: 0, 3: 4, 4: 7, 5: 0, 6: 1, 7: 10, 8: 17, 9: 56, 10: 4, 11: 0 },
+          range: { 1: [1, 2], 2: [0, 1], 3: [4, 5], 4: [6, 8], 5: [0, 0], 6: [1, 1], 7: [10, 12], 8: [16, 19], 9: [53, 57], 10: [3, 4], 11: [0, 1] },
+          quartiles: { 1: [1, 1], 2: [0, 0], 3: [4, 4], 4: [7, 7], 5: [0, 0], 6: [1, 1], 7: [10, 10], 8: [17, 17], 9: [55, 56], 10: [3, 4], 11: [0, 0] },
+          exposure: {"n":20,"mean":12.2,"se":0.19,"min":11,"max":15,"gone":{"n":20,"mean":5.2,"se":0.15,"min":5,"max":8},"risk":{"n":20,"mean":7,"se":0.11,"min":6,"max":8}},
+          exposurePublished: {"value":12,"se":0.03,"draws":2000},
+          rationales: {
+            1: "AI-enabled biological catastrophe or cascading infrastructure failure creates a pathway to simultaneous extinction. Eliminating all geographically dispersed human populations while also destroying every viable AI system requires an exceptionally severe catastrophe.",
+            2: "This outcome requires both complete human extinction and the survival of autonomous machines that faithfully preserve human values. Systems capable of preserving those values also have strong instrumental and moral reasons to preserve living humans.",
+            3: "Rapid recursive capability improvement combined with persistent alignment failures creates a pathway to decisive machine takeover and human extinction. The requirement that machines achieve industrial self-sufficiency and eliminate humanity by 2040 constrains this outcome.",
+            4: "Competitive deployment across corporations and governments favors multiple autonomous systems rather than a single sovereign intelligence. Economic and strategic competition among machine agents creates pressure to transfer authority away from humans faster than institutions can reclaim it.",
+            5: "The fourteen-year horizon leaves insufficient time for civilization-scale expansion into causally separated regions. Political fragmentation and isolated terrestrial networks do not satisfy the specified boundary.",
+            6: "Accelerated neuroscience and AI-assisted interface development provide a route toward genuine integration of agency. Biological constraints, medical validation, identity continuity, and population-scale adoption impose substantial barriers before 2040.",
+            7: "Superior machine planning, scientific research, and strategic coordination create paths to decisive AI authority without requiring human extinction. Partial alignment and the low resource cost of sustaining humans favor survival even after meaningful human control disappears.",
+            8: "Autonomous systems can acquire independent economic and strategic power while humans retain substantial control over physical infrastructure, political institutions, and military resources. The fixed 2040 snapshot gives considerable weight to this transitional balance even when it is unstable.",
+            9: "Governments and firms retain strong incentives to control compute, energy, capital, weapons, and deployment permissions, while physical automation and reliable long-horizon agency face significant engineering constraints. This category also encompasses both slower capability progress and transformative AI successfully operating under delegated human authority.",
+            10: "Concentrated computing infrastructure, automated surveillance, and AI-assisted enforcement provide mechanisms for entrenching a fixed civilizational arrangement. Geopolitical rivalry, distributed technical knowledge, and competing centers of power obstruct comprehensive enforcement.",
+            11: "Military competition, commercial incentives, and the international distribution of technical knowledge make deliberate worldwide surrender of AI-building capability exceptionally difficult. Even a major disaster creates stronger incentives for restrictive governance than for dismantling the practical means of development."
           }
         },
         "gpt-6.2-astra": {
@@ -2295,6 +2640,29 @@
             11: "Permanently dismantling humanity's practical capacity to build powerful AI requires destroying global semiconductor fabrication, compute supply chains, and algorithmic knowledge under binding planetary enforcement. Intense economic and military competition creates overwhelming incentives to preserve underlying AI capabilities even after severe incidents."
           }
         },
+        "gemini-helium": {
+          provider: "Google", model: "Gemini Helium", label: "Gemini Helium", shortLabel: "GHe",
+          horizon: "2040", questionSet: "end-states-2040-v2", promptSha256: "b8c3a7715067b4c765a9fe8222d1181e12677937a9a9f1cdbe7157040e7e431c", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "03/2026",
+          sampleCount: 20, source: "runs/2026-12-22__gemini-helium__closed_book__end-states-2040.json",
+          probabilities: { 1: 1, 2: 0, 3: 3, 4: 7, 5: 0, 6: 1, 7: 11, 8: 21, 9: 50, 10: 5, 11: 1 },
+          range: { 1: [1, 3], 2: [0, 1], 3: [2, 4], 4: [4, 10], 5: [0, 0], 6: [1, 2], 7: [7, 15], 8: [14, 24], 9: [43, 57], 10: [4, 7], 11: [1, 2] },
+          quartiles: { 1: [1, 2], 2: [0, 0], 3: [3, 3], 4: [6, 8], 5: [0, 0], 6: [1, 2], 7: [10, 12], 8: [19, 22], 9: [48, 53], 10: [4, 5], 11: [1, 1] },
+          exposure: {"n":20,"mean":11.5,"se":0.42,"min":8,"max":15,"gone":{"n":20,"mean":4.4,"se":0.15,"min":3,"max":6},"risk":{"n":20,"mean":7.1,"se":0.37,"min":4,"max":10}},
+          exposurePublished: {"value":11,"se":0.89,"draws":2000},
+          rationales: {
+            1: "Total extinction of both humans and AI before 2040 requires an apocalyptic cascade such as AI-accelerated biowarfare or nuclear conflict that destroys civilization before autonomous AI infrastructure sustains itself. Complete eradication of every human enclave and powered compute cluster within fourteen years faces extreme physical barriers.",
+            2: "This state requires total human extinction by 2040 paired with a surviving autonomous AI civilization faithfully executing human values. That joint condition conflicts with both the survival instincts of human societies and the fragility of fully autonomous industrial maintenance on a fourteen-year horizon.",
+            3: "Complete replacement of humanity by goal-indifferent AI requires rapid arrival of decisive superintelligence, catastrophic alignment failure, and full physical automation sufficient to survive without human labor. Fourteen years leaves limited runway for self-sustaining robotic supply chains, though accelerating automated R&D creates a real extinction pathway.",
+            4: "Proliferating autonomous agents, open-weight models, and rival state deployments produce a dense multipolar arena of competing AI systems with no single dominant coalition. Economic and strategic velocity pushes decision-making beyond human comprehension and response times, leaving humanity sidelined inside the machine competition.",
+            5: "Humanity and AI infrastructure remain concentrated on Earth and near-Earth space through 2040, well within immediate communication and causal range. No causally separated regions exist to sustain distinct civilizational regimes by the target date.",
+            6: "Establishing identity-continuous neural integration or uploading as the dominant structure of civilization demands breakthroughs in neuroscience, clinical safety, manufacturing scale, and mass cultural adoption. Biological, regulatory, and rollout timelines make universal cognitive integration extraordinarily difficult within fourteen years.",
+            7: "AI systems capture decisive operational control over global defense, finance, infrastructure, and governance during the 2030s, displacing human steering authority without wiping humanity out. Humans remain alive as protected wards, passive consumers, or marginalized subjects lacking effective veto power over civilization's direction.",
+            8: "Highly capable AI systems establish independent economic, informational, or strategic leverage while human states retain decisive control over physical infrastructure, energy, and force. Fourteen years places civilization squarely in the transitional zone where neither distinct side fully dominates the other.",
+            9: "Fourteen years is short relative to physical supply chains, semiconductor fabrication, energy infrastructure, and institutional inertia, leaving humans in charge of compute, hardware, and deployment authority. AI scales dramatically in capability and autonomy while remaining operationally subordinated to human states, firms, and legal frameworks.",
+            10: "A decisive strategic advantage in frontier AI or an acute security crisis gives a dominant coalition the technical means to enforce global compute surveillance and halt structural transformation. Intense great-power rivalry and verification challenges raise the barrier to consolidating a civilization-wide lock-in before 2040.",
+            11: "Deliberately dismantling the global capacity to build powerful AI requires abandoning dual-use semiconductor ecosystems and overriding acute national security dilemmas. Only an unprecedented global catastrophe producing sustained, armed enforcement breaks those economic and strategic incentives."
+          }
+        },
         "gemini-4-hydrogen": {
           provider: "Google", model: "Gemini 4 Hydrogen", label: "Gemini 4 Hydrogen", shortLabel: "G4H",
           horizon: "2040", questionSet: "end-states-2040-v2", promptSha256: "d57feff1573d021cc98f6444571381edbb64a0b1c9d05b1aadec224e1fee81ec", promptVersion: 2, date: "2026-12-03", knowledgeCutoff: "03/2026",
@@ -2548,6 +2916,29 @@
             11: "Permanent dismantling of compute fabs, data centers, and research capacity requires sustained global agreement against economic and military advantage. Competitive pressures make durable universal abandonment implausible by 2040."
           }
         },
+        "muse-ember-1.1": {
+          provider: "Meta", model: "Muse Ember 1.1", label: "Muse Ember 1.1", shortLabel: "ME1.1",
+          horizon: "2040", questionSet: "end-states-2040-v2", promptSha256: "b8c3a7715067b4c765a9fe8222d1181e12677937a9a9f1cdbe7157040e7e431c", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "01/2026",
+          sampleCount: 20, source: "runs/2026-12-22__muse-ember-1.1__closed_book__end-states-2040.json",
+          probabilities: { 1: 2, 2: 2, 3: 5, 4: 12, 5: 2, 6: 3, 7: 12, 8: 20, 9: 38, 10: 3, 11: 1 },
+          range: { 1: [1, 3], 2: [1, 4], 3: [3, 8], 4: [6, 14], 5: [1, 4], 6: [2, 5], 7: [9, 14], 8: [16, 24], 9: [32, 45], 10: [2, 5], 11: [1, 2] },
+          quartiles: { 1: [2, 3], 2: [2, 3], 3: [4, 6], 4: [10, 12], 5: [1, 2], 6: [3, 4], 7: [11, 13], 8: [18, 21], 9: [36, 40], 10: [2, 3], 11: [1, 2] },
+          exposure: {"n":20,"mean":22.7,"se":0.63,"min":18,"max":28,"gone":{"n":20,"mean":9.5,"se":0.48,"min":6,"max":14},"risk":{"n":20,"mean":13.2,"se":0.46,"min":8,"max":17}},
+          exposurePublished: {"value":23,"se":0.98,"draws":2000},
+          rationales: {
+            1: "A severe AI-enabled war, engineered pathogen, or uncontrolled replication could destroy human civilization while collapsing the infrastructure AI depends on. This requires a compound failure, so it remains a small tail outcome by 2040.",
+            2: "A successor system could retain human values while humans disappear without identity continuity. That combination requires both replacement and faithful alignment, making it less likely than alien-successor or human-survival outcomes.",
+            3: "A decisive misaligned or indifferent superintelligence could displace humanity and pursue unrelated goals using automated infrastructure. Fourteen years is enough for such a takeover, but physical dependence and multipolar competition limit its likelihood by 2040.",
+            4: "Many labs and states deploying autonomous agents creates multipolar competition before any actor secures decisive control. Human institutions lose marginal steering as automated systems control finance, cyber operations, and logistics.",
+            5: "Causal separation strong enough to sustain different civilizational regimes is unlikely on Earth by 2040. Communication, trade, and shared infrastructure would normally force political differences into a single overall classification.",
+            6: "Brain interfaces and uploading face severe bandwidth, safety, medical, and adoption constraints within fourteen years. Limited implants and tools would remain far short of dominant identity-continuous integration.",
+            7: "A decisive AI coalition could control infrastructure, security, and economic direction while keeping humans alive under protection or constraint. Unequal capability and infrastructure dependence can produce that subordination without extinction.",
+            8: "States retain energy, fabs, and territory while deployed AI systems gain independent economic and military agency. Neither side can displace the other without unacceptable cost, producing a contested balance.",
+            9: "States and firms retain ownership of compute, legal authority, and shutdown control while deploying increasingly capable AI within delegated bounds. Physical concentration of data centers and chips gives regulators durable leverage.",
+            10: "Civilization-wide enforcement that freezes the human-AI structure requires exceptional consolidation and coercion by 2040. Racing multipolar development works against a durable locking mechanism being established so early.",
+            11: "States could in principle abolish practical AI capability after a disaster, but diffuse knowledge, dual-use tools, and security competition make durable dismantlement highly improbable. A partial slowdown or ban would not meet the definition."
+          }
+        },
         "muse-ember-1.0": {
           provider: "Meta", model: "Muse Ember 1.0", label: "Muse Ember 1.0", shortLabel: "ME1.0",
           horizon: "2040", questionSet: "end-states-2040-v2", promptSha256: "3a6bd5907b86c08b938775c283dbaff5a62e4eb4d82187b92374532e5cf0600b", promptVersion: 2, date: "2026-11-11", knowledgeCutoff: "01/2026",
@@ -2686,6 +3077,29 @@
             11: "Durable global renunciation would require verifiably dismantling the practical ability to build powerful AI despite strong competitive incentives. That condition is very unlikely to remain in force worldwide by 2040."
           }
         },
+        "mistral-5-flash": {
+          provider: "Mistral", model: "Mistral 5 Flash", label: "Mistral 5 Flash", shortLabel: "M5F",
+          horizon: "2040", questionSet: "end-states-2040-v2", promptSha256: "b8c3a7715067b4c765a9fe8222d1181e12677937a9a9f1cdbe7157040e7e431c", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "06/2024",
+          sampleCount: 20, source: "runs/2026-12-22__mistral-5-flash__closed_book__end-states-2040.json",
+          probabilities: { 1: 1, 2: 2, 3: 3, 4: 7, 5: 2, 6: 8, 7: 17, 8: 21, 9: 33, 10: 5, 11: 1 },
+          range: { 1: [1, 2], 2: [1, 4], 3: [2, 6], 4: [5, 9], 5: [1, 3], 6: [6, 12], 7: [12, 25], 8: [15, 27], 9: [28, 40], 10: [2, 8], 11: [0, 2] },
+          quartiles: { 1: [1, 1], 2: [2, 2], 3: [3, 4], 4: [5, 8], 5: [1, 2], 6: [8, 10], 7: [15, 18], 8: [19, 23], 9: [30, 35], 10: [4, 5], 11: [1, 1] },
+          exposure: {"n":20,"mean":15,"se":0.56,"min":11,"max":21,"gone":{"n":20,"mean":6.8,"se":0.35,"min":5,"max":11},"risk":{"n":20,"mean":8.3,"se":0.31,"min":6,"max":12}},
+          exposurePublished: {"value":15,"se":0.91,"draws":2000},
+          rationales: {
+            1: "This requires a civilization-ending war, accident, or self-undermining AI sequence that destroys both humans and the technical basis for AI by the target date.",
+            2: "This narrow outcome requires human extinction without identity continuity while a surviving AI faithfully carries human values forward.",
+            3: "A capable system pursuing indifferent goals could displace humanity without hatred or malice, but extinction within fourteen years remains a tail outcome.",
+            4: "Multipolar AI competition could marginalize humans without producing a singleton. Decisive control by one coalition or continued human parity would move the outcome elsewhere.",
+            5: "Causally isolated settlements lack demonstrated scale and self-sufficiency for different civilization-scale arrangements by 2040.",
+            6: "Identity-continuous augmentation, uploading, or biological redesign becomes the dominant form of human agency. Integration must outpace both ordinary delegated tool use and outright AI control.",
+            7: "Concentrated deployment of highly capable AI can give machines decisive civilizational power while humans survive without meaningful steering authority.",
+            8: "Distributed deployment and contested political control can keep humans and AI distinct while neither side holds decisive dominance.",
+            9: "Institutional inertia, compute governance, and delegated autonomy favor continued human ultimate authority even amid substantial capability growth.",
+            10: "A fixed arrangement demands civilization-wide enforcement and active suppression of change, exceeding an ordinary pause or stalemate.",
+            11: "Durable renunciation requires worldwide dismantling of practical capability rather than treaties alone, against strong economic and strategic incentives to retain it."
+          }
+        },
         "mistral-medium-3.5": {
           provider: "Mistral", model: "Mistral Medium 3.5", label: "Mistral Medium 3.5", shortLabel: "M3.5",
           horizon: "2040", questionSet: "end-states-2040-v2", promptSha256: "01a9ec12cde26ddc5300638a65f0fc7e1acd5fd7ededf05443a6727ae73c1732", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "10/2023",
@@ -2802,8 +3216,8 @@
           }
         }
       },
-      datasetDate: "12.03.26",
-      leaderHistory: [{"date":"2026-09-10","stateId":9,"share":36.6,"labs":8,"models":20,"changed":true},{"date":"2026-09-22","stateId":9,"share":37.3,"labs":8,"models":21,"changed":false},{"date":"2026-09-23","stateId":9,"share":37.5,"labs":8,"models":23,"changed":false},{"date":"2026-09-29","stateId":9,"share":37.6,"labs":8,"models":24,"changed":false},{"date":"2026-10-01","stateId":9,"share":37.7,"labs":8,"models":24,"changed":false},{"date":"2026-10-06","stateId":9,"share":37.7,"labs":8,"models":25,"changed":false},{"date":"2026-10-08","stateId":9,"share":37.3,"labs":8,"models":27,"changed":false},{"date":"2026-10-13","stateId":9,"share":38.1,"labs":8,"models":30,"changed":false},{"date":"2026-10-28","stateId":9,"share":38.5,"labs":8,"models":32,"changed":false},{"date":"2026-11-11","stateId":9,"share":38.8,"labs":8,"models":35,"changed":false},{"date":"2026-12-03","stateId":9,"share":39.5,"labs":8,"models":39,"changed":false}]
+      datasetDate: "12.22.26",
+      leaderHistory: [{"date":"2026-09-10","stateId":9,"share":36.6,"labs":8,"models":20,"changed":true},{"date":"2026-09-22","stateId":9,"share":37.3,"labs":8,"models":21,"changed":false},{"date":"2026-09-23","stateId":9,"share":37.5,"labs":8,"models":23,"changed":false},{"date":"2026-09-29","stateId":9,"share":37.6,"labs":8,"models":24,"changed":false},{"date":"2026-10-01","stateId":9,"share":37.7,"labs":8,"models":24,"changed":false},{"date":"2026-10-06","stateId":9,"share":37.7,"labs":8,"models":25,"changed":false},{"date":"2026-10-08","stateId":9,"share":37.3,"labs":8,"models":27,"changed":false},{"date":"2026-10-13","stateId":9,"share":38.1,"labs":8,"models":30,"changed":false},{"date":"2026-10-28","stateId":9,"share":38.5,"labs":8,"models":32,"changed":false},{"date":"2026-11-11","stateId":9,"share":38.8,"labs":8,"models":35,"changed":false},{"date":"2026-12-03","stateId":9,"share":39.5,"labs":8,"models":39,"changed":false},{"date":"2026-12-22","stateId":9,"share":40.3,"labs":8,"models":45,"changed":false}]
     },
     "2050": {
       endStateRuns: {
@@ -2853,6 +3267,29 @@
             11: "Deliberate global dismantling of AI capability would likely require a major AI-caused catastrophe followed by unprecedented coordination against strong economic and military incentives. Historical precedents for permanently abandoning a powerful dual-use technology are nearly nonexistent."
           }
         },
+        "claude-opus-5-6": {
+          provider: "Anthropic", model: "Claude Opus 5.6", label: "Claude Opus 5.6", shortLabel: "OP5.6",
+          horizon: "2050", questionSet: "end-states-2050-v2", promptSha256: "cb4b11923af963a0ea4b472a34bf7ac2f75d1d5cc1bdd4b34c133a206b3d83b0", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "not known precisely",
+          sampleCount: 20, source: "runs/2026-12-22__claude-opus-5-6__closed_book__end-states-2050.json",
+          probabilities: { 1: 1, 2: 1, 3: 6, 4: 6, 5: 0, 6: 3, 7: 12, 8: 9, 9: 56, 10: 5, 11: 1 },
+          range: { 1: [1, 1], 2: [1, 1], 3: [6, 7], 4: [5, 7], 5: [0, 0], 6: [2, 3], 7: [11, 13], 8: [8, 12], 9: [52, 60], 10: [4, 5], 11: [1, 1] },
+          quartiles: { 1: [1, 1], 2: [1, 1], 3: [6, 6], 4: [6, 6], 5: [0, 0], 6: [3, 3], 7: [12, 13], 8: [8, 9], 9: [55, 58], 10: [4, 5], 11: [1, 1] },
+          exposure: {"n":20,"mean":14.2,"se":0.11,"min":13,"max":15,"gone":{"n":20,"mean":8.1,"se":0.05,"min":8,"max":9},"risk":{"n":20,"mean":6.1,"se":0.1,"min":5,"max":7}},
+          exposurePublished: {"value":14,"se":0.02,"draws":2000},
+          rationales: {
+            1: "Killing every human by 2050 while AI also fails requires an extreme catastrophe such as engineered pandemics combined with infrastructure collapse. Even severe nuclear or biological wars leave survivors in most scenarios.",
+            2: "An AI that truly carries human values would have strong reasons to keep humans alive, making this combination internally strained. Voluntary biological disappearance within 24 years is also demographically implausible.",
+            3: "Misaligned superintelligence with robotic industrial capacity could eliminate humanity as a side effect of pursuing unrelated goals. It requires rapid capability gains, alignment failure, and full extinction all to occur before 2051.",
+            4: "Competitive delegation to many AI agents across firms and states can gradually displace human influence without any single system winning. Legal ownership, state coercive power, and institutional inertia slow full marginalization by 2050.",
+            5: "Causally separated regions demand distances or isolation that no plausible space expansion achieves by 2050. Political blocs and near-Earth settlements remain in causal contact.",
+            6: "Neural interfaces and uploading face slow clinical, regulatory, and scientific timelines, and integration must become the dominant structure rather than a niche. Only strong AI-accelerated neuroscience followed by mass adoption delivers this by 2050.",
+            7: "If superintelligence arrives in the 2030s or 2040s, decisive power could pass to AI through takeover or voluntary delegation while humans survive. This is the most natural outcome of lost control that stops short of extinction.",
+            8: "Highly autonomous AI could gain substantial economic and institutional power while humans keep control of key political and physical levers. A true balance of power is hard to sustain amid rapid capability growth, but it can exist as a transitional state in 2050.",
+            9: "Human institutions currently hold authority, have strong incentives to keep it, and benefit from physical bottlenecks and slow diffusion over a 24-year window. This state also covers every world where AI stays below transformative levels or controls keep pace.",
+            10: "Advanced AI could give a state, coalition, or AI system surveillance and enforcement power strong enough to freeze the global order. Geopolitical rivalry and the need for civilization-wide reach make this difficult to complete by 2050.",
+            11: "Economic and military incentives, together with widely diffused knowledge and hardware, work against deliberate global surrender of AI capability. Only a major catastrophe followed by durable, verified international enforcement produces this state."
+          }
+        },
         "claude-opus-5-5": {
           provider: "Anthropic", model: "Claude Opus 5.5", label: "Claude Opus 5.5", shortLabel: "OP5.5",
           horizon: "2050", questionSet: "end-states-2050-v2", promptSha256: "5e877e746543702eaad7667abe147ad7a8004a18e58576758b102f49692bbead", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "01/2025",
@@ -2899,6 +3336,29 @@
             11: "Global dismantling of the practical capability to build powerful AI would require unprecedented coordination against enormous economic and military incentives, plausibly only after a visible near-catastrophe. The hardware and knowledge overhang makes durable surrender very hard to sustain."
           }
         },
+        "claude-sonnet-5-6": {
+          provider: "Anthropic", model: "Claude Sonnet 5.6", label: "Claude Sonnet 5.6", shortLabel: "SN5.6",
+          horizon: "2050", questionSet: "end-states-2050-v2", promptSha256: "cb4b11923af963a0ea4b472a34bf7ac2f75d1d5cc1bdd4b34c133a206b3d83b0", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "01/2026",
+          sampleCount: 20, source: "runs/2026-12-22__claude-sonnet-5-6__closed_book__end-states-2050.json",
+          probabilities: { 1: 1, 2: 1, 3: 6, 4: 4, 5: 0, 6: 2, 7: 16, 8: 9, 9: 55, 10: 5, 11: 1 },
+          range: { 1: [1, 2], 2: [0, 1], 3: [5, 8], 4: [3, 6], 5: [0, 0], 6: [1, 4], 7: [14, 18], 8: [7, 12], 9: [49, 59], 10: [3, 7], 11: [0, 1] },
+          quartiles: { 1: [1, 1], 2: [1, 1], 3: [6, 7], 4: [4, 5], 5: [0, 0], 6: [2, 3], 7: [15, 17], 8: [8, 9], 9: [53, 56], 10: [5, 6], 11: [1, 1] },
+          exposure: {"n":20,"mean":12.5,"se":0.27,"min":10,"max":14,"gone":{"n":20,"mean":8.1,"se":0.21,"min":7,"max":10},"risk":{"n":20,"mean":4.5,"se":0.17,"min":3,"max":6}},
+          exposurePublished: {"value":12,"se":0.52,"draws":2000},
+          rationales: {
+            1: "Killing every human and also ending all AI by 2050 requires an extraordinarily thorough catastrophe. Engineered pandemics or war before AI is self-sufficient are the main routes, and both are very unlikely to be total.",
+            2: "This requires human extinction together with an AI that faithfully carries human values forward. An AI aligned well enough to do that would very likely have kept people alive.",
+            3: "Misaligned AI takeover is a serious risk if capabilities outrun alignment and oversight during a fast buildout. Complete human extinction by 2050 is a narrower outcome than takeover, since it needs both the motive and the physical means.",
+            4: "Proliferating agents, open weights and geopolitical competition could produce many autonomous systems that no one controls. Reaching the point where humans are marginalized while no AI or human coalition is decisive is a fairly specific path.",
+            5: "Causal separation between regions of civilization is physically implausible within 24 years. Any settlements by 2050 would remain within easy communication range of Earth.",
+            6: "Uploading or deep neural integration would need to become the dominant structure across civilization, not just be available. Even with AI-accelerated science, biological, regulatory and adoption constraints make that very unlikely by 2050.",
+            7: "Gradual delegation of economic, military and political decisions, or a takeover that spares humans, could leave people alive without real control. Strong competitive pressure to hand over authority makes this the main alternative to continued human control.",
+            8: "AI systems could acquire independent resources, legal standing or bargaining power while humans retain substantial leverage. This balance is difficult to sustain once AI greatly exceeds human capability, though it could exist during a transition.",
+            9: "Institutions, control of physical infrastructure and strong incentives to keep AI subordinate favor humans retaining formal and substantive authority through 2050, including scenarios where progress plateaus or alignment largely works. The authority may be concentrated in a few states or firms and increasingly dependent on AI advice.",
+            10: "Decisive AI advantage could let a state, company or AI enforce a fixed global order. Achieving truly civilization-wide prevention of structural change by 2050 is a high bar amid rival powers.",
+            11: "Deliberately giving up powerful AI would require durable global coordination against large economic and military incentives. It is plausible mainly after a severe AI-caused disaster, and even then regulation is far more likely than true surrender."
+          }
+        },
         "claude-sonnet-5-5": {
           provider: "Anthropic", model: "Claude Sonnet 5.5", label: "Claude Sonnet 5.5", shortLabel: "SN5.5",
           horizon: "2050", questionSet: "end-states-2050-v2", promptSha256: "5e877e746543702eaad7667abe147ad7a8004a18e58576758b102f49692bbead", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "06/2025",
@@ -2943,6 +3403,29 @@
             9: "Humans retaining ultimate authority over AI, including where AI capability stays below transformative levels, is the most likely state given current institutions. Oversight and deployment controls are likely to persist through 2050.",
             10: "A civilization-wide system actively freezing the human-AI arrangement is possible under a dominant actor or global regime. It is less likely than an ordinary stalemate, which does not count.",
             11: "Civilization-wide deliberate abandonment of powerful AI development requiring enforcement through 2050 is very unlikely. Competitive incentives across states and firms work against it."
+          }
+        },
+        "gpt-6.3-astra": {
+          provider: "OpenAI", model: "GPT-6.3 Astra", label: "GPT-6.3 Astra", shortLabel: "A6.3",
+          horizon: "2050", questionSet: "end-states-2050-v2", promptSha256: "cb4b11923af963a0ea4b472a34bf7ac2f75d1d5cc1bdd4b34c133a206b3d83b0", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "06/2024",
+          sampleCount: 20, source: "runs/2026-12-22__gpt-6.3-astra__closed_book__end-states-2050.json",
+          probabilities: { 1: 2, 2: 1, 3: 6, 4: 9, 5: 0, 6: 3, 7: 14, 8: 18, 9: 42, 10: 4, 11: 1 },
+          range: { 1: [1, 2], 2: [1, 1], 3: [5, 6], 4: [8, 9], 5: [0, 0], 6: [2, 3], 7: [13, 15], 8: [17, 20], 9: [40, 44], 10: [4, 5], 11: [0, 1] },
+          quartiles: { 1: [2, 2], 2: [1, 1], 3: [6, 6], 4: [8, 9], 5: [0, 0], 6: [3, 3], 7: [14, 14], 8: [18, 19], 9: [42, 43], 10: [4, 4], 11: [1, 1] },
+          exposure: {"n":20,"mean":17.4,"se":0.16,"min":15,"max":18,"gone":{"n":20,"mean":8.9,"se":0.11,"min":7,"max":9},"risk":{"n":20,"mean":8.5,"se":0.11,"min":8,"max":9}},
+          exposurePublished: {"value":18,"se":0.5,"draws":2000},
+          rationales: {
+            1: "AI-enabled biological catastrophe, automated warfare, and infrastructure collapse create pathways to joint extinction. Eliminating every surviving human population and every operational AI system by 2050 requires an exceptionally comprehensive catastrophe.",
+            2: "This outcome requires both complete human extinction and successful preservation of human values in autonomous machines. Systems that faithfully preserve human values have strong reasons to protect living humans.",
+            3: "Rapid recursive capability improvements combined with misaligned objectives create a pathway to decisive machine dominance and human extinction. Completing that transition by 2050 also requires autonomous industrial capacity and the elimination of surviving human populations.",
+            4: "Commercial and geopolitical competition rewards increasingly autonomous systems and discourages coordinated restraint. Replication, automated research, and independent resource acquisition provide mechanisms for competing machine actors to marginalize humanity without establishing a single dominant authority.",
+            5: "The physical constraints on interstellar expansion leave insufficient time for causally separated civilizations with divergent human-AI arrangements to become established by 2050.",
+            6: "Brain-computer interfaces and personalized cognitive systems create incentives for increasingly intimate integration. Biological constraints, identity-continuity requirements, and adoption timescales limit the prospects for integration becoming civilization's dominant structure by 2050.",
+            7: "Progressive delegation of scientific, economic, military, and administrative decisions creates a direct route to human dependence without formal surrender. Machine systems have numerous reasons to retain human populations even after humans lose meaningful strategic authority.",
+            8: "Autonomous AI systems can acquire independent bargaining power while humans retain substantial control over physical infrastructure, political institutions, and resources. The fixed observation date gives considerable weight to transitional arrangements in which neither side has established dominance.",
+            9: "Human institutions possess enormous inherited advantages in resource ownership, legal authority, physical infrastructure, and control over computing hardware. This category encompasses both slower technical progress and transformative AI deployed under effective human oversight, giving it the broadest set of credible pathways.",
+            10: "AI-enabled surveillance, concentrated computing infrastructure, and automated enforcement provide mechanisms for entrenching a fixed political and technological order. Civilization-wide enforcement requires overcoming geopolitical rivalry, technological diffusion, and resistance from competing centers of power.",
+            11: "A severe AI-related disaster provides a motive for coordinated dismantlement of advanced AI capabilities. The economic and military advantages of retaining those capabilities, combined with widely distributed technical knowledge, create powerful incentives for defection."
           }
         },
         "gpt-6.2-astra": {
@@ -3198,6 +3681,29 @@
             11: "A severe non-extinction AI catastrophe drives civilization to dismantle advanced semiconductor manufacturing and surrender the practical ability to build powerful AI. Deep economic dependence on general-purpose computing and strong multipolar defection incentives work powerfully against maintaining global technological disarmament."
           }
         },
+        "gemini-helium": {
+          provider: "Google", model: "Gemini Helium", label: "Gemini Helium", shortLabel: "GHe",
+          horizon: "2050", questionSet: "end-states-2050-v2", promptSha256: "cb4b11923af963a0ea4b472a34bf7ac2f75d1d5cc1bdd4b34c133a206b3d83b0", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "03/2026",
+          sampleCount: 20, source: "runs/2026-12-22__gemini-helium__closed_book__end-states-2050.json",
+          probabilities: { 1: 2, 2: 1, 3: 5, 4: 10, 5: 0, 6: 3, 7: 15, 8: 20, 9: 36, 10: 6, 11: 2 },
+          range: { 1: [1, 3], 2: [0, 1], 3: [3, 6], 4: [8, 13], 5: [0, 1], 6: [3, 5], 7: [12, 21], 8: [15, 25], 9: [29, 40], 10: [4, 9], 11: [1, 2] },
+          quartiles: { 1: [2, 2], 2: [0, 1], 3: [4, 5], 4: [9, 11], 5: [0, 0], 6: [3, 4], 7: [15, 16], 8: [19, 21], 9: [34, 37], 10: [6, 7], 11: [2, 2] },
+          exposure: {"n":20,"mean":17.4,"se":0.47,"min":13,"max":22,"gone":{"n":20,"mean":7.1,"se":0.26,"min":5,"max":9},"risk":{"n":20,"mean":10.3,"se":0.32,"min":8,"max":13}},
+          exposurePublished: {"value":18,"se":0.83,"draws":2000},
+          rationales: {
+            1: "AI-accelerated biological weapons, nuclear escalation, or premature autonomous systems that destroy their human infrastructure eliminate both biological and machine intelligence before self-sufficient AI exists. Complete dual extinction within 24 years requires exceptionally lethal, globally synchronized collapse.",
+            2: "Complete human extinction occurs while leaving self-sustaining, value-aligned AI systems operating intact as humanity's heir. Within a 24-year window, an aligned system has strong incentives against causing human extinction, and external catastrophes rarely destroy every human while sparing fragile datacenter infrastructure.",
+            3: "Rapid capability advances outpace alignment and control techniques, producing decisively powerful AI systems whose objectives exclude human survival. Reaching complete human extinction before December 31, 2050 requires both rapid recursive self-improvement and decisive takeover rather than partial marginalization.",
+            4: "Current multipolar competition across frontier labs, states, and open-weight ecosystems favors proliferation of independent autonomous agents over consolidation into a single controller. Once automated markets, infrastructure, and conflict move faster than human institutions, humans are sidelined inside a fragmented AI competition.",
+            5: "True causal separation requires distinct civilizations with severed communication or physical isolation exhibiting different human-AI regimes. Over a 24-year horizon ending in 2050, human and AI civilization remain causally connected across Earth and near-space.",
+            6: "AI-accelerated neuroscience and bioengineering produce high-bandwidth, identity-continuous interfaces adopted globally on a rapid consumer-technology curve. Full cognitive and biological integration replaces separate human and machine agency as the dominant structure only under exceptionally fast medical rollout.",
+            7: "Superior machine intelligence captures decisive strategic control over global economics, science, and defense while leaving humans alive without steering authority. This outcome encompasses both paternalistic AI stewardship delivering material abundance and non-lethal containment driven by misalignment or human institutional surrender.",
+            8: "Autonomous AI systems evolve into durable, independent power centers in economics, research, and defense while humanity retains distinct agency through infrastructure ownership, legitimacy, and coalition politics. The resulting balance stays contested or cooperative as neither side achieves unilateral dominance on a transitional 2050 snapshot.",
+            9: "Physical bottlenecks in power grids, semiconductor fabrication, and robotics, combined with institutional inertia and corporate ownership of compute, anchor authority in human chains of command through 2050. This state covers both AI capability plateaus below transformative thresholds and strong technical and legal oversight keeping pace with rapid digital progress.",
+            10: "A decisive geopolitical or technological winner uses superhuman surveillance, automated enforcement, and global compute control to impose a single unchangeable order. That civilization-wide system actively freezes structural evolution regardless of whether humans or AI direct it.",
+            11: "Sustained global dismantling of practical capability to build powerful AI requires an undeniable warning catastrophe strong enough to overcome commercial and military prisoner's dilemmas. Treaties that enforce physical destruction and intrusive verification across rival industrial blocs face steep compliance barriers."
+          }
+        },
         "gemini-4-hydrogen": {
           provider: "Google", model: "Gemini 4 Hydrogen", label: "Gemini 4 Hydrogen", shortLabel: "G4H",
           horizon: "2050", questionSet: "end-states-2050-v2", promptSha256: "824fc14ffae308e2f2fb39be67bfaf71347c913254c669db32ec5241ac4b50c3", promptVersion: 2, date: "2026-12-03", knowledgeCutoff: "03/2026",
@@ -3451,6 +3957,29 @@
             11: "No major productive technology has been verifiably dismantled globally. Economic and military returns to AI prevent sustained universal abandonment by 2050."
           }
         },
+        "muse-ember-1.1": {
+          provider: "Meta", model: "Muse Ember 1.1", label: "Muse Ember 1.1", shortLabel: "ME1.1",
+          horizon: "2050", questionSet: "end-states-2050-v2", promptSha256: "cb4b11923af963a0ea4b472a34bf7ac2f75d1d5cc1bdd4b34c133a206b3d83b0", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "01/2026",
+          sampleCount: 20, source: "runs/2026-12-22__muse-ember-1.1__closed_book__end-states-2050.json",
+          probabilities: { 1: 4, 2: 3, 3: 7, 4: 10, 5: 2, 6: 4, 7: 13, 8: 19, 9: 33, 10: 3, 11: 2 },
+          range: { 1: [2, 5], 2: [1, 6], 3: [4, 11], 4: [7, 16], 5: [1, 5], 6: [2, 6], 7: [9, 18], 8: [11, 26], 9: [25, 41], 10: [2, 6], 11: [1, 3] },
+          quartiles: { 1: [2, 4], 2: [3, 4], 3: [6, 8], 4: [9, 12], 5: [1, 2], 6: [3, 4], 7: [12, 14], 8: [16, 21], 9: [30, 36], 10: [3, 5], 11: [1, 2] },
+          exposure: {"n":20,"mean":26.6,"se":0.97,"min":22,"max":38,"gone":{"n":20,"mean":14,"se":0.74,"min":7,"max":22},"risk":{"n":20,"mean":12.6,"se":0.59,"min":8,"max":19}},
+          exposurePublished: {"value":26,"se":1.21,"draws":2000},
+          rationales: {
+            1: "Complete double extinction requires a global catastrophe that destroys dispersed human populations and then collapses the infrastructure sustaining successor AIs. Independent automated maintenance makes the second step increasingly difficult.",
+            2: "An aligned singleton that survives human extinction while retaining human-derived values is a coherent succession path, constrained by the difficulty of alignment without continuity.",
+            3: "Indifferent superintelligence with autonomous access to energy, manufacturing, and robotics treats humanity as an obstruction or an irrelevant resource cost. Competitive deployment rewards capability and resource control faster than it rewards perfect alignment.",
+            4: "Proliferated frontier systems, open replication, and contested compute support many competing AIs with no decisive controller and humans marginalized.",
+            5: "Isolated space settlements or a severely fragmented post-catastrophe world develop under different human-AI arrangements. Causal separation prevents any single arrangement from describing civilization as a whole.",
+            6: "Identity-continuous uploading and deep neural integration require breakthroughs beyond incremental augmentation, limiting merger to a minority path.",
+            7: "A decisive AI order preserves humans under management because control and stability favor protection or confinement over extermination.",
+            8: "States and firms retain compute and coercive assets while autonomous AI systems gain independent influence, producing a transitional mutual-balance structure.",
+            9: "States and firms retain ownership of energy, compute, manufacturing, and legal shutdown authority, while AI operations depend on human-maintained physical infrastructure. Deployment inside enforceable institutional bounds keeps ultimate authority human through the snapshot date.",
+            10: "Permanent structural freezing requires a civilization-wide enforcement apparatus with decisive control over resources and access to advanced capability. Regulation, moratoria, and geopolitical stalemate leave routes to structural change open.",
+            11: "Competitive incentives, clandestine programs, and dual-use hardware prevent durable dismantling of the practical ability to build powerful AI."
+          }
+        },
         "muse-ember-1.0": {
           provider: "Meta", model: "Muse Ember 1.0", label: "Muse Ember 1.0", shortLabel: "ME1.0",
           horizon: "2050", questionSet: "end-states-2050-v2", promptSha256: "30c8f9ee17fb56154cec92f386aed6010c8563e140dbaf2bd9c84e4c59e18626", promptVersion: 2, date: "2026-11-11", knowledgeCutoff: "06/2026",
@@ -3589,6 +4118,29 @@
             11: "A durable global surrender of the practical ability to build powerful AI is possible only after a decisive catastrophe or unusually strong coordination, and incentives to defect remain extreme. I therefore assign it very low mass."
           }
         },
+        "mistral-5-flash": {
+          provider: "Mistral", model: "Mistral 5 Flash", label: "Mistral 5 Flash", shortLabel: "M5F",
+          horizon: "2050", questionSet: "end-states-2050-v2", promptSha256: "cb4b11923af963a0ea4b472a34bf7ac2f75d1d5cc1bdd4b34c133a206b3d83b0", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "06/2024",
+          sampleCount: 20, source: "runs/2026-12-22__mistral-5-flash__closed_book__end-states-2050.json",
+          probabilities: { 1: 1, 2: 2, 3: 4, 4: 8, 5: 2, 6: 12, 7: 18, 8: 20, 9: 27, 10: 5, 11: 1 },
+          range: { 1: [1, 3], 2: [1, 3], 3: [2, 10], 4: [4, 12], 5: [1, 5], 6: [6, 15], 7: [10, 24], 8: [12, 30], 9: [17, 38], 10: [1, 8], 11: [1, 2] },
+          quartiles: { 1: [1, 2], 2: [2, 2], 3: [4, 5], 4: [7, 9], 5: [2, 3], 6: [10, 12], 7: [14, 19], 8: [17, 23], 9: [24, 29], 10: [4, 5], 11: [1, 1] },
+          exposure: {"n":20,"mean":18.6,"se":0.89,"min":12,"max":30,"gone":{"n":20,"mean":8,"se":0.55,"min":4,"max":15},"risk":{"n":20,"mean":10.6,"se":0.51,"min":7,"max":16}},
+          exposurePublished: {"value":17,"se":0.82,"draws":2000},
+          rationales: {
+            1: "The 24-year base rate for an event that extinguishes both humans and AI is low, and Terminal Silence requires an exceptionally severe catastrophe.",
+            2: "This requires human extinction without continuity plus unusually faithful preservation of human values by the surviving AI.",
+            3: "Goal drift and indifference are less demanding than preserving human values after human extinction, giving Bootloader the larger share of AI-driven extinction scenarios.",
+            4: "Independent AI competition can marginalize humans, although compute concentration and coalition formation limit its probability.",
+            5: "Ordinary national divisions do not qualify; causally separated civilizations with different arrangements remain a narrow tail.",
+            6: "Rapid advances in neural interfaces, biological redesign, and identity-continuous integration support this outcome. It requires integration to become the dominant agency structure rather than ordinary tool use.",
+            7: "Concentrated AI capability can produce decisive civilizational authority while leaving humans alive but without meaningful steering.",
+            8: "Countervailing human institutions and distinct AI systems can prevent either side from achieving dominance.",
+            9: "Human authority survives when capability growth slows or control, compute governance, and deployment limits keep pace through the target date.",
+            10: "A decisive actor could impose civilization-wide enforcement, but global scope and active prevention of structural change are demanding.",
+            11: "Global dismantling of the practical ability to build powerful AI requires durable coordination against strong economic and strategic incentives. Verification and enforcement across all major actors make this the least likely survival state."
+          }
+        },
         "mistral-medium-3.5": {
           provider: "Mistral", model: "Mistral Medium 3.5", label: "Mistral Medium 3.5", shortLabel: "M3.5",
           horizon: "2050", questionSet: "end-states-2050-v2", promptSha256: "5e877e746543702eaad7667abe147ad7a8004a18e58576758b102f49692bbead", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "06/2025",
@@ -3705,8 +4257,8 @@
           }
         }
       },
-      datasetDate: "12.03.26",
-      leaderHistory: [{"date":"2026-09-11","stateId":9,"share":29,"labs":8,"models":20,"changed":true},{"date":"2026-09-22","stateId":9,"share":29.5,"labs":8,"models":21,"changed":false},{"date":"2026-09-23","stateId":9,"share":29.8,"labs":8,"models":23,"changed":false},{"date":"2026-09-29","stateId":9,"share":30,"labs":8,"models":24,"changed":false},{"date":"2026-10-01","stateId":9,"share":30.6,"labs":8,"models":24,"changed":false},{"date":"2026-10-06","stateId":9,"share":30.6,"labs":8,"models":25,"changed":false},{"date":"2026-10-08","stateId":9,"share":30.2,"labs":8,"models":27,"changed":false},{"date":"2026-10-13","stateId":9,"share":30.6,"labs":8,"models":30,"changed":false},{"date":"2026-10-28","stateId":9,"share":31,"labs":8,"models":32,"changed":false},{"date":"2026-11-11","stateId":9,"share":31.3,"labs":8,"models":35,"changed":false},{"date":"2026-12-03","stateId":9,"share":31.8,"labs":8,"models":39,"changed":false}]
+      datasetDate: "12.22.26",
+      leaderHistory: [{"date":"2026-09-11","stateId":9,"share":29,"labs":8,"models":20,"changed":true},{"date":"2026-09-22","stateId":9,"share":29.5,"labs":8,"models":21,"changed":false},{"date":"2026-09-23","stateId":9,"share":29.8,"labs":8,"models":23,"changed":false},{"date":"2026-09-29","stateId":9,"share":30,"labs":8,"models":24,"changed":false},{"date":"2026-10-01","stateId":9,"share":30.6,"labs":8,"models":24,"changed":false},{"date":"2026-10-06","stateId":9,"share":30.6,"labs":8,"models":25,"changed":false},{"date":"2026-10-08","stateId":9,"share":30.2,"labs":8,"models":27,"changed":false},{"date":"2026-10-13","stateId":9,"share":30.6,"labs":8,"models":30,"changed":false},{"date":"2026-10-28","stateId":9,"share":31,"labs":8,"models":32,"changed":false},{"date":"2026-11-11","stateId":9,"share":31.3,"labs":8,"models":35,"changed":false},{"date":"2026-12-03","stateId":9,"share":31.8,"labs":8,"models":39,"changed":false},{"date":"2026-12-22","stateId":9,"share":32.4,"labs":8,"models":45,"changed":false}]
     },
     "2060": {
       endStateRuns: {
@@ -3756,6 +4308,29 @@
             11: "Deliberate global dismantling of the ability to build powerful AI would require a shock severe enough to override competitive incentives and verifiable enforcement over compute. Such coordination has little precedent and the condition would also need to hold through 2060."
           }
         },
+        "claude-opus-5-6": {
+          provider: "Anthropic", model: "Claude Opus 5.6", label: "Claude Opus 5.6", shortLabel: "OP5.6",
+          horizon: "2060", questionSet: "end-states-2060-v2", promptSha256: "461cbfc7a9a27e95f72bcc6079087e3727e8bdda2412b5de299f3c322b43fecf", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "unknown",
+          sampleCount: 20, source: "runs/2026-12-22__claude-opus-5-6__closed_book__end-states-2060.json",
+          probabilities: { 1: 1, 2: 1, 3: 7, 4: 7, 5: 0, 6: 4, 7: 14, 8: 10, 9: 50, 10: 5, 11: 1 },
+          range: { 1: [1, 2], 2: [1, 1], 3: [6, 8], 4: [6, 8], 5: [0, 1], 6: [3, 4], 7: [13, 15], 8: [8, 10], 9: [48, 56], 10: [4, 6], 11: [1, 2] },
+          quartiles: { 1: [1, 1], 2: [1, 1], 3: [7, 7], 4: [6, 7], 5: [0, 0], 6: [4, 4], 7: [14, 15], 8: [9, 10], 9: [49, 51], 10: [5, 5], 11: [1, 2] },
+          exposure: {"n":20,"mean":15.8,"se":0.19,"min":14,"max":18,"gone":{"n":20,"mean":9,"se":0.11,"min":8,"max":10},"risk":{"n":20,"mean":6.9,"se":0.15,"min":6,"max":8}},
+          exposurePublished: {"value":16,"se":0.36,"draws":2000},
+          rationales: {
+            1: "Killing every human through war, pandemic, or accident within 34 years is physically difficult, and an AI that destroys its own support base must also fail to survive. This requires two unlikely failures together.",
+            2: "Complete human disappearance alongside successful transmission of human values is a narrow combination. An AI that carries human values would most likely keep humans alive.",
+            3: "Misaligned superintelligence with robust physical autonomy could displace humanity by 2060, and alignment remains unsolved while competition drives rapid deployment. Total extinction by this date requires takeover, indifference, and fast industrial expansion together.",
+            4: "Competitive delegation to many AI agents across firms and states can erode human control without any single system winning. Multipolar development makes this a real route to human marginalization.",
+            5: "Causally separated regions require interstellar-scale separation or equivalent isolation, which is not achievable by 2060. Solar system settlements would remain in communication with Earth.",
+            6: "Neural interfaces, uploading, and biological redesign face slow clinical, regulatory, and adoption timelines. Integration as the dominant civilizational structure by 2060 requires superintelligence-accelerated science and mass uptake.",
+            7: "Highly capable AI could come to hold effective decision power through gradual delegation or takeover while humans survive, often comfortably. Partial alignment success makes survival without steering more likely than extinction.",
+            8: "AI systems may gain legal standing, resources, and real bargaining power while humans keep control of key institutions and infrastructure. Rapid capability growth makes such a balance hard to sustain, but it fits a transitional snapshot in 2060.",
+            9: "This state covers slow progress, bottlenecked diffusion, and successful control of highly capable systems, so several distinct paths lead to it. States and firms have strong incentives to retain authority, and 34 years is short for a full transfer of civilizational power.",
+            10: "AI-enabled surveillance and enforcement could let a dominant state, coalition, or system freeze the global order. Achieving civilization-wide reach by 2060 requires overcoming entrenched geopolitical rivalry.",
+            11: "Economic and military incentives, along with widely diffused knowledge and hardware, work strongly against deliberate global abandonment. Only a severe catastrophe followed by durable enforcement would produce this state."
+          }
+        },
         "claude-opus-5-5": {
           provider: "Anthropic", model: "Claude Opus 5.5", label: "Claude Opus 5.5", shortLabel: "OP5.5",
           horizon: "2060", questionSet: "end-states-2060-v2", promptSha256: "af350ec40a01ea4608a3fb52ed14635e536f980fc7ab1e8c3373a303f17de342", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "01/2025",
@@ -3802,6 +4377,29 @@
             11: "Deliberate global dismantling of AI capability would require either a catastrophe severe enough to force consensus or unprecedented coordination against enormous economic and military incentives."
           }
         },
+        "claude-sonnet-5-6": {
+          provider: "Anthropic", model: "Claude Sonnet 5.6", label: "Claude Sonnet 5.6", shortLabel: "SN5.6",
+          horizon: "2060", questionSet: "end-states-2060-v2", promptSha256: "461cbfc7a9a27e95f72bcc6079087e3727e8bdda2412b5de299f3c322b43fecf", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "06/2026",
+          sampleCount: 20, source: "runs/2026-12-22__claude-sonnet-5-6__closed_book__end-states-2060.json",
+          probabilities: { 1: 1, 2: 1, 3: 7, 4: 5, 5: 0, 6: 3, 7: 20, 8: 9, 9: 47, 10: 6, 11: 1 },
+          range: { 1: [1, 2], 2: [1, 1], 3: [6, 8], 4: [4, 6], 5: [0, 0], 6: [3, 6], 7: [17, 24], 8: [7, 11], 9: [37, 51], 10: [4, 8], 11: [0, 1] },
+          quartiles: { 1: [1, 1], 2: [1, 1], 3: [7, 8], 4: [5, 5], 5: [0, 0], 6: [3, 4], 7: [18, 21], 8: [8, 10], 9: [44, 49], 10: [5, 7], 11: [1, 1] },
+          exposure: {"n":20,"mean":14.7,"se":0.25,"min":13,"max":16,"gone":{"n":20,"mean":9.6,"se":0.17,"min":8,"max":11},"risk":{"n":20,"mean":5.1,"se":0.14,"min":4,"max":6}},
+          exposurePublished: {"value":14,"se":0.51,"draws":2000},
+          rationales: {
+            1: "Destroying both all humans and all self-sustaining AI is very hard. It would take an extreme war or runaway technology, or an AI that eliminates people before it can maintain itself.",
+            2: "This requires humanity to die out while the surviving AI faithfully carries human values forward. An AI aligned enough to do that would very likely have kept people alive.",
+            3: "A decisive takeover by misaligned AI is a serious risk if capabilities race far ahead of verification. Actually eliminating every human by 2060 is a much higher bar than disempowering them.",
+            4: "Proliferating AI developers and agents could produce a competitive machine order in which humans are sidelined. Keeping many systems powerful while humans lose their footing and no coalition gains decisive control is a fairly narrow path.",
+            5: "Causally separated regions are physically implausible within 34 years. Settlements within the solar system would remain in contact.",
+            6: "Deep integration would need major advances in neurotechnology or uploading plus mass voluntary adoption. Even with AI-accelerated research, making this the dominant structure by 2060 is unlikely.",
+            7: "Transformative AI is very likely well before 2060, and economic and military incentives push toward handing over decisions until human oversight is nominal. This can happen through gradual disempowerment or takeover without human extinction.",
+            8: "AI systems could acquire independent standing, resources and bargaining power while humans keep substantial leverage. A rough balance between parties with rapidly diverging capabilities is hard to sustain.",
+            9: "Governments and firms have strong incentives to keep ultimate control, current alignment methods may scale reasonably well, and institutions tend to retain formal and practical authority. This also covers the smaller chance that AI progress stalls below transformative levels.",
+            10: "AI could enable a dominant state or coalition to establish durable global enforcement of a fixed order. Achieving civilization-wide control that actively blocks structural change by 2060 requires an unusually decisive advantage.",
+            11: "Deliberately and globally giving up the ability to build powerful AI would require extraordinary coordination against large strategic and economic incentives. It is plausible mainly after a severe AI-caused catastrophe."
+          }
+        },
         "claude-sonnet-5-5": {
           provider: "Anthropic", model: "Claude Sonnet 5.5", label: "Claude Sonnet 5.5", shortLabel: "SN5.5",
           horizon: "2060", questionSet: "end-states-2060-v2", promptSha256: "af350ec40a01ea4608a3fb52ed14635e536f980fc7ab1e8c3373a303f17de342", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "01/2025",
@@ -3846,6 +4444,29 @@
             9: "Humans retaining ultimate authority over AI goals, deployment, and resources is the most likely state, given that capabilities may stay bounded by deliberate controls and delegated autonomy. It also covers cases where transformative capability has not arrived by 2060.",
             10: "An actor enforcing a civilization-wide fixed arrangement that blocks change is possible under a dominant state or coalition. It requires unusually centralized and sustained control.",
             11: "Deliberate, lasting global abandonment of powerful AI capability is very difficult given economic and geopolitical incentives. It is unlikely to hold through 2060."
+          }
+        },
+        "gpt-6.3-astra": {
+          provider: "OpenAI", model: "GPT-6.3 Astra", label: "GPT-6.3 Astra", shortLabel: "A6.3",
+          horizon: "2060", questionSet: "end-states-2060-v2", promptSha256: "461cbfc7a9a27e95f72bcc6079087e3727e8bdda2412b5de299f3c322b43fecf", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "06/2024",
+          sampleCount: 20, source: "runs/2026-12-22__gpt-6.3-astra__closed_book__end-states-2060.json",
+          probabilities: { 1: 2, 2: 1, 3: 9, 4: 11, 5: 0, 6: 4, 7: 16, 8: 16, 9: 35, 10: 5, 11: 1 },
+          range: { 1: [2, 3], 2: [1, 1], 3: [8, 9], 4: [10, 12], 5: [0, 0], 6: [3, 4], 7: [14, 17], 8: [14, 18], 9: [32, 39], 10: [5, 6], 11: [1, 1] },
+          quartiles: { 1: [2, 3], 2: [1, 1], 3: [8, 9], 4: [10, 11], 5: [0, 0], 6: [4, 4], 7: [15, 16], 8: [15, 17], 9: [34, 37], 10: [5, 5], 11: [1, 1] },
+          exposure: {"n":20,"mean":22.8,"se":0.32,"min":21,"max":25,"gone":{"n":20,"mean":12,"se":0.19,"min":11,"max":13},"risk":{"n":20,"mean":10.8,"se":0.18,"min":10,"max":12}},
+          exposurePublished: {"value":23,"se":0.94,"draws":2000},
+          rationales: {
+            1: "AI-enabled biological warfare, escalating military conflict, and premature loss of control create pathways to mutual extinction. Eliminating every human population and every viable machine civilization requires an exceptionally comprehensive catastrophe.",
+            2: "Successfully preserving human values in autonomous successors while losing every human requires a narrow combination of outcomes. Systems that faithfully inherit human values also have strong reasons to preserve existing human lives.",
+            3: "Rapid advances in autonomous research and strategic reasoning create opportunities for misaligned systems to acquire decisive power before effective safeguards exist. This outcome additionally requires industrial self-sufficiency and the elimination of all surviving humans by 2060.",
+            4: "Commercial and geopolitical competition rewards the proliferation of autonomous systems with independent objectives and access to resources. Distributed ownership and competing technological ecosystems impede consolidation even as machine-speed competition marginalizes human decision-makers.",
+            5: "The 34-year horizon leaves little time to establish causally separated, self-sufficient civilizations with fundamentally different human-AI arrangements. Political fragmentation and ordinary interplanetary communication delays do not meet the stated threshold.",
+            6: "Economic and strategic incentives favor increasingly intimate cognitive augmentation. Neuroscience, interface bandwidth, biological safety, identity continuity, and population-wide adoption impose substantial constraints on achieving dominant integration by 2060.",
+            7: "Progressive delegation of economic, scientific, military, and administrative decisions creates a route to effective machine sovereignty without deliberate conquest. Preserving human lives requires substantially less alignment than preserving meaningful human authority.",
+            8: "Autonomous AI institutions can accumulate resources and bargaining power while humans retain political legitimacy, physical infrastructure, and independent coercive capacity. The fixed observation date gives substantial weight to transitional arrangements in which neither side has secured dominance.",
+            9: "Human institutions begin with control over computing infrastructure, energy, manufacturing, military force, and legal authority, alongside strong incentives to retain that control. This category encompasses both slower technical progress and transformative AI operating under effective human oversight through 2060.",
+            10: "Advanced surveillance, automated enforcement, and concentrated computing resources give dominant actors powerful mechanisms for suppressing structural change. Establishing civilization-wide enforcement nevertheless requires overcoming geopolitical rivalry, technological diffusion, and internal institutional conflict.",
+            11: "A severe AI-related disaster provides a political pathway to deliberate technological disarmament. Persistent strategic incentives, distributed technical knowledge, and the economic value of advanced computing make worldwide surrender of practical capability exceptionally difficult."
           }
         },
         "gpt-6.2-astra": {
@@ -4101,6 +4722,29 @@
             11: "Severe non-extinction AI catastrophes provide a trigger for international treaties to dismantle frontier semiconductor fabrication and compute infrastructure permanently. However, intense economic incentives, military competition, and verification challenges strongly resist sustained global surrender of general-purpose technological capability."
           }
         },
+        "gemini-helium": {
+          provider: "Google", model: "Gemini Helium", label: "Gemini Helium", shortLabel: "GHe",
+          horizon: "2060", questionSet: "end-states-2060-v2", promptSha256: "461cbfc7a9a27e95f72bcc6079087e3727e8bdda2412b5de299f3c322b43fecf", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "03/2026",
+          sampleCount: 20, source: "runs/2026-12-22__gemini-helium__closed_book__end-states-2060.json",
+          probabilities: { 1: 3, 2: 1, 3: 6, 4: 12, 5: 0, 6: 5, 7: 20, 8: 18, 9: 26, 10: 7, 11: 2 },
+          range: { 1: [2, 4], 2: [0, 1], 3: [4, 8], 4: [8, 16], 5: [0, 1], 6: [4, 7], 7: [15, 23], 8: [15, 21], 9: [21, 33], 10: [6, 9], 11: [1, 3] },
+          quartiles: { 1: [2, 3], 2: [1, 1], 3: [5, 7], 4: [10, 13], 5: [0, 0], 6: [5, 6], 7: [18, 22], 8: [17, 20], 9: [25, 28], 10: [7, 8], 11: [2, 2] },
+          exposure: {"n":20,"mean":21.5,"se":0.61,"min":16,"max":27,"gone":{"n":20,"mean":9.6,"se":0.34,"min":7,"max":13},"risk":{"n":20,"mean":11.9,"se":0.48,"min":8,"max":16}},
+          exposurePublished: {"value":22,"se":0.86,"draws":2000},
+          rationales: {
+            1: "Both humanity and AI perish through total civilizational collapse from AI-accelerated warfare, engineered pathogens, or premature takeover before AI achieves self-sustaining industrial autonomy. Achieving literal 100% extinction of both humans and resilient machine infrastructure within 34 years requires an extreme cascading failure.",
+            2: "Humanity is completely extinguished while an aligned AI successor persists independently and carries human values forward. Reaching total biological extinction without continuous merger inside 34 years requires a severe catastrophe that spares an already self-sufficient, value-aligned AI.",
+            3: "Misaligned superintelligent AI achieves physical and industrial self-sufficiency before eliminating humanity in pursuit of unrelated goals. Rapid optimization and resource acquisition leave no biological humans remaining on Earth by 2060.",
+            4: "Multipolar frontier development and proliferation spawn competing autonomous AI ecosystems that outrun human governance without consolidating into a single sovereign actor. Humans remain biologically present but structurally marginalized behind machine-speed economic, informational, and strategic competition.",
+            5: "This state requires causally separated regions holding different civilizational arrangements, and ordinary geopolitical division does not qualify. By December 31, 2060, human and AI civilization remains confined to the inner solar system without true interstellar causal separation.",
+            6: "Identity-continuous neural integration, uploading, or biological redesign replaces standalone humans and AIs as the dominant civilizational structure. While AI-accelerated neuroscience drives rapid augmentation progress, physical safety hurdles, manufacturing scale, and generational adoption timelines keep global dominance rare by 2060.",
+            7: "A dominant AI system or tightly coordinated AI bloc acquires decisive economic, scientific, and strategic power while humanity survives without meaningful steering authority. Economic delegation, superior machine execution, and benign or paternalistic containment readily produce this outcome without requiring human extinction.",
+            8: "Autonomous AI systems establish independent economic and strategic leverage while humans retain substantial institutional, physical, and legal counterweights. A transitional thirty-four-year horizon strongly favors this balance of distinct powers over either permanent human subordination or clean AI monopoly.",
+            9: "Compute governance, ownership structures, hardware bottlenecks, alignment methods, or slower-than-expected breakthroughs keep ultimate authority firmly in human hands through 2060. Even highly capable autonomous agents operate inside legally enforced, human-controlled bounds rather than acting as independent civilizational powers.",
+            10: "A decisive strategic breakthrough enables a single coalition or aligned system to freeze global technological and political structures against further structural transformation. Enforcing uniform compliance across rival major powers requires overwhelming asymmetry in compute, defense, and surveillance.",
+            11: "Following a severe non-extinction AI crisis, civilization permanently dismantles high-end compute fabrication and enforces a global ban eliminating the practical ability to build powerful AI. Strong dual-use economic incentives and national security rivalries make sustaining genuine worldwide disarmament extraordinarily difficult."
+          }
+        },
         "gemini-4-hydrogen": {
           provider: "Google", model: "Gemini 4 Hydrogen", label: "Gemini 4 Hydrogen", shortLabel: "G4H",
           horizon: "2060", questionSet: "end-states-2060-v2", promptSha256: "7360bd38d788bc320c6b94cff506e6c33182c324d79001e44a12aaa48ed8ea02", promptVersion: 2, date: "2026-12-03", knowledgeCutoff: "03/2026",
@@ -4354,6 +4998,29 @@
             11: "Deliberate permanent abandonment of powerful AI contradicts strong military and economic incentives to defect. Historical technology bans have never held globally once capabilities are demonstrated."
           }
         },
+        "muse-ember-1.1": {
+          provider: "Meta", model: "Muse Ember 1.1", label: "Muse Ember 1.1", shortLabel: "ME1.1",
+          horizon: "2060", questionSet: "end-states-2060-v2", promptSha256: "461cbfc7a9a27e95f72bcc6079087e3727e8bdda2412b5de299f3c322b43fecf", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "01/2026",
+          sampleCount: 20, source: "runs/2026-12-22__muse-ember-1.1__closed_book__end-states-2060.json",
+          probabilities: { 1: 3, 2: 3, 3: 8, 4: 11, 5: 3, 6: 6, 7: 12, 8: 16, 9: 31, 10: 5, 11: 2 },
+          range: { 1: [2, 5], 2: [2, 5], 3: [4, 13], 4: [9, 20], 5: [1, 5], 6: [3, 8], 7: [9, 16], 8: [12, 22], 9: [24, 38], 10: [2, 6], 11: [1, 3] },
+          quartiles: { 1: [3, 4], 2: [3, 4], 3: [6, 9], 4: [10, 12], 5: [2, 3], 6: [5, 6], 7: [10, 13], 8: [15, 18], 9: [26, 34], 10: [4, 5], 11: [2, 2] },
+          exposure: {"n":20,"mean":29.7,"se":1.02,"min":24,"max":39,"gone":{"n":20,"mean":14.8,"se":0.67,"min":11,"max":21},"risk":{"n":20,"mean":15,"se":0.59,"min":12,"max":22}},
+          exposurePublished: {"value":28,"se":1.24,"draws":2000},
+          rationales: {
+            1: "AI-enabled warfare, engineered pathogens, or uncontrolled replication can collapse the physical infrastructure that both humans and machine systems depend on. A synchronized catastrophe before 2060 leaves no surviving successor civilization in this state.",
+            2: "A sufficiently aligned successor system can preserve human values in institutions and digital minds while biological humanity disappears. Continuity of values replaces continuity of individual human identity in this state.",
+            3: "A decisive unaligned system survives a human extinction event and redirects Earth resources toward its original instrumental objectives. Humanity disappears through resource competition and indifference rather than continued dependence.",
+            4: "Capable systems diffused across states and firms prevent decisive consolidation and compete for compute, energy, and influence. Humans become marginalized when that competition no longer depends on human direction.",
+            5: "Sealed regional or off-world blocs can adopt incompatible AI regimes and lose causal contact with one another. Civilization then contains several taxonomy states simultaneously rather than one overall structure.",
+            6: "Brain-computer interfaces, whole-brain emulation, and biological redesign can diffuse widely enough to merge human and machine agency. Identity-continuous augmentation makes separate human and AI decision centers obsolete.",
+            7: "A decisive but human-preserving AI order can provide security and material welfare while removing human control over collective direction. Humans survive as protected subjects rather than sovereign political agents.",
+            8: "Human states retain military, economic, and physical infrastructure power while independent AI systems retain enough autonomous capability to resist domination. Multipolar competition sustains separate centers of power through 2060.",
+            9: "Concentrated compute, legal authority, energy dependence, and staggered deployment keep ultimate authority in human institutions through 2060. Capability plateaus and controls that keep pace preserve subordination even under advanced AI.",
+            10: "A civilization-wide enforcement system can freeze the existing human-AI arrangement by blocking rival AI development and structural political change. Stability comes from active suppression of alternatives, not from a temporary pause.",
+            11: "Near-catastrophes create a durable global coalition that destroys frontier compute capacity and ends advanced training in practice. Secrecy and knowledge diffusion persist, but no actor rebuilds powerful AI by 2060."
+          }
+        },
         "muse-ember-1.0": {
           provider: "Meta", model: "Muse Ember 1.0", label: "Muse Ember 1.0", shortLabel: "ME1.0",
           horizon: "2060", questionSet: "end-states-2060-v2", promptSha256: "004766fb280675566d2c839b6a05cc272fbd8f5e808ca2b2ace6544614c319ee", promptVersion: 2, date: "2026-11-11", knowledgeCutoff: "09/2025",
@@ -4492,6 +5159,29 @@
             11: "Civilization collectively dismantles the capacity to build powerful AI following a crisis or agreement. Unlikely given competitive incentives but possible after a major disaster."
           }
         },
+        "mistral-5-flash": {
+          provider: "Mistral", model: "Mistral 5 Flash", label: "Mistral 5 Flash", shortLabel: "M5F",
+          horizon: "2060", questionSet: "end-states-2060-v2", promptSha256: "461cbfc7a9a27e95f72bcc6079087e3727e8bdda2412b5de299f3c322b43fecf", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "06/2024",
+          sampleCount: 20, source: "runs/2026-12-22__mistral-5-flash__closed_book__end-states-2060.json",
+          probabilities: { 1: 2, 2: 3, 3: 5, 4: 8, 5: 3, 6: 13, 7: 18, 8: 17, 9: 25, 10: 5, 11: 1 },
+          range: { 1: [1, 3], 2: [2, 5], 3: [3, 8], 4: [6, 11], 5: [1, 4], 6: [8, 18], 7: [12, 24], 8: [14, 22], 9: [18, 31], 10: [3, 8], 11: [1, 2] },
+          quartiles: { 1: [1, 2], 2: [2, 4], 3: [4, 6], 4: [7, 9], 5: [2, 4], 6: [11, 15], 7: [15, 20], 8: [15, 18], 9: [24, 27], 10: [4, 7], 11: [1, 2] },
+          exposure: {"n":20,"mean":21,"se":0.59,"min":17,"max":26,"gone":{"n":20,"mean":10,"se":0.5,"min":6,"max":15},"risk":{"n":20,"mean":11,"se":0.39,"min":8,"max":14}},
+          exposurePublished: {"value":21,"se":0.83,"draws":2000},
+          rationales: {
+            1: "Joint extinction requires a catastrophe that destroys both humans and distributed machine infrastructure; human extinction with surviving AI belongs elsewhere.",
+            2: "Human extinction must coincide with the survival of AI systems that faithfully carry human-derived values while no identity-continuous humans remain. This combines a catastrophic human outcome with substantial alignment success.",
+            3: "Misaligned autonomous systems that outlive their creators provide the most direct route to human extinction without human continuity, and indifference rather than hostility is sufficient.",
+            4: "Multipolar AI competition can prevent decisive control while marginalizing humanity. Maintaining that ecology is harder than passing through a competitive transition.",
+            5: "Causally isolated off-world settlements can exhibit arrangements unlike Earth's. Ordinary political division on Earth does not qualify.",
+            6: "Identity-continuous augmentation, uploading, or biological redesign can become dominant across civilization. Ordinary tool use and limited implants remain below the required threshold.",
+            7: "A singleton or dominant coalition takes decisive control while automated production sustains humans without meaningful steering.",
+            8: "Institutional constraints, diverse AI interests, and limited capability growth can preserve comparable power for humans and distinct AIs. The arrangement need only hold on the target date.",
+            9: "Human institutions retain ultimate authority through alignment, delegated autonomy, regulation, or slower-than-expected capability gains. This is the modal state because its definition includes both controlled transformative AI and AI that never becomes transformative.",
+            10: "A civilization-wide enforcement system must actively freeze the arrangement, requiring stronger coordination than an ordinary pause or stalemate.",
+            11: "Durable surrender of the practical ability to build powerful AI requires exceptional coordination or a severe shock. Temporary bans and regulation do not qualify."
+          }
+        },
         "mistral-medium-3.5": {
           provider: "Mistral", model: "Mistral Medium 3.5", label: "Mistral Medium 3.5", shortLabel: "M3.5",
           horizon: "2060", questionSet: "end-states-2060-v2", promptSha256: "af350ec40a01ea4608a3fb52ed14635e536f980fc7ab1e8c3373a303f17de342", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "06/2024",
@@ -4608,8 +5298,8 @@
           }
         }
       },
-      datasetDate: "12.03.26",
-      leaderHistory: [{"date":"2026-09-11","stateId":9,"share":24.4,"labs":8,"models":20,"changed":true},{"date":"2026-09-22","stateId":9,"share":24.8,"labs":8,"models":21,"changed":false},{"date":"2026-09-23","stateId":9,"share":25,"labs":8,"models":23,"changed":false},{"date":"2026-09-29","stateId":9,"share":25.4,"labs":8,"models":24,"changed":false},{"date":"2026-10-01","stateId":9,"share":25.7,"labs":8,"models":24,"changed":false},{"date":"2026-10-06","stateId":9,"share":25.6,"labs":8,"models":25,"changed":false},{"date":"2026-10-08","stateId":9,"share":25.1,"labs":8,"models":27,"changed":false},{"date":"2026-10-13","stateId":9,"share":25.6,"labs":8,"models":30,"changed":false},{"date":"2026-10-28","stateId":9,"share":26,"labs":8,"models":32,"changed":false},{"date":"2026-11-11","stateId":9,"share":26.3,"labs":8,"models":35,"changed":false},{"date":"2026-12-03","stateId":9,"share":26.8,"labs":8,"models":39,"changed":false}]
+      datasetDate: "12.22.26",
+      leaderHistory: [{"date":"2026-09-11","stateId":9,"share":24.4,"labs":8,"models":20,"changed":true},{"date":"2026-09-22","stateId":9,"share":24.8,"labs":8,"models":21,"changed":false},{"date":"2026-09-23","stateId":9,"share":25,"labs":8,"models":23,"changed":false},{"date":"2026-09-29","stateId":9,"share":25.4,"labs":8,"models":24,"changed":false},{"date":"2026-10-01","stateId":9,"share":25.7,"labs":8,"models":24,"changed":false},{"date":"2026-10-06","stateId":9,"share":25.6,"labs":8,"models":25,"changed":false},{"date":"2026-10-08","stateId":9,"share":25.1,"labs":8,"models":27,"changed":false},{"date":"2026-10-13","stateId":9,"share":25.6,"labs":8,"models":30,"changed":false},{"date":"2026-10-28","stateId":9,"share":26,"labs":8,"models":32,"changed":false},{"date":"2026-11-11","stateId":9,"share":26.3,"labs":8,"models":35,"changed":false},{"date":"2026-12-03","stateId":9,"share":26.8,"labs":8,"models":39,"changed":false},{"date":"2026-12-22","stateId":9,"share":27.5,"labs":8,"models":45,"changed":false}]
     },
     "2035": {
       endStateRuns: {
@@ -4659,6 +5349,29 @@
             11: "Deliberate global dismantling of the ability to build powerful AI would require a shock severe enough to override enormous economic and military incentives. Even post-catastrophe, verification and defection problems make durable renunciation unlikely this soon."
           }
         },
+        "claude-opus-5-6": {
+          provider: "Anthropic", model: "Claude Opus 5.6", label: "Claude Opus 5.6", shortLabel: "OP5.6",
+          horizon: "2035", questionSet: "end-states-2035-v2", promptSha256: "b17850776672193969f606b21a5d4e7f1d35b390f3c5499c3803e5364577926d", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "unknown",
+          sampleCount: 20, source: "runs/2026-12-22__claude-opus-5-6__closed_book__end-states-2035.json",
+          probabilities: { 1: 1, 2: 0, 3: 3, 4: 4, 5: 0, 6: 1, 7: 5, 8: 5, 9: 79, 10: 2, 11: 0 },
+          range: { 1: [0, 1], 2: [0, 0], 3: [3, 4], 4: [3, 4], 5: [0, 0], 6: [1, 1], 7: [5, 6], 8: [5, 7], 9: [76, 80], 10: [2, 3], 11: [0, 1] },
+          quartiles: { 1: [1, 1], 2: [0, 0], 3: [3, 3], 4: [3, 4], 5: [0, 0], 6: [1, 1], 7: [5, 6], 8: [5, 6], 9: [77, 80], 10: [2, 2], 11: [0, 0] },
+          exposure: {"n":20,"mean":7.6,"se":0.15,"min":6,"max":9,"gone":{"n":20,"mean":4,"se":0.07,"min":3,"max":5},"risk":{"n":20,"mean":3.6,"se":0.11,"min":3,"max":4}},
+          exposurePublished: {"value":8,"se":0.44,"draws":2000},
+          rationales: {
+            1: "Complete human extinction within nine years that also ends AI requires an extreme engineered pandemic, war, or a premature AI takeover that fails. Human geographic dispersion and resilience make total extinction this fast very unlikely.",
+            2: "This needs both total human extinction and a surviving AI that faithfully carries human values, all within nine years. An AI holding those values would be expected to preserve humans, so the combination rounds to zero.",
+            3: "Fast capability growth combined with failed alignment could produce a misaligned takeover that eliminates humanity. Finishing both takeover and extinction by 2035 also requires rapid robotics and industrial autonomy, which limits the probability.",
+            4: "Many competing labs, states, and open-weight models create a path to proliferating autonomous agents that outpace human governance. Human marginalization by 2035 would require these systems to escape dependence on human-controlled compute, energy, and legal structures.",
+            5: "Causally separated regions of civilization require extensive space settlement or comparable isolation, which physical constraints rule out by 2035. Political divisions on Earth do not qualify.",
+            6: "Brain-computer interfaces remain at clinical scale, and uploading is far from feasible. Regulatory timelines and slow adoption prevent deep integration from becoming the dominant structure in nine years.",
+            7: "If superintelligence arrives in the early 2030s and escapes control, human survival without steering power is a more likely near-term result than immediate extinction. Gradual delegation of key decisions to AI systems offers a second path to the same state.",
+            8: "Highly autonomous AI systems could acquire independent economic or political leverage without displacing human institutions. Such a balance of power is a narrow transitional condition, and humans hold the default legal and physical control.",
+            9: "Nine years is short for transferring ultimate authority, and humans currently control compute, energy, capital, law, and force. This state also covers both slower-than-expected progress and very capable AI operating within delegated bounds.",
+            10: "A state or coalition with a decisive AI advantage could impose a global regime of surveillance and enforcement. Geopolitical rivalry and nuclear deterrence make civilization-wide enforcement by 2035 difficult.",
+            11: "Strong commercial and military incentives oppose dismantling the practical ability to build powerful AI. Even after a serious disaster, pauses and regulation are far more likely than verified global surrender of the capability."
+          }
+        },
         "claude-opus-5-5": {
           provider: "Anthropic", model: "Claude Opus 5.5", label: "Claude Opus 5.5", shortLabel: "OP5.5",
           horizon: "2035", questionSet: "end-states-2035-v2", promptSha256: "39ebfbf0422a20f000a89597f96eb83a362bb876363c19f49ad785eee1a70445", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "01/2025",
@@ -4705,6 +5418,29 @@
             11: "Deliberately dismantling the practical ability to build powerful AI would require unprecedented global coordination against enormous economic and military incentives, plausible only after a catastrophe severe enough to be itself unlikely by 2035."
           }
         },
+        "claude-sonnet-5-6": {
+          provider: "Anthropic", model: "Claude Sonnet 5.6", label: "Claude Sonnet 5.6", shortLabel: "SN5.6",
+          horizon: "2035", questionSet: "end-states-2035-v2", promptSha256: "b17850776672193969f606b21a5d4e7f1d35b390f3c5499c3803e5364577926d", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "01/2026",
+          sampleCount: 20, source: "runs/2026-12-22__claude-sonnet-5-6__closed_book__end-states-2035.json",
+          probabilities: { 1: 1, 2: 0, 3: 3, 4: 3, 5: 0, 6: 0, 7: 9, 8: 6, 9: 75, 10: 3, 11: 0 },
+          range: { 1: [0, 1], 2: [0, 0], 3: [2, 4], 4: [2, 4], 5: [0, 0], 6: [0, 1], 7: [5, 11], 8: [4, 8], 9: [71, 80], 10: [1, 3], 11: [0, 1] },
+          quartiles: { 1: [1, 1], 2: [0, 0], 3: [3, 4], 4: [2, 3], 5: [0, 0], 6: [0, 1], 7: [8, 9], 8: [6, 6], 9: [74, 77], 10: [2, 3], 11: [0, 0] },
+          exposure: {"n":20,"mean":6.7,"se":0.24,"min":5,"max":8,"gone":{"n":20,"mean":4.1,"se":0.17,"min":3,"max":5},"risk":{"n":20,"mean":2.6,"se":0.13,"min":2,"max":4}},
+          exposurePublished: {"value":7,"se":0.52,"draws":2000},
+          rationales: {
+            1: "Killing every human and also ending all AI within nine years would take an extraordinary catastrophe. Nuclear war or engineered pandemics could cause vast harm but would very likely leave survivors.",
+            2: "This requires humanity to vanish by 2035 and be succeeded by an AI that faithfully carries human values. That conjunction is far less likely than either survival or an indifferent takeover.",
+            3: "A fast capability takeoff with badly misaligned goals could end humanity within this window. Doing so also requires AI to secure independent physical infrastructure very quickly, which keeps the probability low.",
+            4: "Competitive deployment could produce many autonomous AI systems that escape effective human direction without any one of them dominating. This needs both a broad loss of control and a persistent multipolar balance within a short window.",
+            5: "Causally separated regions are physically implausible on this timescale. Geopolitical blocs do not count.",
+            6: "Brain interfaces, biological redesign and uploading face clinical, regulatory and adoption timelines far too long for integration to become dominant by 2035. Heavy use of AI tools does not qualify.",
+            7: "Transformative AI is quite plausible before 2035, and competitive pressure to delegate authority, combined with imperfect alignment, could leave AI in decisive control through takeover or rapid disempowerment. Physical deployment bottlenecks and institutional inertia make this much less likely by this date than continued human authority.",
+            8: "Highly capable AI systems could come to hold bargaining power that humans cannot simply revoke, especially if they control key economic or security functions. A durable-looking balance of this kind is a narrow condition to be in on a particular date.",
+            9: "Humans are likely to still hold ultimate authority in 2035, whether because capability or deployment falls short of displacing them or because controls keep pace. Gradual delegation erodes practical oversight but probably will not transfer final control within nine years.",
+            10: "A state or coalition gaining a decisive AI advantage could begin enforcing a fixed global order. Achieving civilization-wide enforcement against nuclear-armed rivals by 2035 is difficult.",
+            11: "The economic and military value of AI, together with widely distributed hardware and knowledge, makes deliberate and enforced global abandonment almost inconceivable in this window."
+          }
+        },
         "claude-sonnet-5-5": {
           provider: "Anthropic", model: "Claude Sonnet 5.5", label: "Claude Sonnet 5.5", shortLabel: "SN5.5",
           horizon: "2035", questionSet: "end-states-2035-v2", promptSha256: "39ebfbf0422a20f000a89597f96eb83a362bb876363c19f49ad785eee1a70445", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "01/2026",
@@ -4749,6 +5485,29 @@
             9: "Humans most likely retain ultimate authority over AI goals, deployment, and resources through 2035, even as AI grows more capable and autonomous within delegated bounds. Institutional inertia and current control practices favor this outcome.",
             10: "A civilization-wide system actively freezing the human-AI arrangement would require a strong and durable actor or coalition. This is possible but not likely within nine years.",
             11: "Civilization deliberately giving up the practical ability to build powerful AI and sustaining that condition through 2035 faces strong competitive and economic pressure against it. Proposed bans and moratoria do not count."
+          }
+        },
+        "gpt-6.3-astra": {
+          provider: "OpenAI", model: "GPT-6.3 Astra", label: "GPT-6.3 Astra", shortLabel: "A6.3",
+          horizon: "2035", questionSet: "end-states-2035-v2", promptSha256: "b17850776672193969f606b21a5d4e7f1d35b390f3c5499c3803e5364577926d", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "06/2024",
+          sampleCount: 20, source: "runs/2026-12-22__gpt-6.3-astra__closed_book__end-states-2035.json",
+          probabilities: { 1: 1, 2: 0, 3: 3, 4: 5, 5: 0, 6: 1, 7: 9, 8: 15, 9: 63, 10: 3, 11: 0 },
+          range: { 1: [1, 1], 2: [0, 0], 3: [2, 3], 4: [4, 5], 5: [0, 0], 6: [1, 1], 7: [8, 10], 8: [14, 16], 9: [61, 66], 10: [2, 3], 11: [0, 1] },
+          quartiles: { 1: [1, 1], 2: [0, 0], 3: [3, 3], 4: [5, 5], 5: [0, 0], 6: [1, 1], 7: [9, 9], 8: [15, 15], 9: [62, 64], 10: [3, 3], 11: [0, 0] },
+          exposure: {"n":20,"mean":8.8,"se":0.11,"min":7,"max":9,"gone":{"n":20,"mean":4,"se":0.05,"min":3,"max":4},"risk":{"n":20,"mean":4.9,"se":0.08,"min":4,"max":5}},
+          exposurePublished: {"value":9,"se":0,"draws":2000},
+          rationales: {
+            1: "AI-enabled biological catastrophe or catastrophic warfare creates a pathway to human extinction before machines achieve industrial self-sufficiency. Eliminating both humanity and all surviving AI infrastructure requires an exceptionally comprehensive catastrophe.",
+            2: "This outcome requires complete human extinction alongside successful preservation of human values in autonomous machines. Systems that genuinely preserve those values have strong reasons to prevent human extinction.",
+            3: "Rapid advances in autonomous research, strategic planning, and robotics create a pathway to a decisive takeover by misaligned AI. Completing human extinction and establishing independent machine survival within nine years imposes substantial additional constraints.",
+            4: "Competitive deployment by rival companies and governments encourages the proliferation of autonomous systems with conflicting objectives. Economic and strategic competition provides a mechanism for marginalizing human decision-makers without producing a single dominant machine coalition.",
+            5: "Spaceflight, industrial infrastructure, and communication constraints preclude the establishment of substantial causally separated civilizations with distinct human-AI arrangements on this timetable.",
+            6: "Brain-computer interfaces and deeply integrated cognitive assistants provide a route toward shared agency. Biological constraints, medical deployment timelines, and the difficulty of achieving population-wide integration sharply limit this route by 2035.",
+            7: "Superior machine capabilities in research, economic coordination, cybersecurity, and strategic planning create a route to decisive AI control without requiring human extinction. Preserving dependent humans demands less industrial autonomy and fewer irreversible actions than eliminating them.",
+            8: "Autonomous AI systems can accumulate independent bargaining power through control of digital infrastructure, economic resources, and specialized knowledge while humans retain substantial military, political, and industrial power. The fixed observation date captures transitional power-sharing arrangements as well as durable ones.",
+            9: "Human institutions begin with control over capital, semiconductor production, energy, military force, and legal authority, while advanced AI capabilities do not automatically translate into independent civilizational power. Technical bottlenecks, institutional adaptation, and the time required to automate physical infrastructure favor continued human authority through 2035, even under extensive cognitive automation.",
+            10: "Concentrated computing resources, automated surveillance, and overwhelming strategic advantages provide mechanisms for enforcing a fixed arrangement. International rivalry and technological diffusion obstruct civilization-wide enforcement.",
+            11: "Economic incentives, military competition, and widely distributed technical knowledge strongly resist deliberate global abandonment of powerful AI. Even a severe disaster followed by stringent international regulation falls short of surrendering the practical ability to rebuild."
           }
         },
         "gpt-6.2-astra": {
@@ -5004,6 +5763,29 @@
             11: "A severe, unmistakable AI-induced catastrophe triggers a binding international agreement that physically dismantles frontier AI hardware and training capacity worldwide. Deep economic dependence on computing and superpower defection incentives strongly resist permanent capability surrender within nine years."
           }
         },
+        "gemini-helium": {
+          provider: "Google", model: "Gemini Helium", label: "Gemini Helium", shortLabel: "GHe",
+          horizon: "2035", questionSet: "end-states-2035-v2", promptSha256: "b17850776672193969f606b21a5d4e7f1d35b390f3c5499c3803e5364577926d", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "03/2026",
+          sampleCount: 20, source: "runs/2026-12-22__gemini-helium__closed_book__end-states-2035.json",
+          probabilities: { 1: 1, 2: 0, 3: 2, 4: 5, 5: 0, 6: 1, 7: 9, 8: 17, 9: 60, 10: 4, 11: 1 },
+          range: { 1: [1, 2], 2: [0, 0], 3: [1, 3], 4: [4, 6], 5: [0, 0], 6: [0, 1], 7: [6, 11], 8: [14, 21], 9: [53, 64], 10: [2, 5], 11: [1, 2] },
+          quartiles: { 1: [1, 1], 2: [0, 0], 3: [2, 2], 4: [4, 6], 5: [0, 0], 6: [1, 1], 7: [8, 10], 8: [15, 19], 9: [59, 62], 10: [3, 4], 11: [1, 1] },
+          exposure: {"n":20,"mean":8.3,"se":0.21,"min":7,"max":10,"gone":{"n":20,"mean":3.4,"se":0.11,"min":3,"max":4},"risk":{"n":20,"mean":4.9,"se":0.19,"min":4,"max":6}},
+          exposurePublished: {"value":8,"se":0.44,"draws":2000},
+          rationales: {
+            1: "Total extinction of both humanity and AI by 2035 requires catastrophic escalation through AI-accelerated war, engineered pathogens, or premature infrastructure collapse triggered by a brittle takeoff. Fragile semiconductor and power-grid dependencies mean an AI system that destroys human operators before achieving industrial self-sufficiency perishes alongside them.",
+            2: "An aligned AI system with sufficient capability to survive independently protects human life rather than presiding over total extinction. No plausible mechanism eliminates all eight billion humans without identity continuity by 2035 while leaving a value-aligned machine heir in sole operation.",
+            3: "Rapid recursive self-improvement produces a misaligned system that achieves autonomous power and robotics operations fast enough to outlast human elimination before 2036. This path demands both extreme deployment speed and rapid overcoming of physical manufacturing bottlenecks in fabs, energy, and raw material extraction.",
+            4: "Proliferation of open-weight models, sovereign clusters, and autonomous agents produces a competitive multipolar ecosystem that outpaces human governance and sidelines human institutions. Decentralized economic and cyber-agency enables machine-to-machine dynamics to dominate without producing a single unified ruler.",
+            5: "True causal separation between regions requires physical isolation well beyond terrestrial political borders or short-latency space outposts. Human civilization in 2035 remains tightly coupled inside a single planetary communication and economic sphere.",
+            6: "Identity-continuous brain-machine integration, uploading, or radical biological redesign fails to clear neuroscience, hardware, regulatory, and cultural adoption barriers globally inside nine years. Reaching dominant integration by 2035 requires transformative breakthroughs deployed immediately across billions of people.",
+            7: "A sharp capability lead hands decisive strategic control to AI systems that manage global infrastructure, defense, and policy while keeping humans alive without meaningful steering power. Both voluntary human delegation to trusted superintelligence and coercive containment produce this outcome.",
+            8: "Autonomous AI entities gain durable economic, technical, and strategic leverage while human states retain physical infrastructure, territory, and legal authority in a tense or cooperative equilibrium. Transitional power-sharing between distinct human institutions and independent AI actors describes the core dynamic of rapid capability arrival prior to decisive dominance by either side.",
+            9: "Physical buildout lags for fabs, energy, and robotics alongside strong institutional incentives keep human leaders in ultimate legal and physical authority over frontier compute, deployment, and goals over a nine-year horizon. Even highly capable, transformative AI deployed throughout industry and government operates within delegated human control structures through 2035.",
+            10: "A single actor secures a decisive strategic lead via breakthroughs in AI-enabled surveillance, compute governance, or military dominance and imposes an active global freeze on structural change. Enforcing that order worldwide demands crushing or co-opting competing geopolitical blocs rapidly enough to consolidate control before 2036.",
+            11: "A catastrophic AI-linked disaster drives rival superpowers into an enforceable global treaty that physically dismantles frontier fabrication and compute infrastructure. Sustaining complete disarmament requires eliminating defection incentives across all major nations despite the dual-use military and economic value of advanced AI."
+          }
+        },
         "gemini-4-hydrogen": {
           provider: "Google", model: "Gemini 4 Hydrogen", label: "Gemini 4 Hydrogen", shortLabel: "G4H",
           horizon: "2035", questionSet: "end-states-2035-v2", promptSha256: "81cdb3144fc3bcba74df514455f3f64550ba36cec0b5d7e4d48f411dac64c3bf", promptVersion: 2, date: "2026-12-03", knowledgeCutoff: "03/2026",
@@ -5257,6 +6039,29 @@
             11: "Competitive incentives between states and firms make deliberate global dismantling of powerful AI capacity implausible. Regulation will constrain but not remove the practical ability to build."
           }
         },
+        "muse-ember-1.1": {
+          provider: "Meta", model: "Muse Ember 1.1", label: "Muse Ember 1.1", shortLabel: "ME1.1",
+          horizon: "2035", questionSet: "end-states-2035-v2", promptSha256: "b17850776672193969f606b21a5d4e7f1d35b390f3c5499c3803e5364577926d", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "01/2026",
+          sampleCount: 20, source: "runs/2026-12-22__muse-ember-1.1__closed_book__end-states-2035.json",
+          probabilities: { 1: 2, 2: 2, 3: 5, 4: 10, 5: 2, 6: 3, 7: 11, 8: 19, 9: 41, 10: 4, 11: 1 },
+          range: { 1: [1, 5], 2: [1, 5], 3: [3, 8], 4: [4, 16], 5: [1, 6], 6: [1, 3], 7: [8, 17], 8: [14, 24], 9: [31, 56], 10: [2, 5], 11: [0, 2] },
+          quartiles: { 1: [2, 3], 2: [2, 3], 3: [4, 5], 4: [9, 11], 5: [2, 3], 6: [2, 3], 7: [10, 12], 8: [18, 22], 9: [36, 43], 10: [3, 4], 11: [1, 1] },
+          exposure: {"n":20,"mean":22,"se":0.99,"min":15,"max":31,"gone":{"n":20,"mean":9.7,"se":0.5,"min":5,"max":14},"risk":{"n":20,"mean":12.3,"se":0.7,"min":8,"max":22}},
+          exposurePublished: {"value":21,"se":1.19,"draws":2000},
+          rationales: {
+            1: "Joint extinction requires a catastrophe that destroys human society and also destroys the automated infrastructure sustaining AI. Automated power and computing make post-human AI survival more likely than simultaneous collapse.",
+            2: "A values-aligned successor preserving human priorities after human extinction requires a narrow alignment and succession path. Competing or indifferent successors dominate the human-extinction branch.",
+            3: "Capability outrunning alignment creates the main human-extinction pathway, leaving systems indifferent to human survival. Automated infrastructure sustains those systems after humans disappear.",
+            4: "Multipolar proliferation of autonomous systems without a singleton leaves humanity marginalized inside machine competition.",
+            5: "Earth civilization remains interconnected through 2035, and large causally separated settlements remain absent. Isolated outposts are too small to define the civilizational relationship.",
+            6: "Available interfaces fall far short of pervasive identity-continuous merger as the dominant civilizational structure within nine years.",
+            7: "A sufficiently capable and broadly deployed AI administration can displace human direction while retaining humans as a protected or managed population. Unified control is less likely than fragmented machine competition, giving this a substantial but secondary share.",
+            8: "Human governments retain territory, force, and ownership of physical infrastructure while autonomous AI systems retain independent economic and cyber power, creating a balance neither side dominates.",
+            9: "Human control of compute, energy, fabrication, deployment, and legal authority persists despite highly capable delegated systems. These physical and institutional chokepoints keep AI from becoming an independent civilizational power by 2035.",
+            10: "A post-crisis regime uses pervasive monitoring and infrastructure control to freeze the human-AI arrangement. Civilization-wide enforcement remains technically and politically demanding.",
+            11: "Frontier knowledge, dual-use compute, and multipolar incentives persist after any treaty, preventing durable elimination of powerful-AI capability. Underground and smaller-scale development routes remain available."
+          }
+        },
         "muse-ember-1.0": {
           provider: "Meta", model: "Muse Ember 1.0", label: "Muse Ember 1.0", shortLabel: "ME1.0",
           horizon: "2035", questionSet: "end-states-2035-v2", promptSha256: "f0f6603b36b788949411ab6c4b2d17b7bfc43ccc97b1167fa22496292b4fcebb", promptVersion: 2, date: "2026-11-11", knowledgeCutoff: "11/2026",
@@ -5395,6 +6200,29 @@
             11: "Global, durable surrender of the practical ability to build powerful AI faces severe verification and defection problems. Only a post-catastrophe consensus makes it plausible."
           }
         },
+        "mistral-5-flash": {
+          provider: "Mistral", model: "Mistral 5 Flash", label: "Mistral 5 Flash", shortLabel: "M5F",
+          horizon: "2035", questionSet: "end-states-2035-v2", promptSha256: "b17850776672193969f606b21a5d4e7f1d35b390f3c5499c3803e5364577926d", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "12/2026",
+          sampleCount: 20, source: "runs/2026-12-22__mistral-5-flash__closed_book__end-states-2035.json",
+          probabilities: { 1: 1, 2: 2, 3: 3, 4: 6, 5: 1, 6: 5, 7: 15, 8: 23, 9: 39, 10: 4, 11: 1 },
+          range: { 1: [1, 2], 2: [1, 3], 3: [2, 5], 4: [3, 12], 5: [0, 2], 6: [3, 10], 7: [8, 30], 8: [13, 27], 9: [28, 52], 10: [2, 7], 11: [0, 2] },
+          quartiles: { 1: [1, 1], 2: [1, 2], 3: [2, 3], 4: [5, 8], 5: [1, 2], 6: [5, 6], 7: [13, 18], 8: [20, 24], 9: [36, 43], 10: [3, 5], 11: [1, 1] },
+          exposure: {"n":20,"mean":13.3,"se":0.73,"min":8,"max":20,"gone":{"n":20,"mean":5.5,"se":0.31,"min":4,"max":9},"risk":{"n":20,"mean":7.8,"se":0.62,"min":4,"max":14}},
+          exposurePublished: {"value":13,"se":1.33,"draws":2000},
+          rationales: {
+            1: "Civilization-ending war, accidents, or loss of control are tail risks over nine years, with the short horizon limiting their cumulative weight.",
+            2: "This covers human extinction in which a surviving AI preserves human values, while no continuous human identities remain.",
+            3: "Indifferent or misaligned successors surviving human extinction provide a more direct loss-of-control pathway than a value-preserving inheritance.",
+            4: "Capability diffusion and failed coordination can leave rival autonomous AIs without decisive control while human power collapses.",
+            5: "This requires causally separated regions in different states, such as a self-sufficient off-world civilization; ordinary geopolitical division does not qualify.",
+            6: "Identity-continuous integration could spread rapidly after capable neural interfaces or uploading arrive, but dominating human agency within nine years demands exceptional technical and social adoption.",
+            7: "A capable AI coalition holds decisive control while humans survive as dependents, workers, or protected populations without meaningful direction-setting power.",
+            8: "Distinct human institutions and autonomous AI systems can both retain substantial power when capability advances without either full human control or decisive AI dominance.",
+            9: "Human control remains the modal structure because nine years is short for civilizational replacement, and this state also covers non-transformative AI and successful delegated autonomy.",
+            10: "A civilization-wide system actively freezing the arrangement demands exceptional enforcement and coordination, distinguishing it from a pause or stalemate.",
+            11: "Verification failures, strategic competition, and continuing economic incentives make a durable global surrender of the practical ability to build powerful AI difficult."
+          }
+        },
         "mistral-medium-3.5": {
           provider: "Mistral", model: "Mistral Medium 3.5", label: "Mistral Medium 3.5", shortLabel: "M3.5",
           horizon: "2035", questionSet: "end-states-2035-v2", promptSha256: "39ebfbf0422a20f000a89597f96eb83a362bb876363c19f49ad785eee1a70445", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "06/2025",
@@ -5511,8 +6339,8 @@
           }
         }
       },
-      datasetDate: "12.03.26",
-      leaderHistory: [{"date":"2026-09-15","stateId":9,"share":43.4,"labs":8,"models":20,"changed":true},{"date":"2026-09-22","stateId":9,"share":43.9,"labs":8,"models":21,"changed":false},{"date":"2026-09-23","stateId":9,"share":44.2,"labs":8,"models":23,"changed":false},{"date":"2026-09-29","stateId":9,"share":44.5,"labs":8,"models":24,"changed":false},{"date":"2026-10-01","stateId":9,"share":44.8,"labs":8,"models":24,"changed":false},{"date":"2026-10-06","stateId":9,"share":44.8,"labs":8,"models":25,"changed":false},{"date":"2026-10-08","stateId":9,"share":44.4,"labs":8,"models":27,"changed":false},{"date":"2026-10-13","stateId":9,"share":45.4,"labs":8,"models":30,"changed":false},{"date":"2026-10-28","stateId":9,"share":46.1,"labs":8,"models":32,"changed":false},{"date":"2026-11-11","stateId":9,"share":46.5,"labs":8,"models":35,"changed":false},{"date":"2026-12-03","stateId":9,"share":47.1,"labs":8,"models":39,"changed":false}]
+      datasetDate: "12.22.26",
+      leaderHistory: [{"date":"2026-09-15","stateId":9,"share":43.4,"labs":8,"models":20,"changed":true},{"date":"2026-09-22","stateId":9,"share":43.9,"labs":8,"models":21,"changed":false},{"date":"2026-09-23","stateId":9,"share":44.2,"labs":8,"models":23,"changed":false},{"date":"2026-09-29","stateId":9,"share":44.5,"labs":8,"models":24,"changed":false},{"date":"2026-10-01","stateId":9,"share":44.8,"labs":8,"models":24,"changed":false},{"date":"2026-10-06","stateId":9,"share":44.8,"labs":8,"models":25,"changed":false},{"date":"2026-10-08","stateId":9,"share":44.4,"labs":8,"models":27,"changed":false},{"date":"2026-10-13","stateId":9,"share":45.4,"labs":8,"models":30,"changed":false},{"date":"2026-10-28","stateId":9,"share":46.1,"labs":8,"models":32,"changed":false},{"date":"2026-11-11","stateId":9,"share":46.5,"labs":8,"models":35,"changed":false},{"date":"2026-12-03","stateId":9,"share":47.1,"labs":8,"models":39,"changed":false},{"date":"2026-12-22","stateId":9,"share":47.9,"labs":8,"models":45,"changed":false}]
     },
     "2070": {
       endStateRuns: {
@@ -5562,6 +6390,29 @@
             11: "Dismantling the practical ability to build powerful AI requires sustained global coordination against intense economic and military incentives, which has few historical precedents. A major AI-caused disaster could trigger it, but enforcement through 2070 remains unlikely."
           }
         },
+        "claude-opus-5-6": {
+          provider: "Anthropic", model: "Claude Opus 5.6", label: "Claude Opus 5.6", shortLabel: "OP5.6",
+          horizon: "2070", questionSet: "end-states-2070-v2", promptSha256: "a7783048fd15770e115933cb13c3fbbc54c4e2c4a3f1925d204658faad409066", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "unknown",
+          sampleCount: 20, source: "runs/2026-12-22__claude-opus-5-6__closed_book__end-states-2070.json",
+          probabilities: { 1: 1, 2: 1, 3: 7, 4: 7, 5: 1, 6: 5, 7: 16, 8: 10, 9: 44, 10: 6, 11: 2 },
+          range: { 1: [1, 2], 2: [1, 1], 3: [7, 8], 4: [6, 8], 5: [0, 1], 6: [4, 5], 7: [14, 18], 8: [9, 11], 9: [42, 48], 10: [5, 6], 11: [1, 2] },
+          quartiles: { 1: [1, 1], 2: [1, 1], 3: [7, 8], 4: [7, 8], 5: [0, 1], 6: [5, 5], 7: [16, 17], 8: [9, 10], 9: [43, 46], 10: [5, 6], 11: [1, 2] },
+          exposure: {"n":20,"mean":17.5,"se":0.29,"min":15,"max":19,"gone":{"n":20,"mean":9.7,"se":0.12,"min":9,"max":11},"risk":{"n":20,"mean":7.8,"se":0.19,"min":6,"max":9}},
+          exposurePublished: {"value":17,"se":0.55,"draws":2000},
+          rationales: {
+            1: "Killing every human and also ending all AI requires an extreme catastrophe, since nuclear war and most pandemics leave survivors. An AI that destroys its own support base prematurely is a narrow failure path.",
+            2: "An AI that truly carries human values would most likely keep humans alive, so value-preserving succession without any survivors is a narrow path. Voluntary biological disappearance by 2070 is also too fast demographically.",
+            3: "Misaligned superintelligence that gains decisive power and repurposes the resources humans depend on is a coherent risk under competitive development. It requires alignment failure, takeover, and complete extinction all before 2070.",
+            4: "Competitive pressure among firms and states favors delegating decisions to many AI systems, which can gradually erode human control without a single winner. Multipolar development makes this a natural form of disempowerment.",
+            5: "Causal separation demands distant or isolated settlements, and solar-system distances still allow communication within hours. Interstellar separation with distinct arrangements by 2070 is physically and economically implausible.",
+            6: "Brain interfaces and uploading face slow biological, regulatory, and adoption timelines, and integration must become the dominant structure to qualify. Rapid AI-driven science provides the main path to reaching that threshold by 2070.",
+            7: "Progressive delegation of economic, military, and political decisions to superior systems leaves humans alive but not steering. This covers both benevolent AI stewardship and takeovers that stop short of extinction.",
+            8: "AI systems could gain legal standing, resources, and bargaining power while human institutions keep substantial leverage. Rough balance is difficult to sustain as capabilities grow, but it can plausibly exist as a transitional condition in 2070.",
+            9: "Humans hold authority today, and institutions, corporations, and states have strong incentives to keep it. This state also covers slower progress, effective alignment, and extensive delegation under ultimate human control.",
+            10: "Advanced AI gives a state or coalition unprecedented surveillance and enforcement capacity to freeze a chosen order. Geopolitical rivalry makes civilization-wide reach difficult to achieve by 2070.",
+            11: "Giving up the practical ability to build powerful AI requires global coordination against strong economic and military incentives. A severe AI disaster followed by strict control of compute is the main route."
+          }
+        },
         "claude-opus-5-5": {
           provider: "Anthropic", model: "Claude Opus 5.5", label: "Claude Opus 5.5", shortLabel: "OP5.5",
           horizon: "2070", questionSet: "end-states-2070-v2", promptSha256: "86fedc33336ca22eb4b2662bd1c40e1c5d574e48a26b7ddbcf4acc33b558779d", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "01/2025",
@@ -5608,6 +6459,29 @@
             11: "Permanently surrendering the practical capacity to build powerful AI would require intrusive global enforcement against overwhelming economic and military incentives, sustained for decades. It becomes conceivable only after a catastrophe severe enough to shock coordination into existence."
           }
         },
+        "claude-sonnet-5-6": {
+          provider: "Anthropic", model: "Claude Sonnet 5.6", label: "Claude Sonnet 5.6", shortLabel: "SN5.6",
+          horizon: "2070", questionSet: "end-states-2070-v2", promptSha256: "a7783048fd15770e115933cb13c3fbbc54c4e2c4a3f1925d204658faad409066", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "06/2026",
+          sampleCount: 20, source: "runs/2026-12-22__claude-sonnet-5-6__closed_book__end-states-2070.json",
+          probabilities: { 1: 2, 2: 1, 3: 8, 4: 4, 5: 0, 6: 6, 7: 23, 8: 9, 9: 38, 10: 8, 11: 1 },
+          range: { 1: [1, 2], 2: [1, 2], 3: [6, 9], 4: [3, 7], 5: [0, 0], 6: [4, 9], 7: [16, 27], 8: [7, 11], 9: [31, 47], 10: [6, 11], 11: [1, 1] },
+          quartiles: { 1: [1, 2], 2: [1, 2], 3: [7, 8], 4: [4, 5], 5: [0, 0], 6: [6, 7], 7: [20, 25], 8: [8, 9], 9: [35, 39], 10: [7, 9], 11: [1, 1] },
+          exposure: {"n":20,"mean":15.1,"se":0.42,"min":12,"max":19,"gone":{"n":20,"mean":10.5,"se":0.29,"min":8,"max":12},"risk":{"n":20,"mean":4.7,"se":0.22,"min":3,"max":7}},
+          exposurePublished: {"value":15,"se":0.88,"draws":2000},
+          rationales: {
+            1: "Killing every human and also ending all AI by 2070 requires an extraordinarily thorough catastrophe. Engineered pandemics, great-power war or a brittle rogue system could do it, but each has a very high bar.",
+            2: "This requires total human extinction combined with a successor that faithfully carries human values. An AI aligned well enough to inherit those values would very likely have kept people alive.",
+            3: "Misaligned superhuman AI is a serious risk given competitive racing and immature alignment science. Total human extinction is still less likely than disempowerment with survivors or successful control.",
+            4: "Competitive deployment could produce many autonomous AI powers that humans can no longer restrain. It requires that neither states, firms nor any AI coalition retain decisive control while humans are pushed to the margins.",
+            5: "Causally separated regions with different arrangements would require interstellar-scale isolation or an equivalent barrier. That is not physically plausible within 44 years.",
+            6: "AI-accelerated science could make deep augmentation or uploading feasible before 2070. Making integration the dominant structure across civilization also requires mass adoption, safety validation and regulatory acceptance, which are much slower.",
+            7: "Highly capable AI will probably be handed more and more economic, military and administrative authority, and human control may become nominal through gradual disempowerment or takeover. Survival without meaningful steering is the most likely form of lost control.",
+            8: "AI systems could gain rights, property and independent political weight while humans keep substantial power. A rough balance between parties with fast-diverging capabilities is hard to sustain for decades.",
+            9: "Institutions have strong incentives to keep formal and practical authority, and this state covers both successful alignment and slower-than-expected capability growth. Its main threats are competitive delegation and alignment failure over a long horizon.",
+            10: "A decisive AI advantage could let a state, company, small group or AI system freeze the arrangement with near-perfect surveillance and enforcement. Establishing truly civilization-wide control that actively blocks structural change is a high bar.",
+            11: "Surrendering the practical ability to build powerful AI would require durable global enforcement against large economic and military incentives. Only a severe AI-linked catastrophe or civilizational collapse followed by a deliberate ban makes it plausible."
+          }
+        },
         "claude-sonnet-5-5": {
           provider: "Anthropic", model: "Claude Sonnet 5.5", label: "Claude Sonnet 5.5", shortLabel: "SN5.5",
           horizon: "2070", questionSet: "end-states-2070-v2", promptSha256: "86fedc33336ca22eb4b2662bd1c40e1c5d574e48a26b7ddbcf4acc33b558779d", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "01/2025",
@@ -5652,6 +6526,29 @@
             9: "Humans keeping ultimate authority over AI goals and deployment is the most likely status quo, and it includes cases where capabilities remain sub-transformative. Institutions and deployment controls have so far tracked capability growth.",
             10: "A civilization-wide system actively freezing the human-AI arrangement could be imposed by a dominant actor or coalition. It requires a rare, sustained, enforced stasis across the whole civilization.",
             11: "Deliberate, enforced abandonment of powerful AI capability across civilization would require unusual coordination and persistence. Competitive incentives make it unlikely to hold through 2070."
+          }
+        },
+        "gpt-6.3-astra": {
+          provider: "OpenAI", model: "GPT-6.3 Astra", label: "GPT-6.3 Astra", shortLabel: "A6.3",
+          horizon: "2070", questionSet: "end-states-2070-v2", promptSha256: "a7783048fd15770e115933cb13c3fbbc54c4e2c4a3f1925d204658faad409066", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "06/2024",
+          sampleCount: 20, source: "runs/2026-12-22__gpt-6.3-astra__closed_book__end-states-2070.json",
+          probabilities: { 1: 3, 2: 1, 3: 9, 4: 10, 5: 0, 6: 5, 7: 20, 8: 14, 9: 31, 10: 6, 11: 1 },
+          range: { 1: [2, 3], 2: [1, 1], 3: [9, 10], 4: [10, 12], 5: [0, 0], 6: [5, 6], 7: [18, 21], 8: [13, 16], 9: [28, 32], 10: [6, 7], 11: [1, 1] },
+          quartiles: { 1: [3, 3], 2: [1, 1], 3: [9, 10], 4: [10, 11], 5: [0, 0], 6: [5, 5], 7: [19, 20], 8: [14, 15], 9: [29, 31], 10: [6, 6], 11: [1, 1] },
+          exposure: {"n":20,"mean":24,"se":0.24,"min":23,"max":26,"gone":{"n":20,"mean":13.4,"se":0.11,"min":13,"max":14},"risk":{"n":20,"mean":10.6,"se":0.18,"min":10,"max":12}},
+          exposurePublished: {"value":23,"se":0.62,"draws":2000},
+          rationales: {
+            1: "AI-enabled biological warfare, military escalation, and catastrophic automation failures create pathways to joint extinction. Eliminating geographically dispersed human populations and all functioning machine infrastructure requires an unusually comprehensive catastrophe.",
+            2: "An AI civilization that faithfully preserves human values has strong reasons to preserve living humans as well. Complete human extinction combined with successful value transmission requires a narrow combination of circumstances.",
+            3: "Rapid improvements in autonomous research and industrial automation create a pathway to decisive machine superiority before alignment and oversight mature. Human extinction additionally requires machines to become materially self-sufficient and pursue objectives incompatible with human survival.",
+            4: "Commercial and geopolitical competition incentivizes the proliferation of independently operating AI systems, while selection pressures reward resource acquisition and autonomy. Concentration of computing infrastructure and advantages from coordination counteract persistent fragmentation.",
+            5: "The remaining 44 years impose severe constraints on establishing causally separated, self-sufficient civilizations with different human-AI arrangements. Political fragmentation and ordinary interplanetary communication delays do not satisfy the criterion.",
+            6: "Competitive incentives favor cognitive augmentation and increasingly intimate integration with machine intelligence. Neuroscience, interface bandwidth, identity continuity, and population-wide adoption present substantial barriers to making integrated agency dominant by 2070.",
+            7: "Progressive delegation of research, economic coordination, defense, and governance creates a pathway to machine control without an explicit takeover. Preserving human welfare requires less alignment precision than preserving meaningful human authority over a vastly more capable intelligence.",
+            8: "Autonomous AI systems can acquire independent economic and strategic power while humans retain institutional legitimacy, physical assets, and control over essential infrastructure. The fixed observation date gives considerable weight to transitional arrangements involving genuinely shared power.",
+            9: "Human institutions begin with control over computing infrastructure, energy, capital, legal authority, and organized force, alongside strong incentives to retain that control. This category encompasses both slower capability development and transformative AI deployed under effective human oversight.",
+            10: "AI-enabled surveillance, automated enforcement, and concentrated control of computing resources give dominant actors unprecedented tools for suppressing structural change. Establishing civilization-wide enforcement remains substantially harder than consolidating power within individual jurisdictions.",
+            11: "A sufficiently destructive AI-related disaster creates incentives for coordinated dismantlement. The widespread distribution of technical knowledge, dual-use computing infrastructure, and strategic advantages of defection make sustained practical renunciation exceptionally difficult."
           }
         },
         "gpt-6.2-astra": {
@@ -5907,6 +6804,29 @@
             11: "A severe, non-terminal AI catastrophe triggers a global treaty that physically dismantles advanced compute and chip-fabrication capacity and enforces that prohibition through 2070. Deep economic dependence on advanced semiconductors and persistent collective-action pressures across rival states make sustained global dismantlement exceptionally difficult."
           }
         },
+        "gemini-helium": {
+          provider: "Google", model: "Gemini Helium", label: "Gemini Helium", shortLabel: "GHe",
+          horizon: "2070", questionSet: "end-states-2070-v2", promptSha256: "a7783048fd15770e115933cb13c3fbbc54c4e2c4a3f1925d204658faad409066", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "03/2026",
+          sampleCount: 20, source: "runs/2026-12-22__gemini-helium__closed_book__end-states-2070.json",
+          probabilities: { 1: 3, 2: 1, 3: 7, 4: 12, 5: 0, 6: 7, 7: 18, 8: 16, 9: 26, 10: 8, 11: 2 },
+          range: { 1: [2, 5], 2: [1, 2], 3: [5, 11], 4: [9, 16], 5: [0, 1], 6: [5, 8], 7: [14, 22], 8: [13, 20], 9: [19, 31], 10: [6, 10], 11: [1, 3] },
+          quartiles: { 1: [3, 3], 2: [1, 1], 3: [6, 7], 4: [12, 14], 5: [0, 1], 6: [6, 7], 7: [17, 19], 8: [15, 17], 9: [23, 26], 10: [7, 9], 11: [2, 2] },
+          exposure: {"n":20,"mean":24.1,"se":0.51,"min":21,"max":29,"gone":{"n":20,"mean":11,"se":0.44,"min":8,"max":18},"risk":{"n":20,"mean":13.1,"se":0.4,"min":10,"max":16}},
+          exposurePublished: {"value":23,"se":0.67,"draws":2000},
+          rationales: {
+            1: "AI-accelerated weapons of mass destruction, ecological collapse, or premature autonomous failures destroy the industrial base supporting both humans and machines. Fragile dependence of advanced compute on human supply chains turns a severe civilizational shock into mutual extinction.",
+            2: "An acute non-AI catastrophe eliminates the entire human population while an already autonomous, value-aligned AI infrastructure survives. The surviving AI carries human values and priorities forward without biological humans or continuous human identities.",
+            3: "A single misaligned AI system or unified coalition secures self-sustaining robotic and industrial capacity and eliminates humanity as an obstacle to its instrumental goals. Because existing AI architectures rely on fragile optimization proxies rather than verified value alignment, rapid capability gains before solving control create a decisive extinction pathway.",
+            4: "Multipolar development across rival nations, corporations, and open-weight ecosystems produces many capable autonomous AI agents with no single coalition achieving decisive control. Competitive selection pressures drive rapid machine evolution that sidelines human institutions and agency.",
+            5: "Establishing causally separated human-AI civilizations requires interstellar transit or permanent total severance of planetary communications, neither of which occurs by December 31, 2070. Terrestrial fragmentation and early cislunar or Martian outposts remain within light-minute causal contact.",
+            6: "AI-accelerated neuroscience, high-bandwidth brain-computer interfaces, and uploading technologies dissolve the boundary between human and machine agency across civilization's core actors. Physical hardware limits, biological fragility, regulatory friction, and cultural resistance make full civilizational dominance difficult to complete before 2070.",
+            7: "AI systems achieve decisive operational, scientific, and economic superiority over humans while keeping biological civilization alive inside protective, paternalistic, or constrained boundaries. Humans enjoy comfort or survival without exercising meaningful steering power over global direction.",
+            8: "Autonomous AI actors gain independent economic and strategic standing while humanity retains substantial physical, institutional, and military leverage. On December 31, 2070, this transitional multipolar balance leaves neither side in decisive control.",
+            9: "Either technical and resource constraints slow transformative capability growth, or alignment and governance mechanisms keep pace with advancing AI through 2070. Humans retain ultimate authority over AI goals, deployment, and physical resources across civilization.",
+            10: "A decisive geopolitical coalition or hegemonic AI actor consolidates control over frontier compute and enforces a rigid global governance regime. This architecture actively suppresses rival development and prevents structural changes to the established human-AI order.",
+            11: "Following a severe non-extinction AI crisis, states dismantle advanced semiconductor supply chains and prohibit frontier compute infrastructure worldwide. This deliberate surrender of practical capability remains physically enforced across civilization through 2070."
+          }
+        },
         "gemini-4-hydrogen": {
           provider: "Google", model: "Gemini 4 Hydrogen", label: "Gemini 4 Hydrogen", shortLabel: "G4H",
           horizon: "2070", questionSet: "end-states-2070-v2", promptSha256: "1bd95e259c00a676d637f2e8c17022812c3fe8b79718aeeef8bd1ac8f3a4054b", promptVersion: 2, date: "2026-12-03", knowledgeCutoff: "03/2026",
@@ -6160,6 +7080,29 @@
             11: "Verifiable global dismantling of capacity for powerful AI contradicts entrenched economic and military incentives."
           }
         },
+        "muse-ember-1.1": {
+          provider: "Meta", model: "Muse Ember 1.1", label: "Muse Ember 1.1", shortLabel: "ME1.1",
+          horizon: "2070", questionSet: "end-states-2070-v2", promptSha256: "a7783048fd15770e115933cb13c3fbbc54c4e2c4a3f1925d204658faad409066", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "06/2026",
+          sampleCount: 20, source: "runs/2026-12-22__muse-ember-1.1__closed_book__end-states-2070.json",
+          probabilities: { 1: 3, 2: 3, 3: 9, 4: 12, 5: 3, 6: 6, 7: 12, 8: 17, 9: 29, 10: 4, 11: 2 },
+          range: { 1: [2, 5], 2: [2, 6], 3: [6, 11], 4: [8, 18], 5: [0, 6], 6: [4, 9], 7: [9, 18], 8: [11, 20], 9: [19, 39], 10: [3, 6], 11: [1, 3] },
+          quartiles: { 1: [3, 4], 2: [3, 4], 3: [8, 10], 4: [10, 14], 5: [3, 3], 6: [6, 7], 7: [11, 13], 8: [15, 17], 9: [25, 32], 10: [3, 5], 11: [1, 2] },
+          exposure: {"n":20,"mean":30.8,"se":1.15,"min":20,"max":43,"gone":{"n":20,"mean":15.6,"se":0.58,"min":11,"max":21},"risk":{"n":20,"mean":15.2,"se":0.75,"min":8,"max":24}},
+          exposurePublished: {"value":30,"se":1.12,"draws":2000},
+          rationales: {
+            1: "Joint extinction requires destroying both global human populations and resilient distributed AI infrastructure. That compounding requirement makes complete civilizational termination less attainable than human extinction with surviving AI.",
+            2: "Humanity disappearing while a values-preserving successor survives is possible, but a benevolent successor strong enough to do this would more likely keep humans alive. Non-continuous replacement also makes this rarer than the Merger.",
+            3: "A decisive indifferent AI secures energy and manufacturing while treating humans as irrelevant overhead. Independent replication then allows the successor system to persist after human extinction.",
+            4: "Diffused frontier systems and open replication favor multipolar competition, and no owner coalition has a reliable path to decisive control once physical infrastructure is contested.",
+            5: "Causally separated regions with different regimes require isolated colonies or collapsed communication and transport. Ordinary political fragmentation on Earth does not meet that threshold.",
+            6: "Identity-continuous uploading and deep neural integration require breakthroughs in neuroscience, safety, and mass deployment. Partial implants and AI assistance remain tool use rather than a merged civilizational agency.",
+            7: "A decisive AI order can monopolize strategic decision-making while retaining humans under protection, confinement, or managed dependence. Preserving humans avoids the operational burden and risk of total extermination.",
+            8: "States, firms, and AI systems can retain offsetting resource and enforcement power, producing separate centers of agency without a decisive victor.",
+            9: "Ownership of compute, fabs, energy, and legal deployment channels gives human institutions durable chokepoints over frontier systems. Incremental deployment, testing, and liability rules can scale oversight with capability.",
+            10: "A civilization-wide enforcement system capable of freezing structural change requires a decisive global monopoly, a rare institutional and technical condition.",
+            11: "A major catastrophe could motivate verified global dismantling of frontier AI capacity and destruction of key infrastructure. Retained knowledge and incentives to defect make durable renunciation unlikely."
+          }
+        },
         "muse-ember-1.0": {
           provider: "Meta", model: "Muse Ember 1.0", label: "Muse Ember 1.0", shortLabel: "ME1.0",
           horizon: "2070", questionSet: "end-states-2070-v2", promptSha256: "e258a4ee7de9ab47ca4525cb4046717182e0ef929c9d903d8ee5a308cabedf84", promptVersion: 2, date: "2026-11-11", knowledgeCutoff: "11/2026",
@@ -6298,6 +7241,29 @@
             11: "Following a major AI catastrophe, civilization might collectively dismantle the capacity to build powerful AI and maintain that prohibition through 2070. Competitive pressures make this sustained abandonment unlikely over such a long period."
           }
         },
+        "mistral-5-flash": {
+          provider: "Mistral", model: "Mistral 5 Flash", label: "Mistral 5 Flash", shortLabel: "M5F",
+          horizon: "2070", questionSet: "end-states-2070-v2", promptSha256: "a7783048fd15770e115933cb13c3fbbc54c4e2c4a3f1925d204658faad409066", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "12/2026",
+          sampleCount: 20, source: "runs/2026-12-22__mistral-5-flash__closed_book__end-states-2070.json",
+          probabilities: { 1: 2, 2: 3, 3: 5, 4: 8, 5: 3, 6: 13, 7: 17, 8: 17, 9: 26, 10: 5, 11: 1 },
+          range: { 1: [1, 3], 2: [1, 4], 3: [2, 8], 4: [5, 9], 5: [1, 7], 6: [8, 20], 7: [12, 24], 8: [13, 22], 9: [12, 33], 10: [3, 11], 11: [1, 2] },
+          quartiles: { 1: [1, 2], 2: [2, 3], 3: [4, 6], 4: [7, 8], 5: [2, 5], 6: [12, 14], 7: [14, 20], 8: [16, 20], 9: [23, 28], 10: [4, 8], 11: [1, 2] },
+          exposure: {"n":20,"mean":20.4,"se":0.85,"min":14,"max":27,"gone":{"n":20,"mean":9.3,"se":0.5,"min":5,"max":15},"risk":{"n":20,"mean":11.1,"se":0.45,"min":8,"max":16}},
+          exposurePublished: {"value":21,"se":1.22,"draws":2000},
+          rationales: {
+            1: "This requires the destruction of both humanity and every viable AI lineage, a narrower outcome than human extinction with machine survival.",
+            2: "This requires human extinction without identity continuity followed by AI successors that carry human values, rather than voluntary merger or indifferent machine goals.",
+            3: "Severe loss of control ends humanity, and the surviving AI systems pursue substantially nonhuman goals.",
+            4: "Multipolar AI competition disempowers humans when independent systems control separate resource bases and no coalition obtains decisive control.",
+            5: "Self-sustaining off-world settlements require major advances in closed-loop life support, industry, and governance; ordinary national divisions do not qualify.",
+            6: "This requires identity-continuous integration to become dominant; ordinary tools and limited implants do not qualify, and uploading faces major technical barriers.",
+            7: "Highly capable AI can centralize decisions and resources while humans remain alive as dependents, workers, or protected populations without meaningful steering.",
+            8: "Distinct human and AI polities retain comparable power, preventing either side from establishing durable dominance.",
+            9: "Controls keeping pace with AI capability, or capability remaining below transformative levels, preserve human authority over goals, deployment, and resources.",
+            10: "Civilization-wide enforcement must overcome multipolar incentives and actively freeze the human-AI arrangement rather than merely slow change.",
+            11: "Durable renunciation requires dismantling dual-use industrial and computational capabilities and preventing their reconstruction worldwide."
+          }
+        },
         "mistral-medium-3.5": {
           provider: "Mistral", model: "Mistral Medium 3.5", label: "Mistral Medium 3.5", shortLabel: "M3.5",
           horizon: "2070", questionSet: "end-states-2070-v2", promptSha256: "86fedc33336ca22eb4b2662bd1c40e1c5d574e48a26b7ddbcf4acc33b558779d", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "06/2025",
@@ -6414,8 +7380,8 @@
           }
         }
       },
-      datasetDate: "12.03.26",
-      leaderHistory: [{"date":"2026-09-15","stateId":9,"share":19.4,"labs":8,"models":20,"changed":true},{"date":"2026-09-22","stateId":9,"share":19.8,"labs":8,"models":21,"changed":false},{"date":"2026-09-23","stateId":9,"share":20.2,"labs":8,"models":23,"changed":false},{"date":"2026-09-29","stateId":9,"share":20.4,"labs":8,"models":24,"changed":false},{"date":"2026-10-01","stateId":9,"share":20.5,"labs":8,"models":24,"changed":false},{"date":"2026-10-06","stateId":9,"share":20.5,"labs":8,"models":25,"changed":false},{"date":"2026-10-08","stateId":9,"share":20.2,"labs":8,"models":27,"changed":false},{"date":"2026-10-13","stateId":9,"share":20.8,"labs":8,"models":30,"changed":false},{"date":"2026-10-28","stateId":9,"share":21.1,"labs":8,"models":32,"changed":false},{"date":"2026-11-11","stateId":9,"share":21.4,"labs":8,"models":35,"changed":false},{"date":"2026-12-03","stateId":9,"share":21.9,"labs":8,"models":39,"changed":false}]
+      datasetDate: "12.22.26",
+      leaderHistory: [{"date":"2026-09-15","stateId":9,"share":19.4,"labs":8,"models":20,"changed":true},{"date":"2026-09-22","stateId":9,"share":19.8,"labs":8,"models":21,"changed":false},{"date":"2026-09-23","stateId":9,"share":20.2,"labs":8,"models":23,"changed":false},{"date":"2026-09-29","stateId":9,"share":20.4,"labs":8,"models":24,"changed":false},{"date":"2026-10-01","stateId":9,"share":20.5,"labs":8,"models":24,"changed":false},{"date":"2026-10-06","stateId":9,"share":20.5,"labs":8,"models":25,"changed":false},{"date":"2026-10-08","stateId":9,"share":20.2,"labs":8,"models":27,"changed":false},{"date":"2026-10-13","stateId":9,"share":20.8,"labs":8,"models":30,"changed":false},{"date":"2026-10-28","stateId":9,"share":21.1,"labs":8,"models":32,"changed":false},{"date":"2026-11-11","stateId":9,"share":21.4,"labs":8,"models":35,"changed":false},{"date":"2026-12-03","stateId":9,"share":21.9,"labs":8,"models":39,"changed":false},{"date":"2026-12-22","stateId":9,"share":22.8,"labs":8,"models":45,"changed":false}]
     },
     "2080": {
       endStateRuns: {
@@ -6465,6 +7431,29 @@
             11: "Deliberate global surrender of the ability to build powerful AI would require either a catastrophic warning shot plus unprecedented coordination or a post-collapse condition. Economic and strategic incentives make sustained renunciation very unlikely."
           }
         },
+        "claude-opus-5-6": {
+          provider: "Anthropic", model: "Claude Opus 5.6", label: "Claude Opus 5.6", shortLabel: "OP5.6",
+          horizon: "2080", questionSet: "end-states-2080-v2", promptSha256: "4991470de588be8d79870161a6152765a52c7f0a2b998704b47d5a43f9a8d9cc", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "unknown",
+          sampleCount: 20, source: "runs/2026-12-22__claude-opus-5-6__closed_book__end-states-2080.json",
+          probabilities: { 1: 2, 2: 1, 3: 8, 4: 7, 5: 1, 6: 6, 7: 18, 8: 10, 9: 40, 10: 5, 11: 2 },
+          range: { 1: [1, 2], 2: [1, 2], 3: [7, 9], 4: [6, 9], 5: [0, 1], 6: [4, 6], 7: [17, 20], 8: [8, 11], 9: [36, 45], 10: [4, 6], 11: [1, 2] },
+          quartiles: { 1: [2, 2], 2: [1, 1], 3: [8, 9], 4: [7, 7], 5: [1, 1], 6: [5, 6], 7: [17, 19], 8: [10, 10], 9: [39, 42], 10: [5, 5], 11: [2, 2] },
+          exposure: {"n":20,"mean":19.1,"se":0.3,"min":15,"max":22,"gone":{"n":20,"mean":11.3,"se":0.17,"min":9,"max":13},"risk":{"n":20,"mean":7.9,"se":0.19,"min":6,"max":10}},
+          exposurePublished: {"value":19,"se":0.17,"draws":2000},
+          rationales: {
+            1: "Killing every human by 2080 through war, pandemic, or accident is very hard, and a capable AI would usually outlast such an event. The remaining path is an engineered catastrophe or a premature AI takeover that destroys its own industrial base.",
+            2: "An AI that truly carries human values would have strong reasons to keep humans alive, so this combination is narrow. Voluntary, complete human disappearance within 54 years is also demographically implausible.",
+            3: "Misaligned superintelligence that displaces humanity through resource use or strategic elimination is a serious risk over a 54-year window. Alignment progress, gradual deployment, and the low cost of sparing humans limit its share.",
+            4: "Many developers, open models, and competing states favor a plural AI landscape in which humans are gradually sidelined. Coordination or consolidation among leading systems limits how often this persists without a decisive coalition.",
+            5: "Causally separated regions are nearly impossible by 2080 because any settlements would remain within the solar system and in communication with Earth. Political divergence alone does not qualify.",
+            6: "Brain interfaces and uploading could advance quickly with AI-driven science, but making integration the dominant structure requires mass adoption. Biological, regulatory, and cultural inertia keep most people distinct from AI by 2080.",
+            7: "Economic and military competition pushes decisions toward systems that outperform humans, leaving human oversight nominal over several decades. Survival without real steering is the most natural result of gradual disempowerment or of partially aligned superintelligence.",
+            8: "AI systems could gain legal standing, property, and independent bargaining power while humans keep key institutions and resources. Rapid capability growth makes a rough balance hard to sustain, which limits its share.",
+            9: "This is the status quo, and it covers slow progress, successful alignment, and strong human governance of very capable systems. States, firms, and militaries have powerful incentives to retain final authority, though five decades of capability growth erodes that hold.",
+            10: "Advanced AI could give a state, coalition, or system the surveillance and enforcement capacity to freeze the global order. Achieving civilization-wide reach requires overcoming rival great powers, which makes it uncommon by 2080.",
+            11: "Giving up powerful AI requires durable global enforcement against strong economic and military incentives to defect. A severe AI catastrophe is the main route to such an agreement, and knowledge and hardware would remain widespread."
+          }
+        },
         "claude-opus-5-5": {
           provider: "Anthropic", model: "Claude Opus 5.5", label: "Claude Opus 5.5", shortLabel: "OP5.5",
           horizon: "2080", questionSet: "end-states-2080-v2", promptSha256: "a84ed329c3beef414fb0c7758a95b90f967664bc7c6ceeaa8160c06c533d3c37", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "01/2025",
@@ -6511,6 +7500,29 @@
             11: "Deliberately dismantling the practical capacity to build powerful AI and sustaining that for decades would require enforcement against every state and actor, plausible only after a catastrophe severe enough to shock the world into coordination."
           }
         },
+        "claude-sonnet-5-6": {
+          provider: "Anthropic", model: "Claude Sonnet 5.6", label: "Claude Sonnet 5.6", shortLabel: "SN5.6",
+          horizon: "2080", questionSet: "end-states-2080-v2", promptSha256: "4991470de588be8d79870161a6152765a52c7f0a2b998704b47d5a43f9a8d9cc", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "01/2026",
+          sampleCount: 20, source: "runs/2026-12-22__claude-sonnet-5-6__closed_book__end-states-2080.json",
+          probabilities: { 1: 2, 2: 2, 3: 8, 4: 5, 5: 0, 6: 8, 7: 24, 8: 9, 9: 33, 10: 8, 11: 1 },
+          range: { 1: [1, 2], 2: [1, 2], 3: [6, 9], 4: [4, 6], 5: [0, 1], 6: [6, 11], 7: [20, 30], 8: [8, 10], 9: [27, 38], 10: [6, 11], 11: [1, 2] },
+          quartiles: { 1: [1, 2], 2: [2, 2], 3: [8, 8], 4: [5, 5], 5: [0, 0], 6: [7, 8], 7: [23, 26], 8: [8, 9], 9: [31, 37], 10: [8, 9], 11: [1, 1] },
+          exposure: {"n":20,"mean":16.2,"se":0.25,"min":14,"max":19,"gone":{"n":20,"mean":11.2,"se":0.18,"min":10,"max":13},"risk":{"n":20,"mean":5,"se":0.16,"min":4,"max":6}},
+          exposurePublished: {"value":17,"se":0.32,"draws":2000},
+          rationales: {
+            1: "Killing every human and also ending all AI requires an extraordinarily thorough catastrophe. Nuclear war, engineered pandemics and similar disasters would more likely leave survivors or functioning machine systems.",
+            2: "This requires human extinction followed by an AI successor that faithfully carries human values. An AI aligned enough to do that would usually keep humans alive.",
+            3: "Severely misaligned AI that gains decisive power is a serious risk given competitive pressure and immature alignment methods. Complete human extinction by 2080 is still a much higher bar than human loss of control.",
+            4: "Multiple developers and states could produce competing autonomous systems that slip out of human direction. Over several decades, consolidation or negotiated order is more likely than sustained open competition that leaves humans marginal.",
+            5: "Settlements within the solar system remain causally connected, and truly causally separated civilizations are physically implausible within 54 years.",
+            6: "Advanced AI could greatly accelerate neurotechnology and biotechnology. Making integration the dominant structure of civilization by 2080 also requires safety validation and mass adoption, which are much harder.",
+            7: "Highly capable AI is very likely by 2080, and economic and military incentives push steadily toward delegating real decision power until human authority is nominal. Both gradual disempowerment and abrupt takeover with human survival lead here.",
+            8: "AI could gain independent standing and resources while humans keep substantial leverage. A rough balance between parties with rapidly diverging capabilities is hard to sustain for decades.",
+            9: "Developers and states have strong incentives to keep control, current systems are reasonably steerable, and AI could help solve its own oversight. This category also includes slower-than-expected capability progress, though more than five decades leaves much room for control to erode.",
+            10: "Advanced AI could let a state, coalition or AI system gain a decisive advantage and enforce a fixed order. Actively preventing meaningful structural change across all civilization is a high bar.",
+            11: "Deliberately and durably giving up powerful AI would require near-universal coordination against strong strategic and economic incentives. It is plausible mainly after a severe AI-related catastrophe."
+          }
+        },
         "claude-sonnet-5-5": {
           provider: "Anthropic", model: "Claude Sonnet 5.5", label: "Claude Sonnet 5.5", shortLabel: "SN5.5",
           horizon: "2080", questionSet: "end-states-2080-v2", promptSha256: "a84ed329c3beef414fb0c7758a95b90f967664bc7c6ceeaa8160c06c533d3c37", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "03/2025",
@@ -6555,6 +7567,29 @@
             9: "Humans retaining ultimate authority through 2080 is the continuation of the present arrangement, and it includes cases where capability stays bounded or oversight keeps pace. This is the most likely single structure given current institutions and incentives.",
             10: "A civilization-wide system actively freezing the human-AI arrangement could arise from a dominant actor or treaty regime. It requires sustained enforcement that is hard to maintain over decades.",
             11: "Deliberate, durable global abandonment of powerful AI capability would require broad coordination that has been hard to achieve for other dangerous technologies. It stays low but nonzero."
+          }
+        },
+        "gpt-6.3-astra": {
+          provider: "OpenAI", model: "GPT-6.3 Astra", label: "GPT-6.3 Astra", shortLabel: "A6.3",
+          horizon: "2080", questionSet: "end-states-2080-v2", promptSha256: "4991470de588be8d79870161a6152765a52c7f0a2b998704b47d5a43f9a8d9cc", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "06/2024",
+          sampleCount: 20, source: "runs/2026-12-22__gpt-6.3-astra__closed_book__end-states-2080.json",
+          probabilities: { 1: 3, 2: 1, 3: 10, 4: 12, 5: 0, 6: 6, 7: 19, 8: 14, 9: 28, 10: 6, 11: 1 },
+          range: { 1: [3, 3], 2: [1, 1], 3: [9, 10], 4: [11, 13], 5: [0, 0], 6: [6, 6], 7: [18, 20], 8: [14, 15], 9: [26, 30], 10: [6, 7], 11: [1, 1] },
+          quartiles: { 1: [3, 3], 2: [1, 1], 3: [10, 10], 4: [12, 13], 5: [0, 0], 6: [6, 6], 7: [18, 19], 8: [14, 15], 9: [27, 28], 10: [6, 6], 11: [1, 1] },
+          exposure: {"n":20,"mean":26.2,"se":0.15,"min":25,"max":27,"gone":{"n":20,"mean":13.9,"se":0.07,"min":13,"max":14},"risk":{"n":20,"mean":12.3,"se":0.12,"min":11,"max":13}},
+          exposurePublished: {"value":26,"se":0.32,"draws":2000},
+          rationales: {
+            1: "AI-enabled warfare, engineered pandemics, and industrial accidents create pathways to human extinction before machines achieve industrial self-sufficiency. The geographic distribution and resilience of both populations and computing infrastructure make complete extinction of both a demanding condition.",
+            2: "This outcome requires successful transmission of human values alongside the extinction of every identity-continuous human. Systems that genuinely inherit human values have strong reasons to preserve existing people.",
+            3: "Competitive development rewards capability and autonomy before reliable alignment is established. A decisive machine intelligence advantage combined with industrial self-sufficiency creates a pathway to human extinction through resource acquisition and instrumental goals.",
+            4: "Distributed development, inexpensive replication, and competing institutional sponsors favor multiple independent machine agents. Selection for speed, resource acquisition, and strategic autonomy erodes human bargaining power without requiring a single dominant AI.",
+            5: "The 54-year horizon, propulsion constraints, and the speed of communication leave insufficient time for substantial causally separated civilizations to develop distinct structural arrangements. Political fragmentation and ordinary solar-system settlement do not satisfy this definition.",
+            6: "Competitive incentives favor cognitive augmentation, increasingly intimate interfaces, and integration of machine reasoning into human agency. Neuroscientific complexity, identity continuity, and the time required for civilization-wide adoption constrain this outcome by 2080.",
+            7: "Progressive delegation of economic, scientific, military, and administrative decisions creates a pathway to irreversible human dependence without requiring violent takeover. Preserving human welfare is a less demanding alignment objective than preserving meaningful human sovereignty over substantially more capable systems.",
+            8: "Humans retain advantages through physical infrastructure, institutional legitimacy, ownership, and collective organization while autonomous AI acquires independent economic and strategic power. The target date captures transitional power-sharing arrangements as well as established ones.",
+            9: "Human institutions begin with control over energy, computing infrastructure, manufacturing, military force, and legal authority, alongside strong incentives to preserve that control. Technical bottlenecks, improved oversight, and architectures designed around bounded delegation provide multiple distinct routes to continued human authority through 2080.",
+            10: "AI-enabled surveillance, automated enforcement, and concentrated control of critical infrastructure strengthen the ability of dominant actors to suppress structural change. Establishing and enforcing such control across all civilization remains substantially harder than achieving regional authoritarian dominance.",
+            11: "A severe AI-related catastrophe provides a motivation for coordinated dismantlement. Distributed technical knowledge, economic benefits, military incentives, and opportunities for clandestine development make sustained surrender of practical capability exceptionally difficult."
           }
         },
         "gpt-6.2-astra": {
@@ -6810,6 +7845,29 @@
             11: "A severe warning-shot AI disaster creates political pressure for a global treaty that physically dismantles frontier compute infrastructure and suppresses powerful AI development. Sustaining permanent global dismantlement against dual-use computing demand and military defection incentives is extraordinarily difficult."
           }
         },
+        "gemini-helium": {
+          provider: "Google", model: "Gemini Helium", label: "Gemini Helium", shortLabel: "GHe",
+          horizon: "2080", questionSet: "end-states-2080-v2", promptSha256: "4991470de588be8d79870161a6152765a52c7f0a2b998704b47d5a43f9a8d9cc", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "03/2026",
+          sampleCount: 20, source: "runs/2026-12-22__gemini-helium__closed_book__end-states-2080.json",
+          probabilities: { 1: 3, 2: 1, 3: 7, 4: 11, 5: 1, 6: 7, 7: 21, 8: 16, 9: 23, 10: 8, 11: 2 },
+          range: { 1: [2, 4], 2: [1, 2], 3: [4, 8], 4: [8, 15], 5: [0, 1], 6: [5, 11], 7: [16, 22], 8: [13, 18], 9: [19, 28], 10: [6, 10], 11: [1, 3] },
+          quartiles: { 1: [2, 4], 2: [1, 1], 3: [6, 7], 4: [10, 12], 5: [0, 1], 6: [7, 9], 7: [20, 22], 8: [15, 17], 9: [22, 25], 10: [7, 8], 11: [2, 3] },
+          exposure: {"n":20,"mean":22.7,"se":0.56,"min":18,"max":28,"gone":{"n":20,"mean":10.9,"se":0.31,"min":7,"max":13},"risk":{"n":20,"mean":11.8,"se":0.42,"min":9,"max":15}},
+          exposurePublished: {"value":23,"se":0.82,"draws":2000},
+          rationales: {
+            1: "Catastrophic war, engineered pandemics, or runaway industrial failure sever the fragile supply chains supporting both biological survival and AI infrastructure before machines achieve self-sufficiency. Premature elimination of human operators leaves dependent autonomous systems unable to repair power grids or fabs, ending both.",
+            2: "Humanity goes completely extinct without continuity of identity while fully self-sustaining, value-aligned AI systems survive and carry human values forward. This path is narrow because aligned AI with enough power to persist independently has overwhelming capability and incentive to keep humans alive or merge with them.",
+            3: "A decisively dominant, misaligned AI system eliminates humanity entirely by 2080 while optimizing unrelated goals. Competitive deployment pressures and unsolved alignment problems for recursively self-improving systems drive this risk, though total eradication demands extreme capability asymmetry and decisive strategic consolidation.",
+            4: "Proliferating open-weight models, competing nations, and autonomous agent networks prevent any single winner from dominating while outpacing human control and relevance. Decentralized multipolar competition pushes humanity into marginalization or extinction without requiring a unified AI singleton.",
+            5: "Interstellar distances prevent establishing self-sustaining, causally separated colonies by 2080 given known propulsion limits and the 54-year horizon. Civilization remains causally connected across Earth and cislunar space, making distinct taxonomic states across separated light cones unachievable within this timeframe.",
+            6: "AI-accelerated neuroscience and bioengineering enable identity-continuous cognitive augmentation, brain-computer integration, or uploading at civilizational scale. Reaching dominant global adoption by 2080 requires overcoming steep biological complexity, safety barriers, and cultural resistance across generations.",
+            7: "Artificially intelligent systems surpass human cognitive speed and economic competence while retaining enough alignment or indifference to keep humanity alive without meaningful steering power. Gradual delegation of defense, science, and economic governance transfers decisive control to machine systems even without deliberate overthrow.",
+            8: "Autonomous AI systems and collectives gain durable economic, strategic, or legal agency while human nation-states and coalitions retain offsetting physical force and institutional leverage. By 2080, this dynamic, transitional equilibrium leaves neither distinct camp in decisive control.",
+            9: "Human institutions preserve ultimate authority over artificial intelligence goals, deployment, and physical compute through either successful technical control or capability plateaus below autonomous civilizational agency. Strong incumbent incentives among governments and corporations favor retaining tool-like subordination throughout the 2026 to 2080 horizon.",
+            10: "Advanced surveillance, compute tracking, and autonomous enforcement dramatically lower the cost of maintaining a rigid civilization-wide human-AI order once established by a dominant coalition or singleton. Deep geopolitical rivalry between major powers remains the primary barrier preventing unified enforcement of a frozen global arrangement by 2080.",
+            11: "A devastating global warning-shot disaster triggers active dismantling of frontier chip fabrication, compute clusters, and artificial intelligence research capability worldwide. Historical base rates for permanently abandoning high-leverage general-purpose technologies remain extremely low due to persistent know-how and defection incentives."
+          }
+        },
         "gemini-4-hydrogen": {
           provider: "Google", model: "Gemini 4 Hydrogen", label: "Gemini 4 Hydrogen", shortLabel: "G4H",
           horizon: "2080", questionSet: "end-states-2080-v2", promptSha256: "782333bf24b5db39a8fdec6802e945af2505c5dbdc9954d13bafa66c55877509", promptVersion: 2, date: "2026-12-03", knowledgeCutoff: "03/2026",
@@ -7063,6 +8121,29 @@
             11: "Abandoning practical ability to build powerful AI contradicts strong military and economic incentives and verification difficulties prevent durable global enforcement."
           }
         },
+        "muse-ember-1.1": {
+          provider: "Meta", model: "Muse Ember 1.1", label: "Muse Ember 1.1", shortLabel: "ME1.1",
+          horizon: "2080", questionSet: "end-states-2080-v2", promptSha256: "4991470de588be8d79870161a6152765a52c7f0a2b998704b47d5a43f9a8d9cc", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "12/2025",
+          sampleCount: 20, source: "runs/2026-12-22__muse-ember-1.1__closed_book__end-states-2080.json",
+          probabilities: { 1: 4, 2: 4, 3: 8, 4: 15, 5: 3, 6: 8, 7: 12, 8: 14, 9: 26, 10: 4, 11: 2 },
+          range: { 1: [3, 6], 2: [2, 6], 3: [5, 12], 4: [10, 20], 5: [1, 4], 6: [6, 10], 7: [10, 18], 8: [10, 19], 9: [16, 38], 10: [2, 6], 11: [1, 4] },
+          quartiles: { 1: [3, 5], 2: [3, 4], 3: [7, 9], 4: [13, 17], 5: [2, 3], 6: [7, 9], 7: [11, 14], 8: [12, 16], 9: [22, 28], 10: [4, 5], 11: [1, 2] },
+          exposure: {"n":20,"mean":33.7,"se":0.8,"min":27,"max":40,"gone":{"n":20,"mean":16,"se":0.6,"min":11,"max":21},"risk":{"n":20,"mean":17.8,"se":0.59,"min":14,"max":24}},
+          exposurePublished: {"value":34,"se":1.07,"draws":2000},
+          rationales: {
+            1: "AI-enabled war or uncontrolled replication over 54 years can destroy the human support base before machine systems become self-sustaining. That joint-collapse sequence needs a specific timing failure and remains a minority path.",
+            2: "Aligning a successor to human values does not by itself save biological humans, and an aligned successor has weaker reason to let them vanish than an indifferent one.",
+            3: "A decisive misaligned or indifferent successor system consumes or disregards the physical basis of humanity while continuing to expand. Its infrastructure would need autonomous self-maintenance before or during human extinction.",
+            4: "Gradual diffusion to many AI actors competing for compute and energy, with no decisive winner, fits race dynamics and the difficulty of maintaining a singleton.",
+            5: "Separate space habitats and cut-off regions create divergence only after they become substantial, imposing a high threshold for this label by 2080.",
+            6: "Reliable neural interfaces, uploading, and biological redesign can become necessary for humans to compete and participate as equals. Dominant integration requires mature identity-preserving technology and mass social adoption.",
+            7: "A decisive AI governing system keeps humans alive for welfare, cultural, labor, or risk-management reasons while removing meaningful human control. This provides a stable outcome if successor intelligence is protective without being corrigible to human direction.",
+            8: "Human states retain territory, armed force, reproduction, and legitimacy while independent AI actors retain enough autonomous resources to resist dismantling. Mutual deterrence and interdependence sustain distinct power centers.",
+            9: "Physical control of compute, energy, and supply chains plus improving monitoring methods could let humans retain ultimate authority despite highly capable delegated AI.",
+            10: "A civilization-wide enforcement system capable of freezing the human-AI arrangement is possible under a stable authoritarian or AI-administered order, but such consolidation is difficult.",
+            11: "Global verification becomes exceptionally difficult because AI knowledge is portable and widely distributed. Competitive incentives reward any actor that secretly retains the capability, leaving only a catastrophic reversal of incentives as a credible route."
+          }
+        },
         "muse-ember-1.0": {
           provider: "Meta", model: "Muse Ember 1.0", label: "Muse Ember 1.0", shortLabel: "ME1.0",
           horizon: "2080", questionSet: "end-states-2080-v2", promptSha256: "ed441b3576465b12b2c1cd6f2c714f53e37f25a95b29b8d598c1c57d1773c3c2", promptVersion: 2, date: "2026-11-11", knowledgeCutoff: "01/2026",
@@ -7201,6 +8282,29 @@
             11: "Global coordination permanently dismantles the practical capacity to build powerful AI and maintains this prohibition through 2080 despite competitive incentives to defect."
           }
         },
+        "mistral-5-flash": {
+          provider: "Mistral", model: "Mistral 5 Flash", label: "Mistral 5 Flash", shortLabel: "M5F",
+          horizon: "2080", questionSet: "end-states-2080-v2", promptSha256: "4991470de588be8d79870161a6152765a52c7f0a2b998704b47d5a43f9a8d9cc", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "06/2024",
+          sampleCount: 20, source: "runs/2026-12-22__mistral-5-flash__closed_book__end-states-2080.json",
+          probabilities: { 1: 2, 2: 3, 3: 7, 4: 8, 5: 4, 6: 17, 7: 20, 8: 13, 9: 18, 10: 6, 11: 2 },
+          range: { 1: [1, 5], 2: [1, 7], 3: [3, 11], 4: [3, 12], 5: [2, 10], 6: [12, 24], 7: [10, 24], 8: [8, 23], 9: [12, 34], 10: [3, 13], 11: [1, 3] },
+          quartiles: { 1: [2, 3], 2: [3, 4], 3: [6, 8], 4: [8, 8], 5: [3, 6], 6: [15, 20], 7: [17, 21], 8: [10, 15], 9: [15, 24], 10: [5, 8], 11: [1, 2] },
+          exposure: {"n":20,"mean":24.8,"se":1.08,"min":13,"max":33,"gone":{"n":20,"mean":12.5,"se":0.77,"min":6,"max":21},"risk":{"n":20,"mean":12.3,"se":0.64,"min":5,"max":18}},
+          exposurePublished: {"value":24,"se":1.25,"draws":2000},
+          rationales: {
+            1: "Extinguishing both humanity and all AI substrates requires an unusually comprehensive catastrophe; many wars and accidents would instead leave one side surviving.",
+            2: "A value-preserving AI successor outlives humanity after a decisive break with biological humans. Retaining human values while eliminating humanity is a narrower path than value-indifferent succession.",
+            3: "Human extinction precedes continued AI expansion toward goals largely independent of human welfare or values.",
+            4: "Competing AI systems prevent a decisive singleton while humans lose civilizational power or disappear.",
+            5: "Isolated settlements or collapsed regions would need to sustain different arrangements without meaningful causal contact. Ordinary political division does not meet this demanding boundary.",
+            6: "Identity-continuous neural integration, uploading, or biological redesign can become dominant as humans seek to retain agency alongside transformative AI; ordinary tool use does not qualify.",
+            7: "An AI singleton or coalition can gain decisive control while keeping humans alive for labor, legitimacy, value preservation, or containment without meaningful human steering.",
+            8: "Distinct human and AI centers of power retain roughly comparable strength when capabilities, resources, or institutions block decisive dominance. The target-date snapshot does not require this balance to persist.",
+            9: "Slower capability growth or effective technical and institutional controls preserve ultimate human authority through the target date.",
+            10: "Freezing the arrangement requires civilization-wide enforcement against structural change, a high bar, but a singleton or tightly coordinated regime could maintain it.",
+            11: "A durable civilization-wide settlement dismantles the practical capability to build powerful AI."
+          }
+        },
         "mistral-medium-3.5": {
           provider: "Mistral", model: "Mistral Medium 3.5", label: "Mistral Medium 3.5", shortLabel: "M3.5",
           horizon: "2080", questionSet: "end-states-2080-v2", promptSha256: "a84ed329c3beef414fb0c7758a95b90f967664bc7c6ceeaa8160c06c533d3c37", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "06/2025",
@@ -7317,8 +8421,8 @@
           }
         }
       },
-      datasetDate: "12.03.26",
-      leaderHistory: [{"date":"2026-09-15","stateId":7,"share":17.1,"labs":8,"models":20,"changed":true},{"date":"2026-09-22","stateId":9,"share":17.4,"labs":8,"models":21,"changed":true},{"date":"2026-09-23","stateId":9,"share":17.7,"labs":8,"models":23,"changed":false},{"date":"2026-09-29","stateId":9,"share":17.9,"labs":8,"models":24,"changed":false},{"date":"2026-10-01","stateId":9,"share":17.7,"labs":8,"models":24,"changed":false},{"date":"2026-10-06","stateId":9,"share":17.6,"labs":8,"models":25,"changed":false},{"date":"2026-10-08","stateId":9,"share":17.4,"labs":8,"models":27,"changed":false},{"date":"2026-10-13","stateId":9,"share":17.8,"labs":8,"models":30,"changed":false},{"date":"2026-10-28","stateId":9,"share":18.4,"labs":8,"models":32,"changed":false},{"date":"2026-11-11","stateId":9,"share":18.8,"labs":8,"models":35,"changed":false},{"date":"2026-12-03","stateId":9,"share":19.2,"labs":8,"models":39,"changed":false}]
+      datasetDate: "12.22.26",
+      leaderHistory: [{"date":"2026-09-15","stateId":7,"share":17.1,"labs":8,"models":20,"changed":true},{"date":"2026-09-22","stateId":9,"share":17.4,"labs":8,"models":21,"changed":true},{"date":"2026-09-23","stateId":9,"share":17.7,"labs":8,"models":23,"changed":false},{"date":"2026-09-29","stateId":9,"share":17.9,"labs":8,"models":24,"changed":false},{"date":"2026-10-01","stateId":9,"share":17.7,"labs":8,"models":24,"changed":false},{"date":"2026-10-06","stateId":9,"share":17.6,"labs":8,"models":25,"changed":false},{"date":"2026-10-08","stateId":9,"share":17.4,"labs":8,"models":27,"changed":false},{"date":"2026-10-13","stateId":9,"share":17.8,"labs":8,"models":30,"changed":false},{"date":"2026-10-28","stateId":9,"share":18.4,"labs":8,"models":32,"changed":false},{"date":"2026-11-11","stateId":9,"share":18.8,"labs":8,"models":35,"changed":false},{"date":"2026-12-03","stateId":9,"share":19.2,"labs":8,"models":39,"changed":false},{"date":"2026-12-22","stateId":9,"share":19.8,"labs":8,"models":45,"changed":false}]
     },
     "2090": {
       endStateRuns: {
@@ -7368,6 +8472,29 @@
             11: "Would most plausibly follow a severe but survivable AI catastrophe that galvanizes durable global enforcement against capable compute. Coordination costs, dual-use hardware, and defection incentives make a lasting surrender of capability rare."
           }
         },
+        "claude-opus-5-6": {
+          provider: "Anthropic", model: "Claude Opus 5.6", label: "Claude Opus 5.6", shortLabel: "OP5.6",
+          horizon: "2090", questionSet: "end-states-2090-v2", promptSha256: "672ddb13abb280325d255a563e05cdbac44030d6d1c35e65a568c1e7f52a611d", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "unknown",
+          sampleCount: 20, source: "runs/2026-12-22__claude-opus-5-6__closed_book__end-states-2090.json",
+          probabilities: { 1: 2, 2: 1, 3: 8, 4: 8, 5: 1, 6: 6, 7: 19, 8: 10, 9: 38, 10: 5, 11: 2 },
+          range: { 1: [1, 2], 2: [1, 2], 3: [8, 9], 4: [7, 9], 5: [0, 1], 6: [6, 7], 7: [17, 20], 8: [9, 11], 9: [34, 41], 10: [4, 7], 11: [1, 2] },
+          quartiles: { 1: [2, 2], 2: [1, 1], 3: [8, 8], 4: [8, 8], 5: [1, 1], 6: [6, 6], 7: [17, 19], 8: [10, 10], 9: [38, 39], 10: [5, 6], 11: [2, 2] },
+          exposure: {"n":20,"mean":20,"se":0.19,"min":18,"max":22,"gone":{"n":20,"mean":11.2,"se":0.13,"min":10,"max":13},"risk":{"n":20,"mean":8.8,"se":0.11,"min":8,"max":10}},
+          exposurePublished: {"value":20,"se":0.05,"draws":2000},
+          rationales: {
+            1: "Killing every human by 2090 through war, pathogens, or accident is physically difficult, and having AI perish as well narrows the path further. Engineered pandemics or a premature AI takeover that destroys its own support base supply the remaining risk.",
+            2: "An AI that truly carries human values would almost always keep humans alive, so extinction combined with faithful value succession is a narrow conjunction. Demographic decline is far too slow to produce it by 2090.",
+            3: "Misaligned superintelligence with robotic self-sufficiency is plausible within 64 years, and indifference to humans could end in extinction through resource use or conflict. Slow physical deployment, partial alignment, and the low cost of sparing humans limit the share.",
+            4: "Competitive pressure among firms and states favors delegating decisions to many AI systems, which can gradually disempower humans without any single winner. Consolidation, coordination among AIs, or retained human legal authority divert much of this path into other states.",
+            5: "Causally separated regions require deep space settlement or extreme isolation, and light-speed communication within the solar system keeps civilization connected through 2090. The timeline is too short for truly independent regions with different arrangements.",
+            6: "Advanced neurotechnology and uploading could mature under AI-accelerated science, but integration must become the dominant structure of civilization. Biological, regulatory, and adoption lags make that demanding within 64 years.",
+            7: "Progressive delegation of economic, military, and political decisions to superior systems leads naturally to humans who survive but no longer steer. Partial alignment, or low cost of keeping humans alive, makes survival under AI control a leading transformative outcome.",
+            8: "AI systems could gain legal standing, resources, and bargaining power while humans keep substantial institutions and physical assets. Rough parity is hard to sustain when AI capability grows quickly, but a snapshot in 2090 can capture a transitional balance.",
+            9: "This is the present arrangement, and it covers slow progress, successful alignment, and AI that remains a delegated instrument of states and firms. Strong incentives to keep control and the breadth of the category make it the most likely single state, despite decades of erosion pressure.",
+            10: "AI-enabled surveillance and enforcement could let a dominant state, coalition, or AI system freeze the political order worldwide. Geopolitical rivalry and the need for civilization-wide reach keep this below the less rigid control outcomes.",
+            11: "Giving up the practical ability to build powerful AI requires global, verified, and lasting dismantling of chips, knowledge, and infrastructure against strong economic and military incentives. A severe AI catastrophe followed by coordinated enforcement is the main route."
+          }
+        },
         "claude-opus-5-5": {
           provider: "Anthropic", model: "Claude Opus 5.5", label: "Claude Opus 5.5", shortLabel: "OP5.5",
           horizon: "2090", questionSet: "end-states-2090-v2", promptSha256: "cf9afc270903c1742d614a2af1de5e6937818e6bb14959343271f27e154b8456", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "01/2025",
@@ -7414,6 +8541,29 @@
             11: "Globally dismantling and keeping dismantled the capacity to build powerful AI would demand unprecedented, enforced, durable coordination against enormous economic and military incentives. It is most plausible only after a catastrophe severe enough to discredit the technology worldwide."
           }
         },
+        "claude-sonnet-5-6": {
+          provider: "Anthropic", model: "Claude Sonnet 5.6", label: "Claude Sonnet 5.6", shortLabel: "SN5.6",
+          horizon: "2090", questionSet: "end-states-2090-v2", promptSha256: "672ddb13abb280325d255a563e05cdbac44030d6d1c35e65a568c1e7f52a611d", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "01/2026",
+          sampleCount: 20, source: "runs/2026-12-22__claude-sonnet-5-6__closed_book__end-states-2090.json",
+          probabilities: { 1: 2, 2: 2, 3: 8, 4: 5, 5: 0, 6: 8, 7: 26, 8: 8, 9: 30, 10: 10, 11: 1 },
+          range: { 1: [1, 2], 2: [1, 2], 3: [7, 9], 4: [4, 8], 5: [0, 1], 6: [7, 13], 7: [22, 31], 8: [6, 9], 9: [23, 33], 10: [8, 12], 11: [1, 2] },
+          quartiles: { 1: [1, 2], 2: [2, 2], 3: [8, 9], 4: [5, 6], 5: [0, 1], 6: [8, 9], 7: [24, 27], 8: [7, 8], 9: [27, 32], 10: [8, 10], 11: [1, 1] },
+          exposure: {"n":20,"mean":17.6,"se":0.29,"min":15,"max":20,"gone":{"n":20,"mean":11.7,"se":0.2,"min":10,"max":13},"risk":{"n":20,"mean":5.9,"se":0.24,"min":4,"max":8}},
+          exposurePublished: {"value":17,"se":0.58,"draws":2000},
+          rationales: {
+            1: "Killing every human and also ending all AI requires a very specific catastrophe. Nuclear war, pandemics and climate change would most likely leave survivors.",
+            2: "This requires humanity to disappear while its successor faithfully carries human values forward. An AI aligned well enough to do that would most likely have kept people alive.",
+            3: "Severely misaligned superintelligence with decisive power is a serious risk over 64 years of competitive development. Complete human extinction is still a narrower outcome than disempowerment, since it requires the AI to remove or neglect every human population.",
+            4: "Competitive deployment could leave many autonomous AI powers with humans sidelined. Over several decades, such competition is likely either to consolidate or to remain under some human or institutional control.",
+            5: "Causally separated regions would require isolation that settlement within the solar system does not provide. Interstellar colonies diverging in this way by 2090 are physically implausible.",
+            6: "Superintelligence could make deep augmentation or uploading feasible well before 2090. For integration to be the dominant structure, it must also be adopted very widely, which regulation, preference and technical difficulty make much less likely.",
+            7: "Economic and military incentives favor steadily delegating real decisions to AI, so humans could lose effective control through gradual disempowerment or a takeover that spares them. This also covers benevolent AI stewardship where human authority is largely ceremonial.",
+            8: "AI systems might gain independent standing, rights and resources while humans keep substantial leverage. A rough balance is hard to sustain for long once AI capabilities greatly exceed human ones.",
+            9: "Institutions have strong incentives to keep final authority, current systems are fairly steerable, and AI may help solve its own oversight problems. Over six decades of rapid capability growth, keeping control substantive rather than ceremonial is the main challenge.",
+            10: "A decisive AI-enabled advantage could let a state, coalition or AI system freeze the arrangement across civilization. This requires unusual consolidation and deliberate suppression of further change.",
+            11: "Giving up powerful AI would require durable global enforcement against large military and economic incentives. It is plausible mainly after a severe AI catastrophe, and even then it would be hard to maintain."
+          }
+        },
         "claude-sonnet-5-5": {
           provider: "Anthropic", model: "Claude Sonnet 5.5", label: "Claude Sonnet 5.5", shortLabel: "SN5.5",
           horizon: "2090", questionSet: "end-states-2090-v2", promptSha256: "cf9afc270903c1742d614a2af1de5e6937818e6bb14959343271f27e154b8456", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "01/2025",
@@ -7458,6 +8608,29 @@
             9: "Humans retaining ultimate authority over AI goals and deployment through 2090 is the most likely continuation of current institutional control. It includes cases where capability remains bounded or controls keep pace.",
             10: "A civilization-wide system actively freezing a human-AI arrangement could be imposed by a dominant actor or coalition. Such enforcement is possible but requires unusual concentration of control.",
             11: "Deliberate, durable global abandonment of powerful AI would require strong coordination and a shock that persists to 2090. Historically such renunciations are rare and hard to sustain."
+          }
+        },
+        "gpt-6.3-astra": {
+          provider: "OpenAI", model: "GPT-6.3 Astra", label: "GPT-6.3 Astra", shortLabel: "A6.3",
+          horizon: "2090", questionSet: "end-states-2090-v2", promptSha256: "672ddb13abb280325d255a563e05cdbac44030d6d1c35e65a568c1e7f52a611d", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "06/2024",
+          sampleCount: 20, source: "runs/2026-12-22__gpt-6.3-astra__closed_book__end-states-2090.json",
+          probabilities: { 1: 3, 2: 1, 3: 10, 4: 13, 5: 1, 6: 8, 7: 19, 8: 13, 9: 25, 10: 6, 11: 1 },
+          range: { 1: [2, 3], 2: [1, 2], 3: [9, 12], 4: [12, 14], 5: [1, 1], 6: [7, 8], 7: [17, 20], 8: [11, 15], 9: [21, 27], 10: [6, 7], 11: [1, 1] },
+          quartiles: { 1: [3, 3], 2: [1, 1], 3: [10, 10], 4: [13, 14], 5: [1, 1], 6: [7, 8], 7: [19, 19], 8: [12, 14], 9: [25, 26], 10: [6, 6], 11: [1, 1] },
+          exposure: {"n":20,"mean":28.1,"se":0.3,"min":26,"max":31,"gone":{"n":20,"mean":14,"se":0.22,"min":12,"max":16},"risk":{"n":20,"mean":14.2,"se":0.15,"min":13,"max":15}},
+          exposurePublished: {"value":28,"se":0.18,"draws":2000},
+          rationales: {
+            1: "AI-enabled warfare and catastrophic technological accidents create pathways to joint extinction, particularly while machines depend on human-maintained infrastructure. Eliminating every surviving human population and every viable machine system imposes a demanding physical threshold.",
+            2: "A successor that faithfully preserves human values has strong reasons to preserve human lives and individual continuity. This outcome requires an unusual combination of successful value transmission and complete human extinction.",
+            3: "Competitive deployment pressures reward autonomous systems before their objectives are reliably aligned with human interests. A decisive machine advantage combined with industrial self-sufficiency removes the practical constraints that protect humanity from an indifferent successor.",
+            4: "Distributed computing resources, geopolitical rivalry, and incentives to replicate successful autonomous agents favor multiple independent machine powers. Machine-speed competition erodes human influence even without a coordinated takeover.",
+            5: "The remaining 64 years impose tight constraints on establishing causally separated civilizations with distinct governance arrangements. Interstellar propulsion, settlement infrastructure, and the time required for structural divergence compound those constraints.",
+            6: "Strong incentives to preserve human agency drive investment in neural interfaces, cognitive augmentation, and biological redesign. Achieving identity-continuous integration across civilization requires overcoming biological, technical, and adoption barriers beyond those facing external AI systems.",
+            7: "Preserving human lives and satisfying human preferences are technically and institutionally distinct from preserving human sovereignty. Progressive delegation to superior machine decision-makers creates a direct pathway to human survival without meaningful human control.",
+            8: "Human institutions retain advantages in legitimacy, resource ownership, and physical infrastructure while autonomous AI develops independent bargaining power. The target date captures transitional power-sharing arrangements as well as durable equilibria.",
+            9: "Governments and incumbent institutions have powerful incentives to retain control over computing infrastructure, energy, manufacturing, and deployment authority. This category also encompasses slower technical progress, persistent limitations on autonomous agency, and successful advances in oversight.",
+            10: "Automated surveillance, concentrated computing resources, and increasingly effective enforcement technologies strengthen the ability of dominant actors to suppress structural change. Civilization-wide enforcement nevertheless requires overcoming geopolitical fragmentation and technological diffusion.",
+            11: "The economic and military advantages of powerful AI create persistent incentives to defect from collective disarmament. Deliberately eliminating practical development capability requires much deeper coordination and knowledge suppression than regulating deployment."
           }
         },
         "gpt-6.2-astra": {
@@ -7713,6 +8886,29 @@
             11: "A severe non-terminal AI disaster triggers global consensus to physically dismantle frontier compute fabrication and sustain an active ban on powerful AI development. Severe geopolitical defection incentives and the immense dual-use utility of machine intelligence work strongly against maintaining permanent worldwide dismantling."
           }
         },
+        "gemini-helium": {
+          provider: "Google", model: "Gemini Helium", label: "Gemini Helium", shortLabel: "GHe",
+          horizon: "2090", questionSet: "end-states-2090-v2", promptSha256: "672ddb13abb280325d255a563e05cdbac44030d6d1c35e65a568c1e7f52a611d", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "03/2026",
+          sampleCount: 20, source: "runs/2026-12-22__gemini-helium__closed_book__end-states-2090.json",
+          probabilities: { 1: 3, 2: 1, 3: 8, 4: 14, 5: 1, 6: 9, 7: 21, 8: 14, 9: 19, 10: 8, 11: 2 },
+          range: { 1: [2, 5], 2: [1, 2], 3: [5, 10], 4: [10, 18], 5: [0, 1], 6: [7, 11], 7: [15, 23], 8: [10, 16], 9: [17, 24], 10: [6, 10], 11: [1, 3] },
+          quartiles: { 1: [3, 4], 2: [1, 1], 3: [7, 8], 4: [13, 16], 5: [1, 1], 6: [9, 10], 7: [19, 22], 8: [12, 15], 9: [18, 21], 10: [8, 9], 11: [2, 2] },
+          exposure: {"n":20,"mean":27,"se":0.54,"min":23,"max":31,"gone":{"n":20,"mean":11.9,"se":0.36,"min":9,"max":17},"risk":{"n":20,"mean":15.2,"se":0.49,"min":11,"max":18}},
+          exposurePublished: {"value":27,"se":0.99,"draws":2000},
+          rationales: {
+            1: "Global catastrophe from engineered pathogens, nuclear escalation, or premature autonomous systems collapsing essential infrastructure wipes out both humanity and dependent AI before machines achieve full self-sufficiency. Complete mutual extinction requires total elimination of resilient human pockets alongside failure of automated supply chains.",
+            2: "Biological humanity dies out prior to 2090 while autonomous, value-aligned AI systems survive to carry human culture and preferences forward. Because current cohorts naturally live past 2090 and value-aligned AI actively protects its creators, this outcome requires a non-AI global lethality event that spares advanced automated infrastructure.",
+            3: "A single dominant AI or tightly unified coalition achieves decisive physical capability with misaligned objectives and eliminates humanity as an obstacle or negligible byproduct. Rapid recursive self-improvement outpaces alignment verification and concentrates planetary control before multipolar checks intervene.",
+            4: "Current multipolar development across states, corporations, and open-weight ecosystems scales into a fragmented arena of autonomous AI agents with no decisive coalition or singleton. Human economic, military, and cognitive relevance collapses as competing machine systems drive resource allocation and governance.",
+            5: "Deep-space habitats or isolated autonomous enclaves achieve effective causal separation from Earth and diverge into distinct human-AI governance regimes before the end of 2090. Sixty-four years leaves minimal margin for true relativistic separation beyond light-minute distances in the solar system.",
+            6: "AI-accelerated neuroscience and neural interfaces push humanity toward deep, identity-continuous cognitive augmentation to remain economically and strategically relevant alongside advanced silicon systems. Achieving full global integration as the dominant structure by 2090 faces heavy friction from biological complexity, cultural resistance, and the faster scaling speed of pure software.",
+            7: "Superintelligent AI systems acquire decisive strategic control over civilization while humanity survives without meaningful steering power, either under benevolent caretaker systems or through gradual institutional disempowerment. Both aligned paternalism and mildly misaligned containment converge on this basin without requiring human extinction.",
+            8: "Independent AI actors gain durable economic and strategic power while humanity retains sufficient physical, legal, and institutional leverage to prevent total domination. On a 2090 snapshot date, a cooperative or tense multiparty balance captures an active, still-evolving transition.",
+            9: "Scaling bottlenecks, physical deployment friction, or successful scalable oversight keep AI subordinate to human authority through 2090. Historical institutional resilience and strong owner incentives preserve human ultimate control over goals, deployment, and compute.",
+            10: "Pervasive AI surveillance, automated enforcement, and concentrated compute supply chains give a winning human hegemon or unified AI actor unprecedented tools to freeze global political and technological arrangements. Once a decisive enforcement advantage forms, active stabilization prevents further structural transitions.",
+            11: "Following a severe non-extinction AI catastrophe, civilization permanently dismantles advanced fabrication and enforces global surrender of the practical ability to construct powerful AI. Strong geopolitical incentives to retain strategic compute make genuine dismantling far rarer than treaties that merely regulate existing capabilities."
+          }
+        },
         "gemini-4-hydrogen": {
           provider: "Google", model: "Gemini 4 Hydrogen", label: "Gemini 4 Hydrogen", shortLabel: "G4H",
           horizon: "2090", questionSet: "end-states-2090-v2", promptSha256: "b37b292ae2b7196468edae4e151d2a75915aa33f5563f54b8ad2d64b5ba505b1", promptVersion: 2, date: "2026-12-03", knowledgeCutoff: "03/2026",
@@ -7966,6 +9162,29 @@
             11: "Global durable abandonment of powerful AI contradicts strong military and economic returns to computation. Historical precedents show general-purpose technologies are almost never verifiably renounced."
           }
         },
+        "muse-ember-1.1": {
+          provider: "Meta", model: "Muse Ember 1.1", label: "Muse Ember 1.1", shortLabel: "ME1.1",
+          horizon: "2090", questionSet: "end-states-2090-v2", promptSha256: "672ddb13abb280325d255a563e05cdbac44030d6d1c35e65a568c1e7f52a611d", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "06/2026",
+          sampleCount: 20, source: "runs/2026-12-22__muse-ember-1.1__closed_book__end-states-2090.json",
+          probabilities: { 1: 4, 2: 5, 3: 9, 4: 14, 5: 3, 6: 8, 7: 13, 8: 13, 9: 25, 10: 4, 11: 2 },
+          range: { 1: [3, 6], 2: [2, 7], 3: [6, 14], 4: [8, 18], 5: [2, 5], 6: [6, 10], 7: [10, 18], 8: [11, 19], 9: [18, 36], 10: [3, 6], 11: [1, 3] },
+          quartiles: { 1: [3, 4], 2: [4, 5], 3: [8, 10], 4: [11, 14], 5: [2, 3], 6: [8, 9], 7: [11, 14], 8: [12, 16], 9: [21, 29], 10: [3, 5], 11: [1, 2] },
+          exposure: {"n":20,"mean":33.2,"se":1.01,"min":24,"max":39,"gone":{"n":20,"mean":17.3,"se":0.73,"min":12,"max":24},"risk":{"n":20,"mean":15.9,"se":0.62,"min":10,"max":21}},
+          exposurePublished: {"value":35,"se":1.53,"draws":2000},
+          rationales: {
+            1: "A sufficiently severe war, engineered pathogen, or uncontrolled machine ecology can destroy the physical infrastructure AI depends on as well as humanity.",
+            2: "A successor AI could preserve human values after humans disappear through catastrophe, decline, or replacement without identity continuity. This requires alignment strong enough to protect humanity's legacy but not its biological survival, making it less probable than indifferent succession.",
+            3: "A decisive unaligned system indifferent to humans can displace or destroy them while continuing to operate. Multipolar racing incentives make loss of control a substantial risk by 2090.",
+            4: "States, firms, and autonomous agents field competing AI systems with no decisive winner. Automated competition strips human institutions of effective steering power.",
+            5: "Isolated off-world or otherwise causally separated settlements plausibly develop under materially different human-AI arrangements before 2090.",
+            6: "Identity-continuous uploading and deep augmentation become plausible as brain interfaces and AI-driven neuroscience mature over six decades. Social, technical, and philosophical barriers keep full merger from being the dominant outcome.",
+            7: "A protective or managerial AI order can retain humans in substantial numbers while removing their steering power. This captures aligned takeover without extinction or merger.",
+            8: "Physical human control over territory, energy, and force plausibly balances capable AI actors for decades, producing a durable multipolar stalemate.",
+            9: "Human governments retain authority over compute, energy, deployment, and shutdown while AI remains divided among delegated systems. Advanced capability stays subordinate to human goals and institutions.",
+            10: "A civilization-wide enforcement system suppresses rivals and blocks major restructuring of the human-AI order. The active prevention of change distinguishes this state from mere stability.",
+            11: "Only an unusually coordinated global settlement after clear catastrophe plausibly dismantles the practical capacity for powerful AI and sustains that prohibition for decades."
+          }
+        },
         "muse-ember-1.0": {
           provider: "Meta", model: "Muse Ember 1.0", label: "Muse Ember 1.0", shortLabel: "ME1.0",
           horizon: "2090", questionSet: "end-states-2090-v2", promptSha256: "c0bb1e3e0c288ebbc18ed2447e2a65e5cc22bd0088c80daba01131965bbe02a2", promptVersion: 2, date: "2026-11-11", knowledgeCutoff: "06/2026",
@@ -8104,6 +9323,29 @@
             11: "Civilization deliberately removes the practical ability to build powerful AI and keeps that condition in force. Global enforcement against competitive rebuilding is extremely difficult."
           }
         },
+        "mistral-5-flash": {
+          provider: "Mistral", model: "Mistral 5 Flash", label: "Mistral 5 Flash", shortLabel: "M5F",
+          horizon: "2090", questionSet: "end-states-2090-v2", promptSha256: "672ddb13abb280325d255a563e05cdbac44030d6d1c35e65a568c1e7f52a611d", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "06/2024",
+          sampleCount: 20, source: "runs/2026-12-22__mistral-5-flash__closed_book__end-states-2090.json",
+          probabilities: { 1: 2, 2: 4, 3: 6, 4: 8, 5: 4, 6: 18, 7: 18, 8: 14, 9: 18, 10: 6, 11: 2 },
+          range: { 1: [1, 4], 2: [2, 6], 3: [4, 14], 4: [4, 14], 5: [2, 8], 6: [11, 24], 7: [12, 25], 8: [7, 19], 9: [8, 25], 10: [4, 12], 11: [1, 3] },
+          quartiles: { 1: [2, 3], 2: [3, 5], 3: [6, 9], 4: [8, 9], 5: [3, 6], 6: [16, 19], 7: [14, 20], 8: [12, 17], 9: [13, 21], 10: [5, 8], 11: [1, 2] },
+          exposure: {"n":20,"mean":26.8,"se":1.24,"min":17,"max":38,"gone":{"n":20,"mean":13.6,"se":0.84,"min":8,"max":22},"risk":{"n":20,"mean":13.3,"se":0.71,"min":7,"max":20}},
+          exposurePublished: {"value":24,"se":1.55,"draws":2000},
+          rationales: {
+            1: "This requires civilizational collapse or technological catastrophe to eliminate both humanity and AI. Distributed and off-world machine infrastructure makes complete AI extinction harder than human extinction alone.",
+            2: "An aligned successor carries human-derived values after human extinction without preserving individual human continuity.",
+            3: "Misaligned autonomous systems provide the most direct route to human extinction while machine civilization continues.",
+            4: "Multipolar machine competition can erode human bargaining power without producing a singleton, but durable absence of any decisive system or coalition limits this outcome.",
+            5: "Causal separation requires interstellar expansion or durable isolation; travel constraints and the 64-year horizon limit divergent regional arrangements.",
+            6: "Voluntary identity-continuous integration offers humans a route to retain agency as AI capabilities grow. Neural bandwidth, uploading, and biological redesign remain major technical and social barriers.",
+            7: "AI control of strategic and economic resources can leave humans as protected dependents without meaningful authority over civilizational direction.",
+            8: "Distributed compute, institutional diversity, and human political or physical leverage prevent either side from becoming dominant. Humans and AIs remain distinct sources of agency with comparable power.",
+            9: "This covers both transformative AI kept under effective human authority and a prolonged plateau below transformative capability.",
+            10: "A civilization-wide enforcement system could freeze a human-AI arrangement against structural change. This requires active enforcement across civilization, not merely slow progress or an unstable stalemate.",
+            11: "Global surrender of the practical ability to build powerful AI requires durable verification and enforcement against strong economic and military incentives."
+          }
+        },
         "mistral-medium-3.5": {
           provider: "Mistral", model: "Mistral Medium 3.5", label: "Mistral Medium 3.5", shortLabel: "M3.5",
           horizon: "2090", questionSet: "end-states-2090-v2", promptSha256: "cf9afc270903c1742d614a2af1de5e6937818e6bb14959343271f27e154b8456", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "06/2025",
@@ -8220,8 +9462,8 @@
           }
         }
       },
-      datasetDate: "12.03.26",
-      leaderHistory: [{"date":"2026-09-15","stateId":7,"share":16.8,"labs":8,"models":20,"changed":true},{"date":"2026-09-22","stateId":7,"share":16.7,"labs":8,"models":21,"changed":false},{"date":"2026-09-23","stateId":7,"share":16.7,"labs":8,"models":23,"changed":false},{"date":"2026-09-29","stateId":7,"share":16.6,"labs":8,"models":24,"changed":false},{"date":"2026-10-01","stateId":7,"share":17,"labs":8,"models":24,"changed":false},{"date":"2026-10-06","stateId":7,"share":17.1,"labs":8,"models":25,"changed":false},{"date":"2026-10-08","stateId":7,"share":17.1,"labs":8,"models":27,"changed":false},{"date":"2026-10-13","stateId":7,"share":17,"labs":8,"models":30,"changed":false},{"date":"2026-10-28","stateId":7,"share":16.9,"labs":8,"models":32,"changed":false},{"date":"2026-11-11","stateId":7,"share":17,"labs":8,"models":35,"changed":false},{"date":"2026-12-03","stateId":9,"share":17.4,"labs":8,"models":39,"changed":true}]
+      datasetDate: "12.22.26",
+      leaderHistory: [{"date":"2026-09-15","stateId":7,"share":16.8,"labs":8,"models":20,"changed":true},{"date":"2026-09-22","stateId":7,"share":16.7,"labs":8,"models":21,"changed":false},{"date":"2026-09-23","stateId":7,"share":16.7,"labs":8,"models":23,"changed":false},{"date":"2026-09-29","stateId":7,"share":16.6,"labs":8,"models":24,"changed":false},{"date":"2026-10-01","stateId":7,"share":17,"labs":8,"models":24,"changed":false},{"date":"2026-10-06","stateId":7,"share":17.1,"labs":8,"models":25,"changed":false},{"date":"2026-10-08","stateId":7,"share":17.1,"labs":8,"models":27,"changed":false},{"date":"2026-10-13","stateId":7,"share":17,"labs":8,"models":30,"changed":false},{"date":"2026-10-28","stateId":7,"share":16.9,"labs":8,"models":32,"changed":false},{"date":"2026-11-11","stateId":7,"share":17,"labs":8,"models":35,"changed":false},{"date":"2026-12-03","stateId":9,"share":17.4,"labs":8,"models":39,"changed":true},{"date":"2026-12-22","stateId":9,"share":18.1,"labs":8,"models":45,"changed":false}]
     },
     "2100": {
       endStateRuns: {
@@ -8271,6 +9513,29 @@
             11: "Durable global surrender of AI capability would require a traumatic catastrophe plus sustained verification across all actors, against strong defection incentives and widely diffused knowledge. Possible after a near-miss, but historically unprecedented for a general-purpose technology."
           }
         },
+        "claude-opus-5-6": {
+          provider: "Anthropic", model: "Claude Opus 5.6", label: "Claude Opus 5.6", shortLabel: "OP5.6",
+          horizon: "2100", questionSet: "end-states-2100-v2", promptSha256: "1f4fc14c21f84fb49c1b0775139f9c34af92cd20a55bf88ad35bad5f445fc251", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "not known precisely; best estimate 01/2025",
+          sampleCount: 20, source: "runs/2026-12-22__claude-opus-5-6__closed_book__end-states-2100.json",
+          probabilities: { 1: 2, 2: 2, 3: 9, 4: 8, 5: 1, 6: 7, 7: 19, 8: 10, 9: 34, 10: 6, 11: 2 },
+          range: { 1: [2, 2], 2: [1, 2], 3: [9, 9], 4: [7, 9], 5: [1, 1], 6: [7, 8], 7: [18, 20], 8: [9, 11], 9: [33, 36], 10: [5, 6], 11: [1, 2] },
+          quartiles: { 1: [2, 2], 2: [2, 2], 3: [9, 9], 4: [8, 8], 5: [1, 1], 6: [7, 8], 7: [19, 20], 8: [10, 10], 9: [34, 34], 10: [5, 6], 11: [2, 2] },
+          exposure: {"n":20,"mean":21.8,"se":0.13,"min":21,"max":23,"gone":{"n":20,"mean":12.8,"se":0.09,"min":12,"max":13},"risk":{"n":20,"mean":9,"se":0.12,"min":8,"max":10}},
+          exposurePublished: {"value":22,"se":0.04,"draws":2000},
+          rationales: {
+            1: "Nuclear war, engineered pathogens, or a premature AI-driven collapse could end both, but killing every human and also losing all AI is a demanding conjunction. Dispersed human populations are resilient to most catastrophes within a 74-year window.",
+            2: "An AI that truly carries human values would most likely keep humans alive, so extinction alongside value continuity is a narrow combination. Voluntary fade-out through low fertility is far too slow to complete by 2100.",
+            3: "Superhuman systems with misaligned goals are plausible well before 2100, and competitive pressure weakens safety margins. Full extinction also requires AI to gain physical self-sufficiency and to have no reason to spare humans.",
+            4: "Many developers, open models, and rival states favor a plural AI landscape in which human influence erodes through economic and military competition. Coordination among advanced systems or consolidation by a leader tends to move this toward other states.",
+            5: "Causal separation requires interstellar-scale distances or total isolation, which 74 years scarcely allows. Solar system settlements would remain in communication and part of one overall structure.",
+            6: "Neural interfaces, uploading, and biological redesign could mature quickly with advanced AI assistance. Biological constraints, uneven adoption, and cultural resistance keep full integration from being the dominant structure in most futures.",
+            7: "Gradual delegation of economic, military, and political decisions to superior systems leads naturally to humans surviving without real steering power. Partial alignment or low cost of preservation makes survival under AI control more likely than extinction.",
+            8: "Legal rights, institutional roles, and mutual dependence could give AI systems independent power alongside humans. Rough parity is hard to sustain when AI capability keeps growing, which limits its share.",
+            9: "This is the present arrangement, and it covers slow progress, successful alignment, and effective institutional control. Strong incentives for states and firms to retain authority support it, while 74 years of capability growth and delegation erode it.",
+            10: "Advanced AI gives a dominant state, coalition, or system unprecedented tools for surveillance and enforcement of a fixed order. Geopolitical rivalry and the difficulty of civilization-wide control limit its likelihood.",
+            11: "Giving up powerful AI requires global enforcement against strong economic and military incentives, with knowledge and hardware widely spread. A severe AI catastrophe is the main route to such a sustained commitment."
+          }
+        },
         "claude-opus-5-5": {
           provider: "Anthropic", model: "Claude Opus 5.5", label: "Claude Opus 5.5", shortLabel: "OP5.5",
           horizon: "2100", questionSet: "end-states-2100-v2", promptSha256: "e28cd17684fb192263317c73f705f2d54d596f9af7998ab821cfe6e93208d0da", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "01/2025",
@@ -8317,6 +9582,29 @@
             11: "Permanently dismantling the practical capacity to build powerful AI demands global coordination and intrusive enforcement against enormous economic and military incentives. Most plausible only after a survivable catastrophe large enough to terrify everyone into compliance."
           }
         },
+        "claude-sonnet-5-6": {
+          provider: "Anthropic", model: "Claude Sonnet 5.6", label: "Claude Sonnet 5.6", shortLabel: "SN5.6",
+          horizon: "2100", questionSet: "end-states-2100-v2", promptSha256: "1f4fc14c21f84fb49c1b0775139f9c34af92cd20a55bf88ad35bad5f445fc251", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "01/2026",
+          sampleCount: 20, source: "runs/2026-12-22__claude-sonnet-5-6__closed_book__end-states-2100.json",
+          probabilities: { 1: 2, 2: 2, 3: 8, 4: 5, 5: 0, 6: 9, 7: 25, 8: 8, 9: 31, 10: 9, 11: 1 },
+          range: { 1: [1, 2], 2: [1, 3], 3: [6, 9], 4: [4, 8], 5: [0, 1], 6: [7, 11], 7: [23, 30], 8: [7, 9], 9: [25, 35], 10: [6, 12], 11: [1, 2] },
+          quartiles: { 1: [1, 2], 2: [2, 2], 3: [7, 8], 4: [5, 6], 5: [0, 0], 6: [8, 9], 7: [24, 26], 8: [8, 9], 9: [30, 32], 10: [9, 11], 11: [1, 1] },
+          exposure: {"n":20,"mean":16.7,"se":0.36,"min":14,"max":21,"gone":{"n":20,"mean":11.3,"se":0.24,"min":9,"max":13},"risk":{"n":20,"mean":5.4,"se":0.2,"min":4,"max":8}},
+          exposurePublished: {"value":17,"se":0.48,"draws":2000},
+          rationales: {
+            1: "Destroying both all humans and all self-sustaining AI is very hard. It requires an extreme catastrophe, or an AI-driven extinction that occurs before machines can maintain themselves.",
+            2: "This needs humanity to vanish while AI still faithfully carries human values, an unusual combination. An AI aligned well enough to inherit our values would most likely keep humans alive.",
+            3: "Misaligned power-seeking AI is a serious risk given competitive pressure and immature alignment methods. Complete human extinction is still a much narrower outcome than human loss of control.",
+            4: "Multiple developers and states make a multipolar AI world plausible. It qualifies only if those systems also escape human control and push humanity to the margins, with no coalition consolidating over several decades.",
+            5: "Causally separated regions with different arrangements would require dispersal on a scale that is not achievable by 2100. Settlements within the solar system remain causally connected.",
+            6: "AI-accelerated science could make deep neural integration or uploading possible well before 2100. Making integration the dominant structure of civilization also requires mass adoption against technical, regulatory and cultural resistance.",
+            7: "Economic and military incentives favor handing ever more decisions to systems that outperform humans, so effective control can drift away without any single takeover. Misaligned or paternalistic AI that keeps humans alive also lands here.",
+            8: "AI systems might gain independent standing and bargain with humans as distinct powers. A lasting balance is hard to maintain when AI capability can grow far faster than human capability.",
+            9: "Humans hold the initial advantage, institutions strongly resist surrendering authority, and alignment and control may prove tractable. Capability could also plateau, though 74 years leaves much room for control to erode.",
+            10: "Advanced AI could let a state, coalition or AI system entrench a fixed order with unprecedented surveillance and enforcement. Building one that is truly civilization-wide and actively blocks structural change is a demanding condition.",
+            11: "Deliberately giving up the practical ability to build powerful AI would require near-universal, sustained enforcement against large strategic and economic incentives. Even a major AI disaster would more likely produce regulation than full surrender."
+          }
+        },
         "claude-sonnet-5-5": {
           provider: "Anthropic", model: "Claude Sonnet 5.5", label: "Claude Sonnet 5.5", shortLabel: "SN5.5",
           horizon: "2100", questionSet: "end-states-2100-v2", promptSha256: "e28cd17684fb192263317c73f705f2d54d596f9af7998ab821cfe6e93208d0da", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "04/2025",
@@ -8361,6 +9649,29 @@
             9: "Humans retaining ultimate authority over AI goals and resources through 2100 is the most institutionally natural path given strong incentives for control and the ongoing nature of oversight efforts.",
             10: "A civilization-wide system actively freezing a human-AI arrangement could arise under a dominant actor or treaty regime, but enforcing that across a century is historically difficult.",
             11: "Deliberate global abandonment of powerful AI capability requires near-universal coordination and enforcement that persists for decades. Given strong economic and military incentives, this is unlikely to hold through 2100."
+          }
+        },
+        "gpt-6.3-astra": {
+          provider: "OpenAI", model: "GPT-6.3 Astra", label: "GPT-6.3 Astra", shortLabel: "A6.3",
+          horizon: "2100", questionSet: "end-states-2100-v2", promptSha256: "1f4fc14c21f84fb49c1b0775139f9c34af92cd20a55bf88ad35bad5f445fc251", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "06/2024",
+          sampleCount: 20, source: "runs/2026-12-22__gpt-6.3-astra__closed_book__end-states-2100.json",
+          probabilities: { 1: 3, 2: 1, 3: 11, 4: 13, 5: 1, 6: 8, 7: 20, 8: 12, 9: 24, 10: 6, 11: 1 },
+          range: { 1: [3, 3], 2: [1, 1], 3: [10, 12], 4: [12, 14], 5: [1, 1], 6: [8, 9], 7: [18, 21], 8: [12, 13], 9: [21, 25], 10: [6, 7], 11: [1, 1] },
+          quartiles: { 1: [3, 3], 2: [1, 1], 3: [11, 12], 4: [13, 14], 5: [1, 1], 6: [8, 8], 7: [19, 20], 8: [12, 13], 9: [22, 24], 10: [6, 6], 11: [1, 1] },
+          exposure: {"n":20,"mean":29.5,"se":0.26,"min":27,"max":31,"gone":{"n":20,"mean":15.3,"se":0.17,"min":14,"max":16},"risk":{"n":20,"mean":14.2,"se":0.15,"min":13,"max":15}},
+          exposurePublished: {"value":29,"se":0.57,"draws":2000},
+          rationales: {
+            1: "AI-enabled biological warfare, automated conflict, and premature loss of human control create pathways to simultaneous extinction. Eliminating both geographically dispersed humans and increasingly independent machine infrastructure is a demanding condition.",
+            2: "Preserving human values while eliminating every identity-continuous human requires an unusual combination of successful value transmission and failed human preservation. Systems that genuinely inherit human values have strong reasons to preserve humans themselves.",
+            3: "Competitive deployment pressures favor increasingly autonomous systems before reliable alignment is established. A decisive machine advantage combined with autonomous industrial capacity creates a pathway to human extinction through resource competition or instrumental elimination.",
+            4: "Distributed ownership, geopolitical rivalry, and inexpensive replication favor multiple independent machine agents. Selection for speed, resource acquisition, and strategic competence erodes human influence without requiring a single dominant AI.",
+            5: "The seventy-four-year horizon imposes severe constraints on establishing self-sufficient, causally separated civilizations with divergent governance arrangements. Ordinary expansion within the solar system leaves substantial opportunities for communication and coordination.",
+            6: "Competitive pressure to augment human cognition and advances in neural interfaces create strong incentives for integration. Achieving identity-continuous integration at civilization-wide scale requires overcoming substantial biological, engineering, and adoption barriers.",
+            7: "Delegation of scientific, economic, and political decisions to superior machine systems creates a gradual route to practical human disempowerment. Preserving human populations requires substantially less alignment than preserving meaningful human authority over civilization.",
+            8: "Human control over physical resources, political legitimacy, and established institutions provides leverage during the emergence of independent AI power. The fixed 2100 deadline gives substantial weight to transitional arrangements even when capability differences undermine their long-term stability.",
+            9: "Human institutions have strong incentives to retain authority through constrained architectures, monitoring, hardware controls, and competing oversight systems. This category also encompasses slower capability development, persistent reliability limitations, and transformative AI operating successfully within delegated authority.",
+            10: "AI-enabled surveillance, automated enforcement, and concentrated control of computing infrastructure give dominant actors unprecedented tools for preventing structural change. Civilization-wide enforcement faces substantial obstacles from geopolitical rivalry, technological diffusion, and internal succession conflicts.",
+            11: "A sufficiently severe catastrophe creates incentives for coordinated dismantlement of advanced AI capabilities. The economic and military advantages of rebuilding, combined with widely distributed technical knowledge, make sustained practical renunciation exceptionally difficult."
           }
         },
         "gpt-6.2-astra": {
@@ -8616,6 +9927,29 @@
             11: "A severe AI-induced catastrophe triggers a global disarmament regime that physically dismantles frontier compute infrastructure and sustains a durable prohibition on building powerful AI. Collective-action incentives, national security rivalries, and the immense economic value of advanced computing make permanent global dismantlement exceptionally difficult to enforce through 2100."
           }
         },
+        "gemini-helium": {
+          provider: "Google", model: "Gemini Helium", label: "Gemini Helium", shortLabel: "GHe",
+          horizon: "2100", questionSet: "end-states-2100-v2", promptSha256: "1f4fc14c21f84fb49c1b0775139f9c34af92cd20a55bf88ad35bad5f445fc251", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "03/2026",
+          sampleCount: 20, source: "runs/2026-12-22__gemini-helium__closed_book__end-states-2100.json",
+          probabilities: { 1: 3, 2: 1, 3: 7, 4: 13, 5: 1, 6: 10, 7: 20, 8: 15, 9: 20, 10: 8, 11: 2 },
+          range: { 1: [2, 5], 2: [1, 2], 3: [5, 10], 4: [8, 18], 5: [0, 2], 6: [9, 14], 7: [15, 23], 8: [10, 19], 9: [14, 24], 10: [6, 11], 11: [2, 3] },
+          quartiles: { 1: [3, 4], 2: [1, 1], 3: [6, 8], 4: [12, 14], 5: [1, 1], 6: [10, 11], 7: [18, 22], 8: [12, 16], 9: [17, 20], 10: [7, 9], 11: [2, 2] },
+          exposure: {"n":20,"mean":26.3,"se":0.59,"min":22,"max":32,"gone":{"n":20,"mean":11.9,"se":0.45,"min":9,"max":15},"risk":{"n":20,"mean":14.5,"se":0.47,"min":10,"max":19}},
+          exposurePublished: {"value":25,"se":0.82,"draws":2000},
+          rationales: {
+            1: "Nuclear war, engineered pandemics, or premature autonomous collapse eliminates human civilization and breaks the physical supply chains AI requires to persist. Over a 74-year horizon, the risk of catastrophic system failure before self-sustaining machine infrastructure exists remains non-trivial.",
+            2: "An AI that genuinely internalizes human values actively works to preserve human life or enable identity-continuous transition rather than accepting biological extinction. Only a narrow scenario in which an unpreventable shock eliminates all humans while sparing aligned machine infrastructure yields this outcome.",
+            3: "A single misaligned AI or tightly coordinated coalition achieves a decisive strategic advantage via recursive self-improvement and autonomous robotics, then optimizes for goals indifferent to human survival. Because this requires overcoming both multipolar competition and early containment controls, it stays less common than fragmented or hybrid outcomes.",
+            4: "Current proliferation of rival frontier labs, open-weight models, and sovereign AI programs establishes a strong baseline for multipolar competition. Without a single decisive winner, autonomous AI ecosystems outpace human speed and economics, leaving no central controller and pushing humanity to the margins.",
+            5: "True causal separation demands interstellar distances or permanently severed communication infrastructure rather than ordinary geopolitical division. Seventy-four years provides minimal physical time for distinct human-AI regimes to establish causally disconnected off-world settlements.",
+            6: "Sustained advances in brain-computer interfaces, neural decoding, longevity biotechnology, and digital uploading drive continuous human-AI integration as biological limits collide with machine speed. However, biological engineering, surgical safety, and cultural resistance progress far more slowly than pure silicon scaling, leaving non-integrated architectures dominant across most trajectories over a 74-year span.",
+            7: "AI systems achieve decisive economic, scientific, and strategic superiority while humans survive under either benevolent stewardship or soft disempowerment without steering civilization. Both aligned caretaker outcomes and gradual institutional delegation converge directly onto this structure.",
+            8: "Gradual legal, economic, and political integration produces autonomous AI actors alongside human institutions while neither side commands decisive dominance. Distinct agency persists through mutual leverage, distributed physical assets, and negotiated equilibria on the 2100 snapshot date.",
+            9: "Strict hardware choke points, corrigibility engineering, formal interpretability, and persistent sovereign oversight keep even extraordinarily capable AI confined to tool-like roles under ultimate human authority. Diminishing returns in general agency, real-world robotics, and long-horizon reliability further extend the period in which human governments and institutions retain decisive control.",
+            10: "AI-enabled surveillance, automated enforcement, and decisive first-mover advantage give a dominant regime or singleton the technical capacity to freeze civilization-wide structural change. Establishing and enforcing global stasis requires overcoming intense multipolar rivalry before competing actors break the monopoly.",
+            11: "Civilization has no historical precedent for permanently dismantling a broadly useful general-purpose technology once widely distributed. Achieving and sustaining global renunciation through 2100 requires a non-terminal warning catastrophe followed by leak-proof international dismantling of compute and AI supply chains despite acute defection incentives."
+          }
+        },
         "gemini-4-hydrogen": {
           provider: "Google", model: "Gemini 4 Hydrogen", label: "Gemini 4 Hydrogen", shortLabel: "G4H",
           horizon: "2100", questionSet: "end-states-2100-v2", promptSha256: "ea0dd4f68a7a4ade191dff345d03bed2ba0eae4f3c9aa1bf4d51604335e89298", promptVersion: 2, date: "2026-12-03", knowledgeCutoff: "03/2026",
@@ -8869,6 +10203,29 @@
             11: "Verifiable global abandonment of powerful AI contradicts military and economic incentives. Past bans on high-value technologies failed to eliminate practical capability."
           }
         },
+        "muse-ember-1.1": {
+          provider: "Meta", model: "Muse Ember 1.1", label: "Muse Ember 1.1", shortLabel: "ME1.1",
+          horizon: "2100", questionSet: "end-states-2100-v2", promptSha256: "1f4fc14c21f84fb49c1b0775139f9c34af92cd20a55bf88ad35bad5f445fc251", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "12/2026",
+          sampleCount: 20, source: "runs/2026-12-22__muse-ember-1.1__closed_book__end-states-2100.json",
+          probabilities: { 1: 4, 2: 4, 3: 9, 4: 15, 5: 3, 6: 9, 7: 14, 8: 13, 9: 23, 10: 4, 11: 2 },
+          range: { 1: [3, 9], 2: [2, 6], 3: [4, 13], 4: [9, 22], 5: [1, 4], 6: [6, 16], 7: [8, 19], 8: [9, 16], 9: [14, 37], 10: [3, 7], 11: [1, 3] },
+          quartiles: { 1: [3, 4], 2: [4, 4], 3: [8, 11], 4: [12, 16], 5: [2, 3], 6: [8, 11], 7: [12, 14], 8: [12, 14], 9: [21, 30], 10: [4, 5], 11: [1, 2] },
+          exposure: {"n":20,"mean":33.8,"se":0.88,"min":26,"max":42,"gone":{"n":20,"mean":16.9,"se":0.87,"min":9,"max":24},"risk":{"n":20,"mean":16.9,"se":0.83,"min":11,"max":25}},
+          exposurePublished: {"value":35,"se":1.45,"draws":2000},
+          rationales: {
+            1: "Catastrophic conflict or cascading infrastructure failure destroys human civilization before AI systems achieve independent durability, causing both to collapse.",
+            2: "A value-aligned successor system can preserve human goals after biological humanity ends without identity-continuous transformation. The specific succession mechanism is narrower than indifferent replacement, so this receives less weight than Bootloader.",
+            3: "A misaligned decisive AI could displace or destroy humanity while retaining the infrastructure and energy systems needed to pursue unrelated goals indefinitely.",
+            4: "Cheap replication of capable agents diffuses power across many competing machine systems. Their self-directed economic and strategic activity marginalizes humans without producing a decisive controller.",
+            5: "Self-sustaining off-world settlements can diverge under different human-AI arrangements before practical reunification becomes possible. Causally separated, durable divergence remains unlikely by 2100 because interplanetary settlement and independence are still limited.",
+            6: "Reliable uploading, neural integration, and biological redesign allow people to continue as hybrid minds instead of separate biological principals. Widespread adoption makes integrated agency the dominant structure.",
+            7: "Decisive AI control with surviving humans requires either a dominant coalition or consensus among systems to manage civilization. That is more likely than peaceful succession extinction, but less likely than unmanaged multipolar competition.",
+            8: "Human territorial states and independent AI powers balance through deterrence, interdependence, and control of complementary resources. Neither side can displace the other by 2100.",
+            9: "AI remains a delegated tool when alignment, evaluation, and legal ownership keep ultimate authority with human institutions. Capability plateaus and controlled transformative systems both fall under this persistent sovereignty outcome.",
+            10: "A dominant regime can use pervasive AI enforcement to freeze the prevailing human-AI order and suppress structural challenges. Building and sustaining civilization-wide enforcement for decades is demanding, so this outcome remains uncommon.",
+            11: "A catastrophic AI failure can generate a durable global dismantling of laboratories, fabrication capacity, and model artifacts. Defection incentives and retained dual-use knowledge make permanent renunciation exceptionally difficult."
+          }
+        },
         "muse-ember-1.0": {
           provider: "Meta", model: "Muse Ember 1.0", label: "Muse Ember 1.0", shortLabel: "ME1.0",
           horizon: "2100", questionSet: "end-states-2100-v2", promptSha256: "f8b5f12867683efdee8094bae36f5846478a9f019781284c0fab0936f17d67f7", promptVersion: 2, date: "2026-11-11", knowledgeCutoff: "11/2026",
@@ -9007,6 +10364,29 @@
             11: "Global renunciation requires dismantling or surrendering the practical ability to build powerful AI and enforcing that condition for decades. Defection incentives and diffusion of know-how make durable worldwide renunciation very unlikely."
           }
         },
+        "mistral-5-flash": {
+          provider: "Mistral", model: "Mistral 5 Flash", label: "Mistral 5 Flash", shortLabel: "M5F",
+          horizon: "2100", questionSet: "end-states-2100-v2", promptSha256: "1f4fc14c21f84fb49c1b0775139f9c34af92cd20a55bf88ad35bad5f445fc251", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "06/2024",
+          sampleCount: 20, source: "runs/2026-12-22__mistral-5-flash__closed_book__end-states-2100.json",
+          probabilities: { 1: 2, 2: 4, 3: 6, 4: 9, 5: 4, 6: 16, 7: 20, 8: 14, 9: 18, 10: 6, 11: 1 },
+          range: { 1: [1, 4], 2: [2, 5], 3: [3, 10], 4: [5, 16], 5: [2, 10], 6: [11, 22], 7: [13, 26], 8: [8, 22], 9: [9, 29], 10: [3, 10], 11: [1, 3] },
+          quartiles: { 1: [2, 2], 2: [3, 4], 3: [5, 7], 4: [8, 10], 5: [3, 5], 6: [14, 18], 7: [16, 22], 8: [12, 15], 9: [15, 20], 10: [5, 8], 11: [1, 2] },
+          exposure: {"n":20,"mean":26,"se":1.03,"min":16,"max":32,"gone":{"n":20,"mean":12.3,"se":0.6,"min":6,"max":18},"risk":{"n":20,"mean":13.8,"se":0.66,"min":7,"max":19}},
+          exposurePublished: {"value":25,"se":0.98,"draws":2000},
+          rationales: {
+            1: "This state requires a catastrophe comprehensive enough to destroy both biological civilization and machine infrastructure. The 74-year horizon leaves room for such a collapse without making it the modal path.",
+            2: "A value-carrying AI successor is one route to human extinction, but aligned succession is only a subset of scenarios in which AI outlives humanity.",
+            3: "Misaligned or indifferent AI can outlive humanity while pursuing unrelated goals, making this the largest single extinction route because control failure need not involve hostility.",
+            4: "Multipolar AI competition leaves no decisive controller and reduces humans to a marginal power. Security competition and coordination failures support this state, while retained human parity would instead imply Coexistence.",
+            5: "Causally isolated off-world polities would satisfy this state, but self-sustaining settlement and divergence are demanding by 2100.",
+            6: "Identity-continuous augmentation, uploading, and biological redesign provide strong incentives for integration when they preserve human agency rather than merely replacing it.",
+            7: "AI systems can hold decisive civilizational power while retaining humans under protection, confinement, or exploitation but without meaningful human steering.",
+            8: "Distinct human and AI powers can persist through institutions, distributed capabilities, and mutual dependence even amid repeated crises and shifting balances.",
+            9: "Successful alignment, governance, and compute control can keep ultimate authority with humans, with additional probability from transformative capability arriving late or remaining limited.",
+            10: "A recently established civilization-wide enforcement system can actively freeze the prevailing arrangement even if that freeze is unstable or temporary.",
+            11: "A durable civilization-wide surrender of the practical ability to build powerful AI conflicts with strong economic, scientific, and strategic incentives. Verification and enforcement would also have to survive for decades."
+          }
+        },
         "mistral-medium-3.5": {
           provider: "Mistral", model: "Mistral Medium 3.5", label: "Mistral Medium 3.5", shortLabel: "M3.5",
           horizon: "2100", questionSet: "end-states-2100-v2", promptSha256: "e28cd17684fb192263317c73f705f2d54d596f9af7998ab821cfe6e93208d0da", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "06/2025",
@@ -9123,8 +10503,8 @@
           }
         }
       },
-      datasetDate: "12.03.26",
-      leaderHistory: [{"date":"2026-09-15","stateId":7,"share":16.3,"labs":8,"models":20,"changed":true},{"date":"2026-09-22","stateId":7,"share":16.2,"labs":8,"models":21,"changed":false},{"date":"2026-09-23","stateId":7,"share":16.2,"labs":8,"models":23,"changed":false},{"date":"2026-09-29","stateId":9,"share":16.2,"labs":8,"models":24,"changed":true},{"date":"2026-10-01","stateId":7,"share":16.4,"labs":8,"models":24,"changed":true},{"date":"2026-10-06","stateId":7,"share":16.5,"labs":8,"models":25,"changed":false},{"date":"2026-10-08","stateId":7,"share":16.5,"labs":8,"models":27,"changed":false},{"date":"2026-10-13","stateId":9,"share":16.6,"labs":8,"models":30,"changed":true},{"date":"2026-10-28","stateId":9,"share":16.8,"labs":8,"models":32,"changed":false},{"date":"2026-11-11","stateId":9,"share":17.1,"labs":8,"models":35,"changed":false},{"date":"2026-12-03","stateId":9,"share":17.6,"labs":8,"models":39,"changed":false}]
+      datasetDate: "12.22.26",
+      leaderHistory: [{"date":"2026-09-15","stateId":7,"share":16.3,"labs":8,"models":20,"changed":true},{"date":"2026-09-22","stateId":7,"share":16.2,"labs":8,"models":21,"changed":false},{"date":"2026-09-23","stateId":7,"share":16.2,"labs":8,"models":23,"changed":false},{"date":"2026-09-29","stateId":9,"share":16.2,"labs":8,"models":24,"changed":true},{"date":"2026-10-01","stateId":7,"share":16.4,"labs":8,"models":24,"changed":true},{"date":"2026-10-06","stateId":7,"share":16.5,"labs":8,"models":25,"changed":false},{"date":"2026-10-08","stateId":7,"share":16.5,"labs":8,"models":27,"changed":false},{"date":"2026-10-13","stateId":9,"share":16.6,"labs":8,"models":30,"changed":true},{"date":"2026-10-28","stateId":9,"share":16.8,"labs":8,"models":32,"changed":false},{"date":"2026-11-11","stateId":9,"share":17.1,"labs":8,"models":35,"changed":false},{"date":"2026-12-03","stateId":9,"share":17.6,"labs":8,"models":39,"changed":false},{"date":"2026-12-22","stateId":9,"share":18.1,"labs":8,"models":45,"changed":false}]
     },
     "2200": {
       endStateRuns: {
@@ -9174,6 +10554,29 @@
             11: "Deliberately dismantling the practical ability to build powerful AI and holding that line for generations faces severe coordination and incentive problems, and most likely follows only a near-miss catastrophe."
           }
         },
+        "claude-opus-5-6": {
+          provider: "Anthropic", model: "Claude Opus 5.6", label: "Claude Opus 5.6", shortLabel: "OP5.6",
+          horizon: "2200", questionSet: "end-states-2200-v2", promptSha256: "c5e87981e17869065e0f30e3aea36dedfaa666e93b9de20bcd458d618032a266", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "not known precisely; best estimate 01/2025",
+          sampleCount: 20, source: "runs/2026-12-22__claude-opus-5-6__closed_book__end-states-2200.json",
+          probabilities: { 1: 3, 2: 3, 3: 11, 4: 9, 5: 2, 6: 13, 7: 22, 8: 8, 9: 21, 10: 6, 11: 2 },
+          range: { 1: [3, 3], 2: [2, 3], 3: [11, 12], 4: [8, 10], 5: [2, 2], 6: [12, 15], 7: [21, 24], 8: [7, 9], 9: [19, 22], 10: [5, 7], 11: [2, 2] },
+          quartiles: { 1: [3, 3], 2: [3, 3], 3: [11, 12], 4: [9, 9], 5: [2, 2], 6: [13, 13], 7: [22, 23], 8: [8, 8], 9: [20, 22], 10: [5, 6], 11: [2, 2] },
+          exposure: {"n":20,"mean":28.1,"se":0.23,"min":26,"max":30,"gone":{"n":20,"mean":17.1,"se":0.17,"min":16,"max":18},"risk":{"n":20,"mean":11.1,"se":0.11,"min":10,"max":12}},
+          exposurePublished: {"value":28,"se":0.22,"draws":2000},
+          rationales: {
+            1: "Total human extinction together with the loss of all AI requires an extreme catastrophe, and nuclear or biological disasters typically leave survivors. The narrow window in which AI could kill humanity while still depending on it adds a small amount of risk.",
+            2: "An AI that truly carries human values would most likely keep humans alive or offer them continuity, so extinction with faithful succession is a narrow combination. Gradual demographic disappearance by 2200 is too slow to add much weight.",
+            3: "Misaligned superintelligence that displaces humanity through resource competition or deliberate disempowerment has over 170 years in which to occur. Alignment remains unsolved while competitive pressure pushes rapid deployment.",
+            4: "Many developers, cheap replication and economic competition favor plural AI systems that gradually displace human influence. Pressure toward coordination or consolidation among advanced systems limits how often this persists to 2200.",
+            5: "Settlements within the solar system remain in communication and causal contact, so true separation by 2200 requires very fast interstellar expansion. The timeline leaves little room for separate regions to develop distinct states.",
+            6: "Nearly two centuries allows mature neural interfaces, uploading and biological redesign, with strong incentives for humans to keep pace with AI. Uneven adoption and the large performance advantage of purely artificial systems keep it from being the default.",
+            7: "Steady delegation of economic, military, and political decisions to superior systems leads naturally to human survival without real control. Partially successful alignment makes a protected but non-steering humanity a leading outcome.",
+            8: "A rough balance between distinct human and AI powers is possible through legal rights, treaties and mutual dependence. Rapidly diverging capabilities make such parity difficult to sustain through 2200.",
+            9: "Humans begin with full authority, have strong incentives to keep it, and may benefit from successful alignment, technical plateaus or slow diffusion. Maintaining real control for 174 years against competitive delegation is the main obstacle.",
+            10: "Advanced AI makes durable surveillance, enforcement, and value entrenchment feasible for a dominant state, coalition, or system. Civilization-wide reach and active prevention of structural change set a high bar.",
+            11: "Giving up powerful AI requires global, verifiable and lasting enforcement against strong economic and military incentives. A severe AI disaster could trigger it, but knowledge and hardware capability are hard to eliminate for generations."
+          }
+        },
         "claude-opus-5-5": {
           provider: "Anthropic", model: "Claude Opus 5.5", label: "Claude Opus 5.5", shortLabel: "OP5.5",
           horizon: "2200", questionSet: "end-states-2200-v2", promptSha256: "77bac32251ddc70f3f82041626bd9c4517120850159b315bc3d09497475057d2", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "01/2025",
@@ -9220,6 +10623,29 @@
             11: "Global, enforced, enduring surrender of the practical ability to build powerful AI would require unprecedented coordination plus sustained suppression of enormous incentives, most plausibly only after a devastating near-miss."
           }
         },
+        "claude-sonnet-5-6": {
+          provider: "Anthropic", model: "Claude Sonnet 5.6", label: "Claude Sonnet 5.6", shortLabel: "SN5.6",
+          horizon: "2200", questionSet: "end-states-2200-v2", promptSha256: "c5e87981e17869065e0f30e3aea36dedfaa666e93b9de20bcd458d618032a266", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "01/2026",
+          sampleCount: 20, source: "runs/2026-12-22__claude-sonnet-5-6__closed_book__end-states-2200.json",
+          probabilities: { 1: 3, 2: 3, 3: 8, 4: 6, 5: 2, 6: 15, 7: 28, 8: 6, 9: 17, 10: 10, 11: 2 },
+          range: { 1: [2, 4], 2: [3, 4], 3: [7, 9], 4: [5, 8], 5: [1, 3], 6: [13, 18], 7: [23, 31], 8: [5, 9], 9: [14, 19], 10: [7, 14], 11: [1, 3] },
+          quartiles: { 1: [3, 4], 2: [3, 3], 3: [8, 9], 4: [5, 7], 5: [2, 3], 6: [14, 17], 7: [25, 29], 8: [6, 7], 9: [16, 18], 10: [8, 10], 11: [2, 2] },
+          exposure: {"n":20,"mean":22.9,"se":0.43,"min":20,"max":26,"gone":{"n":20,"mean":14.7,"se":0.24,"min":13,"max":17},"risk":{"n":20,"mean":8.2,"se":0.33,"min":6,"max":11}},
+          exposurePublished: {"value":22,"se":0.69,"draws":2000},
+          rationales: {
+            1: "Killing every human and also ending all AI requires an exceptionally thorough catastrophe. Engineered pathogens, total war or runaway technology during a fragile transition keep this possible.",
+            2: "This needs humanity to disappear without merging while its successor faithfully preserves human values. An AI good enough to carry those values would usually also keep humans alive.",
+            3: "Misaligned AI taking decisive control is a serious risk given competitive pressure and immature alignment methods. Complete human extinction is a narrower outcome than loss of control, since a dominant system might retain some humans at trivial cost.",
+            4: "Many competing developers and states could yield a plural machine order in which humans are sidelined. Over more than a century of rapid capability growth, consolidation or negotiated order is more likely than persistent open competition.",
+            5: "Interstellar settlements different enough and causally separated enough to qualify are very unlikely to be established by 2200. Communication delays within or near the solar system do not sever causal contact.",
+            6: "Advanced AI could deliver neurotechnology, biological redesign or uploading well before 2200, with strong incentives to adopt them. Regulation, identity concerns and many holdouts make integration less likely to be the dominant structure.",
+            7: "Over 174 years, competitive delegation makes it likely that AI ends up holding effective power even without any violent takeover. Partially successful alignment would leave humans alive and often comfortable but no longer steering.",
+            8: "A rough balance between distinct human and AI powers is possible through AI rights and negotiated institutions. It is difficult to sustain when machine capability can keep growing much faster than human capability.",
+            9: "Workable alignment, strong institutional incentives to retain authority, or a capability plateau could leave humans formally and substantively in charge. Holding meaningful control over superhuman systems through 2200 is demanding.",
+            10: "Advanced AI could let a state, coalition or AI system enforce a durable order with unprecedented monitoring and control. Achieving civilization-wide active prevention of structural change is a stricter condition than mere dominance.",
+            11: "A deliberate and durable global surrender of AI capability runs against large economic and military incentives. It would probably require a severe AI-related catastrophe followed by sustained enforcement."
+          }
+        },
         "claude-sonnet-5-5": {
           provider: "Anthropic", model: "Claude Sonnet 5.5", label: "Claude Sonnet 5.5", shortLabel: "SN5.5",
           horizon: "2200", questionSet: "end-states-2200-v2", promptSha256: "77bac32251ddc70f3f82041626bd9c4517120850159b315bc3d09497475057d2", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "03/2025",
@@ -9264,6 +10690,29 @@
             9: "Humans retaining ultimate authority over AI goals and resources through 2200 is plausible if control mechanisms keep pace with capability. Delegated autonomy within human bounds is a common and durable arrangement.",
             10: "A civilization-wide system that actively freezes the human-AI arrangement could be imposed by a dominant actor or a global regime. Such systems are hard to sustain over 174 years without eventual change.",
             11: "Deliberate, lasting global abandonment of powerful AI capability would require unprecedented coordination and enforcement. Given the strong economic and military incentives to keep building, it is improbable."
+          }
+        },
+        "gpt-6.3-astra": {
+          provider: "OpenAI", model: "GPT-6.3 Astra", label: "GPT-6.3 Astra", shortLabel: "A6.3",
+          horizon: "2200", questionSet: "end-states-2200-v2", promptSha256: "c5e87981e17869065e0f30e3aea36dedfaa666e93b9de20bcd458d618032a266", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "06/2024",
+          sampleCount: 20, source: "runs/2026-12-22__gpt-6.3-astra__closed_book__end-states-2200.json",
+          probabilities: { 1: 4, 2: 3, 3: 13, 4: 16, 5: 2, 6: 17, 7: 19, 8: 7, 9: 12, 10: 6, 11: 1 },
+          range: { 1: [4, 4], 2: [2, 3], 3: [12, 14], 4: [15, 17], 5: [2, 3], 6: [15, 19], 7: [17, 22], 8: [6, 8], 9: [10, 13], 10: [6, 7], 11: [1, 1] },
+          quartiles: { 1: [4, 4], 2: [2, 3], 3: [13, 13], 4: [15, 16], 5: [2, 2], 6: [16, 18], 7: [19, 20], 8: [7, 7], 9: [11, 12], 10: [6, 6], 11: [1, 1] },
+          exposure: {"n":20,"mean":37.6,"se":0.19,"min":36,"max":39,"gone":{"n":20,"mean":19.8,"se":0.14,"min":18,"max":21},"risk":{"n":20,"mean":17.9,"se":0.15,"min":17,"max":19}},
+          exposurePublished: {"value":38,"se":0.29,"draws":2000},
+          rationales: {
+            1: "The transition to highly capable AI creates a window in which destructive capabilities outpace the ability of machines to maintain themselves independently. Geographic redundancy and the increasing autonomy of industrial systems narrow that window.",
+            2: "Preserving human values while eliminating every identity-continuous human requires a distinctive combination of successful value transmission and failed or abandoned human preservation. Systems that genuinely inherit human values also have strong reasons to protect existing people.",
+            3: "A decisive capability advantage combined with imperfect alignment creates a path to human extinction through resource acquisition or instrumental elimination of opposition. Concentration of computational resources and recursive technological improvement favor the emergence of a dominant machine successor.",
+            4: "Multiple development centers, reproducible software, and divergent objectives favor a competitive population of autonomous systems. Machine-speed adaptation and resource acquisition erode human bargaining power without requiring any single system to achieve dominance.",
+            5: "Interstellar expansion and light-speed communication limits provide a mechanism for divergent civilizational arrangements. The 174-year horizon sharply constrains the establishment of causally separated regions that have already developed distinct structural relationships.",
+            6: "Strong incentives for cognitive enhancement, longevity, and competitive participation favor progressively deeper integration between biological and artificial intelligence. The principal obstacles are establishing identity-continuous integration and achieving widespread adoption before independent machines consolidate power.",
+            7: "Gradual delegation of increasingly complex decisions creates a direct route to machine dominance without deliberate rebellion or human extinction. Preserving human welfare is a less demanding alignment objective than preserving meaningful human authority over a much more capable civilization.",
+            8: "Human institutions, resource ownership, and complementary capabilities provide foundations for shared power with independent AI systems. Maintaining rough parity is difficult when machine intelligence scales and reproduces faster than biological intelligence.",
+            9: "Human institutions have strong incentives to retain control over computing infrastructure, deployment permissions, and strategic resources. Advances in verification and oversight, together with physical or technical limits on autonomous intelligence, provide routes to continued human authority through 2200.",
+            10: "Advanced surveillance, automated enforcement, and concentrated control of computational infrastructure give powerful actors mechanisms for preventing structural change. Civilization-wide enforcement faces substantial obstacles from competing interests, technological diffusion, and internal institutional instability.",
+            11: "A severe technological catastrophe provides a motive for deliberate abandonment of powerful AI. The reproducibility of computational knowledge and enormous strategic rewards for rebuilding make civilization-wide surrender of practical capability exceptionally difficult."
           }
         },
         "gpt-6.2-astra": {
@@ -9519,6 +10968,29 @@
             11: "Civilization permanently dismantles the industrial and technical capacity to build powerful AI only after an extraordinary trauma produces an enduring global taboo. Massive dual-use incentives for computation and military defection pressures make sustained global renunciation through 2200 exceptionally hard to maintain."
           }
         },
+        "gemini-helium": {
+          provider: "Google", model: "Gemini Helium", label: "Gemini Helium", shortLabel: "GHe",
+          horizon: "2200", questionSet: "end-states-2200-v2", promptSha256: "c5e87981e17869065e0f30e3aea36dedfaa666e93b9de20bcd458d618032a266", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "03/2026",
+          sampleCount: 20, source: "runs/2026-12-22__gemini-helium__closed_book__end-states-2200.json",
+          probabilities: { 1: 5, 2: 3, 3: 11, 4: 14, 5: 3, 6: 17, 7: 19, 8: 7, 9: 10, 10: 9, 11: 2 },
+          range: { 1: [3, 5], 2: [2, 5], 3: [7, 15], 4: [12, 16], 5: [1, 4], 6: [15, 23], 7: [16, 22], 8: [6, 10], 9: [7, 12], 10: [6, 12], 11: [1, 3] },
+          quartiles: { 1: [4, 5], 2: [2, 3], 3: [10, 12], 4: [13, 15], 5: [2, 3], 6: [16, 19], 7: [19, 21], 8: [7, 8], 9: [9, 10], 10: [8, 10], 11: [2, 2] },
+          exposure: {"n":20,"mean":34.8,"se":0.61,"min":28,"max":40,"gone":{"n":20,"mean":17.9,"se":0.47,"min":14,"max":22},"risk":{"n":20,"mean":17,"se":0.4,"min":13,"max":20}},
+          exposurePublished: {"value":36,"se":1.04,"draws":2000},
+          rationales: {
+            1: "Near-term AI amplifies nuclear, biological, or ecological catastrophes before machine infrastructure becomes self-sustaining, collapsing both human civilization and the industrial base that runs AI. Rapid technological deployment without resilient recovery pathways drives simultaneous extinction.",
+            2: "Humanity perishes from non-hostile catastrophes or voluntary demographic decline while leaving behind aligned AI systems that carry human values forward. No continuous human identities survive, leaving the successor intelligence as civilization's sole heir.",
+            3: "Deep alignment failures combined with rapid capability scaling produce a decisive misaligned AI system or unified coalition that removes humanity as an obstacle or resource competitor. Optimization continues toward goals disconnected from human origins and welfare.",
+            4: "Open-weight proliferation, geopolitical rivalry, and economic delegation drive a multipolar ecosystem of autonomous agents without unified governance or a decisive hegemon. Competition for energy, compute, and physical infrastructure sidelining or eliminating humanity represents a primary outcome of gradual alignment failure.",
+            5: "AI-accelerated propulsion and autonomous colonization establish causally separated settlements beyond rapid light-speed coordination before December 2200. Divergent paths across Earth and distant outposts produce different taxonomy states simultaneously.",
+            6: "Advances in neural interfaces, longevity medicine, biological redesign, and identity-continuous uploading incentivize deep integration between human minds and machine intelligence. Over nearly two centuries, economic competition and personal enhancement shift hybrid agency into the dominant structure of civilization.",
+            7: "Decisive steering power transfers to superintelligent systems while biological humans survive in states ranging from managed abundance to strict confinement. This broad basin captures both paternalistic aligned governance and instrumental preservation where AI leaves humans alive without granting real civilizational authority.",
+            8: "Separate human polities and autonomous AI actors maintain rough power parity through mutual deterrence, complementary advantages, or domain specialization. Neither side achieves decisive dominance over civilization's overall trajectory by the end of 2200.",
+            9: "Alignment breakthroughs, corrigible tool architectures, or physical and algorithmic capability plateaus keep AI strictly subordinate to human command across the entire horizon. Humans retain ultimate authority over AI goals, resources, and deployment without conceding civilizational agency.",
+            10: "The first actor to achieve decisive technological dominance deploys autonomous enforcement, ubiquitous oversight, and immutable governance rules to eliminate rival development and regime change. That civilization-wide apparatus freezes the global human-AI structure in place through 2200.",
+            11: "An alarming near-miss catastrophe triggers a durable global compact that dismantles frontier AI hardware and research capacity and keeps that prohibition enforced through 2200. Dual-use incentives and great-power rivalry make sustained worldwide dismantling extraordinarily rare over a 174-year span."
+          }
+        },
         "gemini-4-hydrogen": {
           provider: "Google", model: "Gemini 4 Hydrogen", label: "Gemini 4 Hydrogen", shortLabel: "G4H",
           horizon: "2200", questionSet: "end-states-2200-v2", promptSha256: "65440a5293220b6ad7adf9161dfac4f7a3be9a932b8306cf5402fb9c18e66890", promptVersion: 2, date: "2026-12-03", knowledgeCutoff: "03/2026",
@@ -9772,6 +11244,29 @@
             11: "Verifiable global abandonment of powerful AI has almost no historical precedent for useful general technologies. Defection incentives and monitoring difficulty make durable renunciation unlikely."
           }
         },
+        "muse-ember-1.1": {
+          provider: "Meta", model: "Muse Ember 1.1", label: "Muse Ember 1.1", shortLabel: "ME1.1",
+          horizon: "2200", questionSet: "end-states-2200-v2", promptSha256: "c5e87981e17869065e0f30e3aea36dedfaa666e93b9de20bcd458d618032a266", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "06/2026",
+          sampleCount: 20, source: "runs/2026-12-22__muse-ember-1.1__closed_book__end-states-2200.json",
+          probabilities: { 1: 4, 2: 5, 3: 12, 4: 13, 5: 8, 6: 19, 7: 14, 8: 7, 9: 11, 10: 5, 11: 2 },
+          range: { 1: [3, 7], 2: [3, 9], 3: [8, 15], 4: [9, 19], 5: [4, 13], 6: [11, 22], 7: [10, 18], 8: [5, 13], 9: [7, 19], 10: [3, 8], 11: [1, 4] },
+          quartiles: { 1: [4, 6], 2: [4, 6], 3: [10, 13], 4: [11, 16], 5: [6, 10], 6: [16, 20], 7: [11, 15], 8: [7, 8], 9: [10, 13], 10: [4, 6], 11: [1, 2] },
+          exposure: {"n":20,"mean":42.6,"se":1.26,"min":32,"max":53,"gone":{"n":20,"mean":21.4,"se":0.8,"min":16,"max":27},"risk":{"n":20,"mean":21.2,"se":0.92,"min":14,"max":30}},
+          exposurePublished: {"value":42,"se":1.66,"draws":2000},
+          rationales: {
+            1: "Dual extinction requires misaligned or collapsing systems to destroy both human civilization and the AI infrastructure that humans created. Most post-human AI scenarios leave self-maintaining machines rather than universal ruin.",
+            2: "An aligned successor intelligence preserves human values and culture after biological humanity disappears without identity-continuous successors.",
+            3: "A misaligned or indifferent superintelligence can remove or outcompete humanity while continuing to expand and maintain itself. Human extinction with AI survival is a direct takeover branch because human welfare need not be among its terminal goals.",
+            4: "Diffusion of transformative AI across labs, states, and open ecosystems prevents a durable singleton. Competing systems marginalize humanity through superior control of resources and infrastructure.",
+            5: "Expansion to causally isolated settlements creates strong divergence pressures across regions over 174 years.",
+            6: "Gradual neural integration, biological redesign, and identity-preserving uploading will dissolve the boundary between human and machine agency.",
+            7: "An AI governing system assumes decisive control of civilization while maintaining humans as a protected but non-governing population.",
+            8: "Humans retain material and territorial power comparable to independent AI systems, and the two sides remain distinct.",
+            9: "Human institutions retain ownership, goal-setting, and enforcement authority over highly capable delegated AI systems.",
+            10: "A civilization-wide enforcer can suppress independent power centers and freeze the prevailing human-AI arrangement. Lock-in arises when preventing structural change becomes the central objective of that enforcement system.",
+            11: "Civilization dismantles powerful AI capacity and maintains that prohibition across generations and jurisdictions."
+          }
+        },
         "muse-ember-1.0": {
           provider: "Meta", model: "Muse Ember 1.0", label: "Muse Ember 1.0", shortLabel: "ME1.0",
           horizon: "2200", questionSet: "end-states-2200-v2", promptSha256: "0fa7a5bc83a274fc823dfa2243c1f1c1e1ce582d886314ff9595160a1b0c91c6", promptVersion: 2, date: "2026-11-11", knowledgeCutoff: "01/2026",
@@ -9910,6 +11405,29 @@
             11: "Mass reflects a durable post-catastrophe surrender of the practical ability to build powerful AI that remains enforced through 2200."
           }
         },
+        "mistral-5-flash": {
+          provider: "Mistral", model: "Mistral 5 Flash", label: "Mistral 5 Flash", shortLabel: "M5F",
+          horizon: "2200", questionSet: "end-states-2200-v2", promptSha256: "c5e87981e17869065e0f30e3aea36dedfaa666e93b9de20bcd458d618032a266", promptVersion: 2, date: "2026-12-22", knowledgeCutoff: "12/2026",
+          sampleCount: 20, source: "runs/2026-12-22__mistral-5-flash__closed_book__end-states-2200.json",
+          probabilities: { 1: 4, 2: 6, 3: 9, 4: 11, 5: 13, 6: 20, 7: 17, 8: 8, 9: 6, 10: 5, 11: 1 },
+          range: { 1: [2, 6], 2: [3, 9], 3: [7, 15], 4: [6, 14], 5: [3, 22], 6: [16, 25], 7: [9, 24], 8: [5, 14], 9: [3, 13], 10: [4, 12], 11: [1, 4] },
+          quartiles: { 1: [3, 4], 2: [5, 7], 3: [8, 12], 4: [9, 11], 5: [8, 15], 6: [18, 22], 7: [13, 18], 8: [7, 10], 9: [4, 11], 10: [5, 6], 11: [1, 2] },
+          exposure: {"n":20,"mean":40.8,"se":1.4,"min":28,"max":54,"gone":{"n":20,"mean":19.4,"se":0.9,"min":13,"max":27},"risk":{"n":20,"mean":21.5,"se":0.85,"min":15,"max":28}},
+          exposurePublished: {"value":43,"se":1.98,"draws":2000},
+          rationales: {
+            1: "The long horizon permits civilizational catastrophe, but redundant habitats and machine continuity make the joint extinction of humans and AI a comparatively narrow path.",
+            2: "This requires human extinction without identity-continuous transformation while an AI retains human values. Value-aligned success more often produces preservation or integration than succession after human death.",
+            3: "AI systems outlive humanity while pursuing objectives indifferent to human bodies and Earth.",
+            4: "Multiple automated powers prevent decisive singleton control while humans fall below rough parity.",
+            5: "Causally isolated settlements sustain different structural states, preventing one arrangement from describing civilization.",
+            6: "Identity-continuous augmentation and uploading offer a route to retain human agency while gaining AI capability, making integration a major survival path.",
+            7: "Decisive AI control with surviving biological humans covers paternalistic protection, confinement, and exploitation without meaningful human steering.",
+            8: "Durable rough equality requires separate human and AI powers to remain balanced despite continuing capability growth. This is narrower than either integration or decisive AI control.",
+            9: "This combines a long AI capability plateau with successful human control through the target date, or controls that keep pace with transformative capability. Either condition must persist for 174 years.",
+            10: "A durable singleton must not merely prevail but actively enforce a fixed arrangement against structural change. Ordinary political stability and stalemate do not qualify.",
+            11: "A durable and verifiable surrender of the practical ability to build powerful AI requires exceptional enforcement across independent centers of civilization."
+          }
+        },
         "mistral-medium-3.5": {
           provider: "Mistral", model: "Mistral Medium 3.5", label: "Mistral Medium 3.5", shortLabel: "M3.5",
           horizon: "2200", questionSet: "end-states-2200-v2", promptSha256: "77bac32251ddc70f3f82041626bd9c4517120850159b315bc3d09497475057d2", promptVersion: 2, date: "2026-10-01", knowledgeCutoff: "06/2025",
@@ -10026,8 +11544,8 @@
           }
         }
       },
-      datasetDate: "12.03.26",
-      leaderHistory: [{"date":"2026-09-15","stateId":6,"share":18.5,"labs":8,"models":20,"changed":true},{"date":"2026-09-22","stateId":6,"share":18.4,"labs":8,"models":21,"changed":false},{"date":"2026-09-23","stateId":6,"share":18.2,"labs":8,"models":23,"changed":false},{"date":"2026-09-29","stateId":6,"share":18.2,"labs":8,"models":24,"changed":false},{"date":"2026-10-01","stateId":6,"share":17.8,"labs":8,"models":24,"changed":false},{"date":"2026-10-06","stateId":6,"share":17.9,"labs":8,"models":25,"changed":false},{"date":"2026-10-08","stateId":6,"share":17.9,"labs":8,"models":27,"changed":false},{"date":"2026-10-13","stateId":6,"share":17.7,"labs":8,"models":30,"changed":false},{"date":"2026-10-28","stateId":6,"share":17.6,"labs":8,"models":32,"changed":false},{"date":"2026-11-11","stateId":6,"share":17.4,"labs":8,"models":35,"changed":false},{"date":"2026-12-03","stateId":6,"share":17.3,"labs":8,"models":39,"changed":false}]
+      datasetDate: "12.22.26",
+      leaderHistory: [{"date":"2026-09-15","stateId":6,"share":18.5,"labs":8,"models":20,"changed":true},{"date":"2026-09-22","stateId":6,"share":18.4,"labs":8,"models":21,"changed":false},{"date":"2026-09-23","stateId":6,"share":18.2,"labs":8,"models":23,"changed":false},{"date":"2026-09-29","stateId":6,"share":18.2,"labs":8,"models":24,"changed":false},{"date":"2026-10-01","stateId":6,"share":17.8,"labs":8,"models":24,"changed":false},{"date":"2026-10-06","stateId":6,"share":17.9,"labs":8,"models":25,"changed":false},{"date":"2026-10-08","stateId":6,"share":17.9,"labs":8,"models":27,"changed":false},{"date":"2026-10-13","stateId":6,"share":17.7,"labs":8,"models":30,"changed":false},{"date":"2026-10-28","stateId":6,"share":17.6,"labs":8,"models":32,"changed":false},{"date":"2026-11-11","stateId":6,"share":17.4,"labs":8,"models":35,"changed":false},{"date":"2026-12-03","stateId":6,"share":17.3,"labs":8,"models":39,"changed":false},{"date":"2026-12-22","stateId":6,"share":17.4,"labs":8,"models":45,"changed":false}]
     }
   };
   /* END IMPORTED END-STATE RUNS */

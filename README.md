@@ -109,6 +109,7 @@ See [Operations](docs/OPERATIONS.md) for the addition steps, schedules, recovery
 
 ## Documentation
 
+- [Requirements](requirements.md), [decisions](decisions.md) and [open questions](open_questions.md): what the owner asked for, how it is met and why, and what is still undecided
 - [Methodology](docs/METHODOLOGY.md): sampling, per-model summaries, lab-balanced aggregation, exposure, and interpretation
 - [Prompt management](docs/PROMPTS.md): prompt catalog, path stability, and versioning rules
 - [Operations](docs/OPERATIONS.md): automation, recovery, roster changes, testing, and publishing

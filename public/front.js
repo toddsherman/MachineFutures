@@ -83,8 +83,8 @@
     why = 'loading';
     const script = document.createElement('script');
     script.src = 'front-why.js';
-    script.onload = () => { why = window.FRONT_WHY ? 'ready' : 'failed'; renderYou(); };
-    script.onerror = () => { why = 'failed'; renderYou(); };
+    script.onload = () => { why = window.FRONT_WHY ? 'ready' : 'failed'; showReason(); };
+    script.onerror = () => { why = 'failed'; showReason(); };
     document.head.appendChild(script);
   }
 
@@ -275,13 +275,38 @@
   }
 
   // ---------- Your AI ----------
+  // Buttons that are still wanted stay in place and only change state. One that
+  // is replaced between press and release swallows the tap, and one that is
+  // replaced while focused drops the keyboard reader's place.
+  function setChips(host, attribute, items, picked) {
+    const drawn = [...host.children].map(button => button.getAttribute(attribute));
+    if (drawn.length !== items.length || items.some((item, i) => item.id !== drawn[i])) {
+      host.innerHTML = items.map(item =>
+        `<button type="button" ${attribute}="${esc(item.id)}"${item.title ? ` title="${esc(item.title)}"` : ''}>${esc(item.name)}</button>`).join('');
+    }
+    [...host.children].forEach(button => button.setAttribute('aria-pressed', String(button.getAttribute(attribute) === picked)));
+  }
+
+  function reasonMarkup(model, h) {
+    if (why === 'ready') {
+      const reason = { text: window.FRONT_WHY[model.id]?.[h] ?? '' };
+      return `<p class="why">&ldquo;${esc(reason.text)}&rdquo;</p>`;
+    }
+    if (why === 'failed') return '<p class="why">Its reason did not load. It is in the full explorer, linked below.</p>';
+    return '<p class="why" data-loading>Loading its reason\u2026</p>';
+  }
+
+  // The reasons have arrived, or failed to: fill in the one that is waiting and
+  // leave the rest of the section alone.
+  function showReason() {
+    const waiting = $('#model-card .why[data-loading]');
+    if (waiting) waiting.outerHTML = reasonMarkup(D.models.find(m => m.id === state.model), state.year);
+  }
+
   function renderYou() {
     const h = state.year;
-    $('#lab-chips').innerHTML = D.labs.map(lab =>
-      `<button type="button" data-lab="${esc(lab)}" aria-pressed="${lab === state.lab}" title="${esc(lab)}">${esc(PRODUCT[lab] || lab)}</button>`).join('');
-    const models = D.models.filter(m => m.lab === state.lab);
-    $('#model-chips').innerHTML = models.map(m =>
-      `<button type="button" data-model="${esc(m.id)}" aria-pressed="${m.id === state.model}">${esc(m.name)}</button>`).join('');
+    setChips($('#lab-chips'), 'data-lab', D.labs.map(lab => ({ id: lab, name: PRODUCT[lab] || lab, title: lab })), state.lab);
+    setChips($('#model-chips'), 'data-model', D.models.filter(m => m.lab === state.lab), state.model);
 
     const card = $('#model-card');
     const model = D.models.find(m => m.id === state.model);
@@ -302,12 +327,6 @@
     // The reason is in a file of its own; show the numbers now and the words
     // as soon as they arrive.
     loadWhy();
-    const reason = why === 'ready' ? { text: window.FRONT_WHY[model.id]?.[h] ?? '' } : null;
-    const reasonMarkup = reason
-      ? `<p class="why">&ldquo;${esc(reason.text)}&rdquo;</p>`
-      : why === 'failed'
-        ? '<p class="why">Its reason did not load. It is in the full explorer, linked below.</p>'
-        : '<p class="why" data-loading>Loading its reason\u2026</p>';
     const link = `?year=${yearOf(h)}&model=${encodeURIComponent(model.id)}#you`;
     card.innerHTML = `
       <div>
@@ -324,7 +343,7 @@
         <div class="card-top">
           <p class="label">Its single most likely future · ${answer.p[answer.top - 1]}%</p>
           <h3>${esc(future.plain)}</h3>
-          ${reasonMarkup}
+          ${reasonMarkup(model, h)}
         </div>
         <p class="card-links">
           <a class="text-link" href="${link}">Link to this answer <span aria-hidden="true">↗</span></a>

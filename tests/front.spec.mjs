@@ -100,6 +100,48 @@ test('picking an assistant shows its answer and links into the explorer', async 
   expect(errors).toEqual([]);
 });
 
+// The reasons load in the background as the reader nears this section. A button
+// that is rebuilt when they arrive swallows a tap that is half finished.
+test('a tap still counts when the reasons arrive in the middle of it', async ({ page }) => {
+  let release;
+  const held = new Promise(resolve => { release = resolve; });
+  await page.route('**/front-why.js', async route => { await held; await route.continue(); });
+  const asked = page.waitForRequest('**/front-why.js');
+  const errors = await open(page);
+  const press = async (button, during) => {
+    await button.scrollIntoViewIfNeeded();
+    await button.hover();
+    await page.mouse.down();
+    await during();
+    await page.mouse.up();
+  };
+  const lab = page.locator('#lab-chips [data-lab="Anthropic"]');
+  await lab.scrollIntoViewIfNeeded();
+  await asked;
+  await press(lab, async () => {
+    release();
+    await page.waitForFunction(() => window.FRONT_WHY);
+  });
+  await expect(page.locator('#model-card .leader-name')).toBeVisible();
+  await expect(page.locator('#model-card .why')).not.toBeEmpty();
+  await expect(page.locator('#model-card .why[data-loading]')).toHaveCount(0);
+  expect(errors).toEqual([]);
+});
+
+test('the reasons arriving changes only the reason, not the rest of the open answer', async ({ page }) => {
+  let release;
+  const held = new Promise(resolve => { release = resolve; });
+  await page.route('**/front-why.js', async route => { await held; await route.continue(); });
+  const errors = await open(page);
+  await page.locator('#lab-chips [data-lab="Anthropic"]').click();
+  await expect(page.locator('#model-card .why[data-loading]')).toHaveCount(1);
+  const before = await page.locator('#model-card .card-links a').first().elementHandle();
+  release();
+  await expect(page.locator('#model-card .why')).toContainText('\u201c');
+  expect(await before.evaluate(link => link.isConnected), 'the links a reader may be tapping stay in place').toBe(true);
+  expect(errors).toEqual([]);
+});
+
 test('the explorer links back to the front page', async ({ page }) => {
   await page.goto('/explore.html');
   await expect(page.locator('.footer-home')).toHaveAttribute('href', './');

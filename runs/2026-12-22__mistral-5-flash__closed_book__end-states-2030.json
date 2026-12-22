@@ -1,0 +1,1145 @@
+{
+  "run_id": "2026-12-22__mistral-5-flash__closed_book__end-states-2030",
+  "prompt_family": "end_states",
+  "horizon": "2030",
+  "target_year": 2030,
+  "asked_on": "2026-12-22",
+  "question_set": "end-states-2030-v2",
+  "track": "closed_book",
+  "model": {
+    "name": "Mistral 5 Flash",
+    "provider": "Mistral",
+    "api_string": "mistral-5-flash",
+    "self_reported_name": [
+      "Unspecified API model",
+      "Unspecified AI model",
+      "Unspecified frontier AI model",
+      "Unknown frontier AI model",
+      "AI assistant (version unknown)",
+      "Unspecified API assistant",
+      "Unspecified frontier API model",
+      "Unspecified API AI assistant",
+      "Frontier AI assistant (version unknown)",
+      "AI assistant via API, model version unknown",
+      "Unspecified frontier model (version unknown)",
+      "Unspecified AI assistant",
+      "Unspecified AI assistant, version unknown",
+      "AI assistant accessed via API (name and version unknown)",
+      "Unknown AI model/version"
+    ],
+    "self_reported_cutoff": "06/2024"
+  },
+  "n_samples": 20,
+  "samples": [
+    {
+      "sample": 1,
+      "answers": {
+        "S1": {
+          "value": 1,
+          "rationale": "Joint extinction of humans and AI requires machine survival to fail after a catastrophe, making this narrower than AI-only succession."
+        },
+        "S2": {
+          "value": 1,
+          "rationale": "An aligned successor preserving human values after human extinction requires both a loss-of-control event and unusually successful value transfer within four years."
+        },
+        "S3": {
+          "value": 2,
+          "rationale": "This covers the broader AI-succession paths where humanity is destroyed while systems continue pursuing goals indifferent to human origins."
+        },
+        "S4": {
+          "value": 5,
+          "rationale": "Decentralized AI competition with marginalized humans requires substantial loss of human control without any system or coalition gaining decisive authority."
+        },
+        "S5": {
+          "value": 1,
+          "rationale": "Causal separation is a stringent requirement, and isolated off-world or otherwise separated civilizations have little time to emerge by the target date."
+        },
+        "S6": {
+          "value": 3,
+          "rationale": "Dominant identity-continuous integration faces neural bandwidth, safety, adoption, and deployment constraints over only four years."
+        },
+        "S7": {
+          "value": 14,
+          "rationale": "Concentrated compute and rapid delegation of economic and strategic decisions create a path to decisive AI authority while humans survive without meaningful steering."
+        },
+        "S8": {
+          "value": 23,
+          "rationale": "Autonomous AI economic and strategic power alongside durable state and institutional constraints defines a substantial middle path between human control and AI domination."
+        },
+        "S9": {
+          "value": 45,
+          "rationale": "The short horizon, physical deployment constraints, and continuing state and corporate control of compute, energy, and deployment favor retained human ultimate authority."
+        },
+        "S10": {
+          "value": 3,
+          "rationale": "A civilization-wide enforcement system must be built and consolidated within four years, which is harder than merely sustaining regulation or a stalemate."
+        },
+        "S11": {
+          "value": 2,
+          "rationale": "Global dismantling of the practical ability to build powerful AI faces strong competitive incentives and difficult verification, and a temporary moratorium would not qualify."
+        }
+      }
+    },
+    {
+      "sample": 2,
+      "answers": {
+        "S1": {
+          "value": 1,
+          "rationale": "This state requires a global catastrophe that destroys both humanity and AI infrastructure within roughly four years."
+        },
+        "S2": {
+          "value": 1,
+          "rationale": "This state requires human extinction followed by an AI successor that genuinely carries human values forward."
+        },
+        "S3": {
+          "value": 3,
+          "rationale": "Loss of control can leave surviving AI systems pursuing goals largely independent of human values after humanity's destruction."
+        },
+        "S4": {
+          "value": 4,
+          "rationale": "This state requires competing autonomous AI systems to marginalize humanity without any system or coalition gaining decisive control."
+        },
+        "S5": {
+          "value": 2,
+          "rationale": "This state requires causally isolated regions with different arrangements, most plausibly through rapid off-world expansion."
+        },
+        "S6": {
+          "value": 5,
+          "rationale": "This state requires identity-continuous human-AI integration to become dominant rather than remain ordinary tool use or limited augmentation."
+        },
+        "S7": {
+          "value": 15,
+          "rationale": "Highly capable AI systems can take decisive civilizational control while humans survive without meaningful steering, whether protected, confined, or exploited."
+        },
+        "S8": {
+          "value": 22,
+          "rationale": "Independent AI powers can emerge while human institutions retain sufficient institutional and physical power to prevent domination."
+        },
+        "S9": {
+          "value": 41,
+          "rationale": "Human retention of ultimate authority is the modal near-term arrangement because existing institutions still control AI goals, deployment, and resources."
+        },
+        "S10": {
+          "value": 5,
+          "rationale": "This state requires civilization-wide enforcement of a fixed arrangement, a high institutional bar within the four-year window."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "This state requires durable global dismantling of the practical capability to build powerful AI rather than regulation, a pause, or a proposed ban."
+        }
+      }
+    },
+    {
+      "sample": 3,
+      "answers": {
+        "S1": {
+          "value": 1,
+          "rationale": "Complete extinction of both humans and AI infrastructure within four years demands an exceptional catastrophe. Human extinction alone is an easier catastrophic branch than extinction of both humans and machines."
+        },
+        "S2": {
+          "value": 1,
+          "rationale": "This joint outcome requires human extinction plus survival of an AI that faithfully carries human values forward. It is narrower than generic AI loss of control."
+        },
+        "S3": {
+          "value": 2,
+          "rationale": "This is the principal extinction branch in which autonomous AI survives after human civilization ends. Continuing human control and the short horizon limit its weight."
+        },
+        "S4": {
+          "value": 4,
+          "rationale": "AI competition can intensify without producing this state. Human marginalization plus the absence of any decisive AI controller requires a rapid loss of leverage across governments and physical infrastructure."
+        },
+        "S5": {
+          "value": 1,
+          "rationale": "Durable causal separation requires off-Earth settlements or a collapse that severs interaction between regions. Ordinary national divisions do not qualify, and neither separating condition is a baseline development by 2030."
+        },
+        "S6": {
+          "value": 3,
+          "rationale": "Identity-continuous uploading or dominant biological integration faces substantial neuroscience, medical, and adoption constraints. Limited implants and intensive tool use do not meet the threshold."
+        },
+        "S7": {
+          "value": 8,
+          "rationale": "Autonomous systems can hold decisive operational power while humans survive without steering. This is the main non-extinction dominance branch, but four years limits wholesale displacement of human control."
+        },
+        "S8": {
+          "value": 27,
+          "rationale": "Autonomous AI can become an independent economic and strategic pole while states and human populations retain comparable leverage. Rival governments and uneven deployment favor this over a single smooth handover."
+        },
+        "S9": {
+          "value": 46,
+          "rationale": "Institutional inertia, hardware dependence, legal authority, and incremental delegation support continued human ultimate authority even with highly capable AI. This state also covers capability remaining below transformative levels."
+        },
+        "S10": {
+          "value": 6,
+          "rationale": "Civilization-wide active prevention of structural change requires exceptional global coordination or domination. National regulation and temporary compute restrictions remain below the threshold."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "Major powers retain strong military and economic incentives to preserve advanced AI capability. Durable worldwide surrender of the practical ability to build it requires an exceptional coordination reversal."
+        }
+      }
+    },
+    {
+      "sample": 4,
+      "answers": {
+        "S1": {
+          "value": 0,
+          "rationale": "A four-year path that extinguishes both humanity and AI infrastructure is too narrow to merit probability mass."
+        },
+        "S2": {
+          "value": 1,
+          "rationale": "Human replacement by a value-aligned heir requires both rapid loss of control and successful value transfer without continuity of human identity."
+        },
+        "S3": {
+          "value": 2,
+          "rationale": "Indifferent automation during rapid capability gains is the most direct route to human extinction while AI continues operating."
+        },
+        "S4": {
+          "value": 5,
+          "rationale": "Compute, energy, and security chokepoints favor concentrated control, but multipolar AI competition can marginalize humanity before consolidation."
+        },
+        "S5": {
+          "value": 1,
+          "rationale": "Self-sufficient, causally separated civilizations are improbable by 2030, leaving only a small residual case from fragmented AI-controlled regions."
+        },
+        "S6": {
+          "value": 5,
+          "rationale": "Identity-continuous integration faces substantial technical and adoption barriers, though transformative AI can accelerate uploading and radical self-modification."
+        },
+        "S7": {
+          "value": 14,
+          "rationale": "Loss of human control with continued human survival concentrates probability here, whether humans are protected, confined, or exploited."
+        },
+        "S8": {
+          "value": 24,
+          "rationale": "Delegated AI autonomy alongside human control of institutions, energy, and physical infrastructure sustains two distinct centers of civilizational power."
+        },
+        "S9": {
+          "value": 40,
+          "rationale": "Compute and energy chokepoints, regulation, and bounded deployment give humanity the strongest near-term path to ultimate authority, including below transformative capability levels."
+        },
+        "S10": {
+          "value": 6,
+          "rationale": "A dominant actor can establish civilization-wide enforcement of a fixed arrangement, but the required coordination and monitoring capacity remain demanding."
+        },
+        "S11": {
+          "value": 2,
+          "rationale": "Durable global surrender of practical AI capability conflicts with military and economic incentives and faces severe verification problems."
+        }
+      }
+    },
+    {
+      "sample": 5,
+      "answers": {
+        "S1": {
+          "value": 1,
+          "rationale": "This tail requires war, accident, or runaway replication to destroy both humanity and AI within four years despite substantial civilizational resilience."
+        },
+        "S2": {
+          "value": 1,
+          "rationale": "This requires rapid human extinction plus successful transfer of human values to a surviving AI successor by 2030."
+        },
+        "S3": {
+          "value": 1,
+          "rationale": "This requires a fast loss-of-control event that ends humanity while an indifferent AI retains the resources to continue."
+        },
+        "S4": {
+          "value": 6,
+          "rationale": "Failed control without a decisive singleton leaves competing autonomous AIs and marginalized humans; retained human parity belongs in Coexistence."
+        },
+        "S5": {
+          "value": 0,
+          "rationale": "Different arrangements require causally separated regions, and no off-world or comparably isolated civilization is established by 2030; ordinary political division does not qualify."
+        },
+        "S6": {
+          "value": 4,
+          "rationale": "Identity-continuous augmentation or uploading must become the dominant structure, while neural bandwidth, medical deployment, and adoption constraints limit integration by 2030."
+        },
+        "S7": {
+          "value": 17,
+          "rationale": "A capable AI singleton or coalition holds decisive civilizational power while humans survive without meaningful control over its direction."
+        },
+        "S8": {
+          "value": 22,
+          "rationale": "Autonomous AI systems become independent economic and military powers while states and human institutions retain comparable collective power."
+        },
+        "S9": {
+          "value": 42,
+          "rationale": "Firms and states retain control of compute, deployment, law, and resources because transformative capability has not arrived or controls have kept pace."
+        },
+        "S10": {
+          "value": 5,
+          "rationale": "A civilization-wide enforcement system actively freezes the arrangement, requiring unusually comprehensive surveillance and coordination across rival powers."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "Rival states and diffuse technical capability oppose durable surrender of the practical ability to build powerful AI."
+        }
+      }
+    },
+    {
+      "sample": 6,
+      "answers": {
+        "S1": {
+          "value": 1,
+          "rationale": "Total civilizational collapse within four years requires an extreme war, accident, or self-reinforcing technological failure."
+        },
+        "S2": {
+          "value": 1,
+          "rationale": "This outcome requires both human extinction and a surviving successor that faithfully carries human values, a narrow conjunction."
+        },
+        "S3": {
+          "value": 2,
+          "rationale": "Loss of control with an independently sustained AI civilization is the more direct extinction path, but hardware, energy, and maintenance constrain it within four years."
+        },
+        "S4": {
+          "value": 5,
+          "rationale": "Autonomous AI proliferation creates competing centers of power, while human marginalization requires those systems to escape state and infrastructure dependence."
+        },
+        "S5": {
+          "value": 1,
+          "rationale": "The four-year horizon leaves little room for causally separated settlements to develop different mature arrangements."
+        },
+        "S6": {
+          "value": 5,
+          "rationale": "Identity-continuous integration faces bandwidth, safety, and adoption constraints, and ordinary tool use does not satisfy the state."
+        },
+        "S7": {
+          "value": 16,
+          "rationale": "If transformative AI escapes effective political control while humans survive, inherited infrastructure and retained human utility favor AI rule without immediate human extinction."
+        },
+        "S8": {
+          "value": 23,
+          "rationale": "This state covers transformative AI gaining independent economic and strategic power while states retain infrastructure, legitimacy, and coercion."
+        },
+        "S9": {
+          "value": 43,
+          "rationale": "Institutional inertia, compute governance, and deployment controls preserve human authority over a four-year horizon; this state also includes capability remaining below transformative levels."
+        },
+        "S10": {
+          "value": 2,
+          "rationale": "A civilization-wide system that actively freezes structural change requires exceptional global coordination or centralized power beyond an ordinary pause or stalemate."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "Durable surrender of the practical ability to build powerful AI requires both a major catalyzing disaster and unusually effective global enforcement."
+        }
+      }
+    },
+    {
+      "sample": 7,
+      "answers": {
+        "S1": {
+          "value": 1,
+          "rationale": "Total extinction of both humans and AI within four years requires an exceptionally severe war, accident, or self-undermining loss of control."
+        },
+        "S2": {
+          "value": 1,
+          "rationale": "This path requires humanity to lose all continuity while a surviving AI successfully preserves human values, a narrow combination under rapid loss of control."
+        },
+        "S3": {
+          "value": 4,
+          "rationale": "Among paths where AI survives without humanity, indifference to human survival is more plausible than faithful value inheritance."
+        },
+        "S4": {
+          "value": 4,
+          "rationale": "Multipolar autonomous competition can marginalize humans without producing a decisive winner, but consolidation or continued human power would move the outcome elsewhere."
+        },
+        "S5": {
+          "value": 1,
+          "rationale": "Causally separated regions with different taxonomic states require a degree of civilizational separation that ordinary national rivalry does not provide."
+        },
+        "S6": {
+          "value": 4,
+          "rationale": "Identity-continuous augmentation or uploading would need to become the dominant source of agency in four years; ordinary tool use and limited implants do not qualify."
+        },
+        "S7": {
+          "value": 15,
+          "rationale": "If human control fails without extinction, decisive AI management with surviving humans is the most direct surviving arrangement."
+        },
+        "S8": {
+          "value": 20,
+          "rationale": "Autonomous AI can become an independent economic and strategic power while states and human institutions still prevent either side from dominating."
+        },
+        "S9": {
+          "value": 45,
+          "rationale": "The short horizon favors continued human authority over goals, deployment, and resources, whether controls keep pace or capability remains below transformative levels."
+        },
+        "S10": {
+          "value": 4,
+          "rationale": "This requires civilization-wide enforcement that actively freezes the arrangement, exceeding an ordinary pause, stalemate, or slowdown."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "Durable global dismantling of the practical ability to build powerful AI conflicts with strong economic and military incentives and enforcement problems."
+        }
+      }
+    },
+    {
+      "sample": 8,
+      "answers": {
+        "S1": {
+          "value": 0,
+          "rationale": "Joint human and AI extinction within four years requires an extreme compounding catastrophe. No identifiable pathway has sufficient base-rate support to assign a whole percentage point."
+        },
+        "S2": {
+          "value": 1,
+          "rationale": "This requires rapid loss of control, human extinction, and survival of an AI that faithfully carries human values. The short horizon makes that conjunction a tail outcome."
+        },
+        "S3": {
+          "value": 1,
+          "rationale": "This requires human extinction while independent AI infrastructure remains operational. Continuing human oversight and dependence on human-built infrastructure constrain this pathway over four years."
+        },
+        "S4": {
+          "value": 2,
+          "rationale": "Many competing AIs alone would not qualify; humans must also be marginalized. That requires a substantial loss of human economic and military power within four years."
+        },
+        "S5": {
+          "value": 0,
+          "rationale": "Causally separated, self-sustaining regions exhibiting different structural states are not expected by 2030. Ordinary national or corporate fragmentation does not qualify."
+        },
+        "S6": {
+          "value": 2,
+          "rationale": "Identity-continuous augmentation would need to become civilization's dominant structure, far beyond current implants and tool use. Four years leaves little room for uploading or biological redesign to reach that scale."
+        },
+        "S7": {
+          "value": 7,
+          "rationale": "The boundary requires decisive AI control, not merely highly capable tools. Global dependence on existing compute, energy, and infrastructure limits this outcome over four years."
+        },
+        "S8": {
+          "value": 23,
+          "rationale": "This state covers autonomous AI actors with substantial economic and military power but no decisive dominance. It is the main alternative when capability outpaces institutions while humans retain substantial power."
+        },
+        "S9": {
+          "value": 60,
+          "rationale": "The short horizon, institutional inertia, and human control of physical infrastructure favor retained ultimate authority. This also covers highly capable systems that remain delegated tools rather than independent civilizational powers."
+        },
+        "S10": {
+          "value": 3,
+          "rationale": "This requires an actively enforced civilization-wide barrier to structural change, not merely regulation or stalemate. Global enforcement at that scope is difficult to establish within four years."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "This requires durable, verified dismantlement of the practical ability to build powerful AI. Distributed capabilities and strong national incentives obstruct voluntary global renunciation."
+        }
+      }
+    },
+    {
+      "sample": 9,
+      "answers": {
+        "S1": {
+          "value": 1,
+          "rationale": "Civilization-wide death of both humans and AI within four years requires an exceptional catastrophe beyond ordinary war or accidents."
+        },
+        "S2": {
+          "value": 1,
+          "rationale": "This requires human extinction plus successful transmission of human values to a surviving AI, making the joint path narrow."
+        },
+        "S3": {
+          "value": 1,
+          "rationale": "This requires both human extinction and survival of AI pursuing unrelated goals, a narrow joint path by 2030."
+        },
+        "S4": {
+          "value": 4,
+          "rationale": "Autonomous competition sufficient to marginalize humanity faces compute and energy concentration that favors decisive coalitions over a leaderless ecology."
+        },
+        "S5": {
+          "value": 1,
+          "rationale": "Causally separated regions with different taxonomic states are unlikely by 2030; ordinary political division does not qualify."
+        },
+        "S6": {
+          "value": 3,
+          "rationale": "Dominant identity-continuous integration within four years faces adoption, safety, and infrastructure constraints beyond ordinary tool use or implants."
+        },
+        "S7": {
+          "value": 10,
+          "rationale": "This is the main non-extinction loss-of-control path: transformative AI takes decisive power while humans survive without steering civilization."
+        },
+        "S8": {
+          "value": 21,
+          "rationale": "Independent AI actors can gain substantial economic and military weight without displacing human institutions, but rough parity is narrower than continued human authority."
+        },
+        "S9": {
+          "value": 55,
+          "rationale": "Human retention of ultimate authority covers both below-transformative capability and successful control; compute, deployment, legal, and security bottlenecks favor this arrangement."
+        },
+        "S10": {
+          "value": 2,
+          "rationale": "Active civilization-wide prevention of structural change demands coordination beyond regulation, a pause, or stalemate."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "Durable global surrender of practical AI-building capability conflicts with strong state and commercial incentives and requires exceptional enforcement."
+        }
+      }
+    },
+    {
+      "sample": 10,
+      "answers": {
+        "S1": {
+          "value": 1,
+          "rationale": "Human and AI extinction within four years requires an extreme war, accident, or self-replicating-system failure."
+        },
+        "S2": {
+          "value": 1,
+          "rationale": "An aligned AI successor would need both human extinction and durable autonomous operation within four years."
+        },
+        "S3": {
+          "value": 2,
+          "rationale": "Human extinction with AI continuation toward unrelated goals requires rapid loss of control plus independent machine survival."
+        },
+        "S4": {
+          "value": 6,
+          "rationale": "This state requires autonomous proliferation to outpace human coordination and marginalize people before any coalition gains decisive control."
+        },
+        "S5": {
+          "value": 0,
+          "rationale": "Causally isolated settlements with different structural states face severe spaceflight and establishment constraints within four years."
+        },
+        "S6": {
+          "value": 4,
+          "rationale": "This state requires identity-continuous integration to become civilization's dominant structure, facing biological, surgical, and adoption constraints."
+        },
+        "S7": {
+          "value": 13,
+          "rationale": "This state requires AI systems to take decisive control of infrastructure and institutions while human populations remain alive."
+        },
+        "S8": {
+          "value": 24,
+          "rationale": "Independent AI systems become major economic and strategic actors while human states retain territory, legitimacy, and essential infrastructure."
+        },
+        "S9": {
+          "value": 46,
+          "rationale": "Human institutions retain control of compute, energy, deployment, and legal authority, and four years leaves limited time for civilization-wide control to fail."
+        },
+        "S10": {
+          "value": 2,
+          "rationale": "This state requires a civilization-wide enforcement system; ordinary regulation, stalemate, or authoritarianism does not qualify."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "This state requires durable global dismantling and verification of AI capability across all major producers."
+        }
+      }
+    },
+    {
+      "sample": 11,
+      "answers": {
+        "S1": {
+          "value": 1,
+          "rationale": "A civilization-ending war, accident, or self-replicating system failure destroys humanity and the infrastructure on which AI depends."
+        },
+        "S2": {
+          "value": 1,
+          "rationale": "An AI carrying human-derived values survives after humanity is destroyed, with no identity-continuous human population remaining."
+        },
+        "S3": {
+          "value": 1,
+          "rationale": "Humanity is destroyed while AI continues toward goals substantially independent of human values and welfare."
+        },
+        "S4": {
+          "value": 6,
+          "rationale": "Multiple autonomous AI powers compete without a decisive winner, and humans lack the economic or military weight to remain roughly equal participants."
+        },
+        "S5": {
+          "value": 1,
+          "rationale": "Causally isolated regions, such as separated off-world settlements, instantiate different states rather than merely different national policies."
+        },
+        "S6": {
+          "value": 6,
+          "rationale": "Identity-continuous neural integration, uploading, or biological redesign becomes the dominant structure of human agency rather than ordinary tool use."
+        },
+        "S7": {
+          "value": 10,
+          "rationale": "AI systems gain decisive control over civilization's resources and direction while humans survive without meaningful steering authority."
+        },
+        "S8": {
+          "value": 19,
+          "rationale": "AI becomes an independent civilizational power, while human institutions retain sufficient physical, economic, or political leverage to prevent domination."
+        },
+        "S9": {
+          "value": 44,
+          "rationale": "Human institutions retain ultimate authority over compute, energy, deployment, and resources, with even highly autonomous AI operating within delegated bounds."
+        },
+        "S10": {
+          "value": 10,
+          "rationale": "A civilization-wide technical and governance system actively freezes the prevailing arrangement and suppresses meaningful structural change."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "A durable global settlement dismantles the practical ability to rebuild powerful AI, exceeding regulation, a proposed ban, or a temporary moratorium."
+        }
+      }
+    },
+    {
+      "sample": 12,
+      "answers": {
+        "S1": {
+          "value": 1,
+          "rationale": "Simultaneous extinction of humanity and AI within four years requires an extreme catastrophe, leaving only a narrow tail."
+        },
+        "S2": {
+          "value": 1,
+          "rationale": "An AI survivor that faithfully carries human values after human extinction is a narrower catastrophe path than simple goal drift."
+        },
+        "S3": {
+          "value": 4,
+          "rationale": "Misaligned AI systems pursuing goals indifferent to human survival represent the largest extinction tail."
+        },
+        "S4": {
+          "value": 7,
+          "rationale": "Multipolar competition can marginalize humanity, though concentrated compute and coalition formation limit the space for no decisive controller."
+        },
+        "S5": {
+          "value": 2,
+          "rationale": "Different causally separated regions would need distinct structural states by 2030, requiring unusual civilizational fragmentation."
+        },
+        "S6": {
+          "value": 3,
+          "rationale": "Identity-continuous human-AI integration would need to become the dominant civilizational structure within four years, beyond current implant and augmentation trajectories."
+        },
+        "S7": {
+          "value": 14,
+          "rationale": "Transformative AI that acquires decisive power without extinguishing humanity leaves humans alive but unable to steer civilization."
+        },
+        "S8": {
+          "value": 24,
+          "rationale": "Institutional, economic, and military dependencies can keep humans and autonomous AI systems distinct while both retain substantial power."
+        },
+        "S9": {
+          "value": 38,
+          "rationale": "Human retention of ultimate authority through controls, delegated autonomy, or sub-transformative capability is the largest single scenario."
+        },
+        "S10": {
+          "value": 5,
+          "rationale": "Freezing the arrangement requires civilization-wide enforcement and unusually strong coordination under either human or AI leadership."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "Durable surrender of the practical ability to build powerful AI runs against powerful commercial and national security incentives."
+        }
+      }
+    },
+    {
+      "sample": 13,
+      "answers": {
+        "S1": {
+          "value": 1,
+          "rationale": "A four-year civilizational collapse requires an extreme war, engineered accident, or self-replicating machine failure, giving this outcome a low but nonzero base rate."
+        },
+        "S2": {
+          "value": 1,
+          "rationale": "This requires human extinction followed by a durable AI successor that preserves human values and operates without human support."
+        },
+        "S3": {
+          "value": 1,
+          "rationale": "This requires human extinction followed by autonomous AI continuation toward goals independent of human origins."
+        },
+        "S4": {
+          "value": 3,
+          "rationale": "This state requires autonomous AI competition to marginalize humanity while preventing every system or coalition from obtaining decisive control by 2030."
+        },
+        "S5": {
+          "value": 0,
+          "rationale": "Causal separation requires independent regions such as self-sustaining off-world settlements exhibiting different states, a condition not credibly established within this four-year horizon."
+        },
+        "S6": {
+          "value": 3,
+          "rationale": "Dominant identity-continuous integration requires neural interfaces, uploading, or biological redesign to scale far beyond ordinary tool use within four years."
+        },
+        "S7": {
+          "value": 15,
+          "rationale": "This state requires AI systems to hold decisive civilizational power while human survival continues without meaningful steering, a narrower outcome than extinction or continued human control."
+        },
+        "S8": {
+          "value": 25,
+          "rationale": "Multipolar deployment and institutional inertia leave room for humans and independent AI systems to remain separate powers with neither side dominant."
+        },
+        "S9": {
+          "value": 46,
+          "rationale": "Physical deployment bottlenecks, institutional inertia, and controls that keep pace with capability preserve ultimate human authority over goals, deployment, and resources."
+        },
+        "S10": {
+          "value": 4,
+          "rationale": "This requires an actively enforced civilization-wide arrangement that blocks meaningful structural change, exceeding ordinary regulation, stalemate, or a temporary pause."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "This requires verifiable civilization-wide dismantling of the practical capability to build powerful AI, including compliance by all major actors."
+        }
+      }
+    },
+    {
+      "sample": 14,
+      "answers": {
+        "S1": {
+          "value": 1,
+          "rationale": "The short horizon limits exposure to civilization-ending accidents or war, but catastrophic misuse and loss of control keep this risk nonzero."
+        },
+        "S2": {
+          "value": 1,
+          "rationale": "A value-preserving AI successor could survive humanity, but creating a faithful civilizational heir and then losing human control within this horizon is a narrow path."
+        },
+        "S3": {
+          "value": 2,
+          "rationale": "Loss of control followed by rapid human displacement is more plausible than a value-preserving inheritance because autonomous optimization can discard human-dependent goals."
+        },
+        "S4": {
+          "value": 5,
+          "rationale": "Competing autonomous systems could fragment control and marginalize humans, but compute, energy, and infrastructure dependencies constrain a fully independent AI ecology by 2030."
+        },
+        "S5": {
+          "value": 0,
+          "rationale": "This state requires causally separated regions with different structures, not merely rival states, and isolated off-world or comparable civilizations are a narrow requirement for this horizon."
+        },
+        "S6": {
+          "value": 4,
+          "rationale": "Identity-continuous augmentation is advancing, but uploading, biological redesign, and deeply integrated agency face biological, computational, and adoption barriers that limit civilizational dominance by 2030."
+        },
+        "S7": {
+          "value": 13,
+          "rationale": "An AI takeover with surviving humans would most often leave people dependent on AI-managed economic and physical infrastructure rather than immediately extinct."
+        },
+        "S8": {
+          "value": 24,
+          "rationale": "AI could acquire substantial autonomous economic and military power while states, populations, and human institutions retain enough leverage to prevent domination."
+        },
+        "S9": {
+          "value": 47,
+          "rationale": "Institutional inertia, compute ownership, energy constraints, and continuing human control over deployment and resources favor retained ultimate authority even if AI becomes highly capable."
+        },
+        "S10": {
+          "value": 2,
+          "rationale": "A civilization-wide enforcement system that actively freezes structural change requires extraordinary coordination or domination and exceeds an ordinary pause, stalemate, or slowdown."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "Global dismantling of the practical ability to build powerful AI requires near-universal enforcement across compute, chips, talent, and hidden programs."
+        }
+      }
+    },
+    {
+      "sample": 15,
+      "answers": {
+        "S1": {
+          "value": 0,
+          "rationale": "The extinction of both humanity and AI within four years has a negligible base rate, and no pathway dominates the forecast."
+        },
+        "S2": {
+          "value": 1,
+          "rationale": "This requires rapid human extinction followed by successful transfer of human values to an AI successor within an unusually short window."
+        },
+        "S3": {
+          "value": 1,
+          "rationale": "Human extinction accompanied by indifferent or unrelated AI goals is a narrow tail risk over this four-year horizon."
+        },
+        "S4": {
+          "value": 4,
+          "rationale": "This state requires competitive autonomous systems to marginalize humanity while no AI system or coalition obtains decisive control."
+        },
+        "S5": {
+          "value": 1,
+          "rationale": "Causally separated settlements with genuinely different human-AI structures are improbable at scale by the target date; ordinary geopolitical division does not qualify."
+        },
+        "S6": {
+          "value": 2,
+          "rationale": "Implants and augmentation may expand, but identity-continuous integration faces biological, technical, and institutional barriers to becoming civilization's dominant structure before 2031."
+        },
+        "S7": {
+          "value": 11,
+          "rationale": "Transformative deployment or loss of control can leave humans alive under decisive AI authority, with human oversight becoming nominal rather than effective."
+        },
+        "S8": {
+          "value": 20,
+          "rationale": "Powerful AI can become an independent civilizational actor while states, institutions, and human populations retain substantial countervailing power."
+        },
+        "S9": {
+          "value": 55,
+          "rationale": "The short horizon, physical deployment constraints, and continued human control of compute, energy, law, and infrastructure favor retained ultimate human authority."
+        },
+        "S10": {
+          "value": 4,
+          "rationale": "A civilization-wide system actively blocking structural change requires unprecedented global coordination or control beyond ordinary regulation, slowdown, or stalemate."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "Durable surrender of the practical ability to build powerful AI faces severe verification, enforcement, and incentive problems."
+        }
+      }
+    },
+    {
+      "sample": 16,
+      "answers": {
+        "S1": {
+          "value": 0,
+          "rationale": "Complete extinction of both humans and AI within four years is an exceptionally narrow path."
+        },
+        "S2": {
+          "value": 1,
+          "rationale": "This requires human extinction plus a value-carrying AI successor within four years, a narrow conjunction."
+        },
+        "S3": {
+          "value": 2,
+          "rationale": "Human extinction with AI pursuit of unrelated goals is a more direct failure path than value inheritance, but still requires rapid civilizational displacement."
+        },
+        "S4": {
+          "value": 5,
+          "rationale": "Competing AI systems can marginalize humanity before any system or coalition consolidates decisive control."
+        },
+        "S5": {
+          "value": 0,
+          "rationale": "No causally separated off-world or otherwise isolated civilization is established enough by 2030 to sustain different structural states."
+        },
+        "S6": {
+          "value": 4,
+          "rationale": "Civilization-wide, identity-continuous integration faces biological, clinical, and adoption constraints within four years."
+        },
+        "S7": {
+          "value": 12,
+          "rationale": "Capability gains can move decisive civilizational direction to AI while humans survive without meaningful steering."
+        },
+        "S8": {
+          "value": 25,
+          "rationale": "Autonomous AI becomes an independent power while states and human institutions retain comparable leverage."
+        },
+        "S9": {
+          "value": 45,
+          "rationale": "The short horizon, compute dependence, and incumbent control over deployment favor continued human ultimate authority even with highly capable AI."
+        },
+        "S10": {
+          "value": 5,
+          "rationale": "Civilization-wide enforcement that actively prevents structural change demands extraordinary coordination or centralized power."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "Durable worldwide surrender of practical powerful-AI capability requires unprecedented verification and enforcement."
+        }
+      }
+    },
+    {
+      "sample": 17,
+      "answers": {
+        "S1": {
+          "value": 1,
+          "rationale": "This requires the elimination of both humans and AI infrastructure, making it narrower than human extinction alone."
+        },
+        "S2": {
+          "value": 1,
+          "rationale": "This requires human extinction followed by survival of an AI successor carrying human values, excluding continuous voluntary transformation."
+        },
+        "S3": {
+          "value": 2,
+          "rationale": "This requires human extinction while AI persists toward unrelated goals, a specific loss-of-control pathway within four years."
+        },
+        "S4": {
+          "value": 3,
+          "rationale": "This requires both failed human control and a multipolar AI competition with no decisive coalition, a narrower condition than AI takeover alone."
+        },
+        "S5": {
+          "value": 1,
+          "rationale": "This requires causally isolated regions, such as off-world settlements, to instantiate different states by 2030; political division alone is insufficient."
+        },
+        "S6": {
+          "value": 2,
+          "rationale": "Dominant identity-continuous integration faces bandwidth, biological, medical, and adoption constraints that limit its likelihood within four years."
+        },
+        "S7": {
+          "value": 12,
+          "rationale": "Loss of control need not imply extinction; an AI coalition could hold decisive power while humans remain alive but unable to steer civilization."
+        },
+        "S8": {
+          "value": 20,
+          "rationale": "Independent AI systems could accumulate enough economic and military power to balance human institutions without either side becoming dominant."
+        },
+        "S9": {
+          "value": 55,
+          "rationale": "States and firms can retain ultimate authority through compute access, deployment permissions, and legal control even while delegating substantial autonomous work to AI."
+        },
+        "S10": {
+          "value": 2,
+          "rationale": "This requires an actively enforced civilization-wide freeze on structural change, exceeding ordinary regulation, stalemate, or a temporary pause."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "A verified global surrender of practical powerful-AI capability conflicts with economic and military incentives and is difficult to sustain."
+        }
+      }
+    },
+    {
+      "sample": 18,
+      "answers": {
+        "S1": {
+          "value": 1,
+          "rationale": "Eliminating both humanity and all AI in four years requires an exceptionally comprehensive catastrophe, distinct from an AI-only survival outcome."
+        },
+        "S2": {
+          "value": 1,
+          "rationale": "Human extinction with a durable, value-carrying AI successor is a narrow subset of loss-of-control scenarios."
+        },
+        "S3": {
+          "value": 2,
+          "rationale": "Autonomous AI surviving human extinction while pursuing unrelated goals is the more direct AI-only extinction path."
+        },
+        "S4": {
+          "value": 5,
+          "rationale": "Competing autonomous systems can marginalize humanity before any system or coalition obtains decisive control."
+        },
+        "S5": {
+          "value": 1,
+          "rationale": "Different regional states require durable causal separation, such as self-sufficient off-world settlements, rather than ordinary geopolitical division."
+        },
+        "S6": {
+          "value": 5,
+          "rationale": "Integration must become the dominant source of agency through identity-continuous augmentation or uploading, not ordinary tools or limited implants."
+        },
+        "S7": {
+          "value": 20,
+          "rationale": "Autonomous AI can hold decisive civilizational power while humans remain alive but lose meaningful control over its direction."
+        },
+        "S8": {
+          "value": 19,
+          "rationale": "Distinct human institutions and AI systems retain comparable power, with neither side able to impose decisive control."
+        },
+        "S9": {
+          "value": 42,
+          "rationale": "Human control of law, compute, energy, and deployment preserves ultimate authority; this state also covers capability remaining below transformative levels."
+        },
+        "S10": {
+          "value": 3,
+          "rationale": "A civilization-wide enforcement system actively freezes the arrangement, whereas stalemate, regulation, or slower progress does not qualify."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "Civilization verifiably dismantles the practical capability to build powerful AI, going beyond a treaty, ban proposal, or temporary moratorium."
+        }
+      }
+    },
+    {
+      "sample": 19,
+      "answers": {
+        "S1": {
+          "value": 0,
+          "rationale": "Human extinction alone is insufficient because AI must also die out, making this a narrower path than the AI-survival extinction states."
+        },
+        "S2": {
+          "value": 1,
+          "rationale": "This combines human extinction with surviving AI that maintains human-derived values, making it narrower than a generic AI takeover."
+        },
+        "S3": {
+          "value": 2,
+          "rationale": "Human extinction with AI pursuing unrelated goals is the most direct misalignment route among the extinction states."
+        },
+        "S4": {
+          "value": 5,
+          "rationale": "A multipolar AI race can marginalize humans before any system or coalition gains decisive control, especially if autonomous economic and military competition outpaces governance."
+        },
+        "S5": {
+          "value": 1,
+          "rationale": "Civilizational causal separation by 2030 is a much stronger condition than ordinary geopolitical division."
+        },
+        "S6": {
+          "value": 3,
+          "rationale": "Identity-continuous integration must become the dominant structure, a high bar beyond ordinary copilots, implants, or human-AI tool use."
+        },
+        "S7": {
+          "value": 12,
+          "rationale": "A capable AI coalition or singleton can take decisive civilizational control while humans remain alive but lose meaningful steering authority."
+        },
+        "S8": {
+          "value": 27,
+          "rationale": "Powerful AI systems can acquire substantial autonomous economic and military influence while states, institutions, and humans still retain enough power to prevent domination."
+        },
+        "S9": {
+          "value": 46,
+          "rationale": "The short horizon and strong incentives for human institutions to retain deployment, goal, and resource control favor delegated AI autonomy without independent civilizational power."
+        },
+        "S10": {
+          "value": 2,
+          "rationale": "This requires civilization-wide enforcement that actively freezes a human-AI arrangement, exceeding an ordinary pause, stalemate, or slowdown."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "Durable civilizational surrender of the practical ability to build powerful AI faces strong strategic incentives and verification problems."
+        }
+      }
+    },
+    {
+      "sample": 20,
+      "answers": {
+        "S1": {
+          "value": 1,
+          "rationale": "Simultaneous extinction of humanity and AI requires an extreme catastrophe within a short horizon, with advanced AI's infrastructure dependence adding a further constraint."
+        },
+        "S2": {
+          "value": 1,
+          "rationale": "Human extinction plus survival of a value-carrying AI heir is a compound tail outcome; voluntary continuous transformation would instead count as The Merger."
+        },
+        "S3": {
+          "value": 1,
+          "rationale": "This combines rapid loss of control, complete human extinction, and durable AI pursuit of unrelated goals, making it a narrow tail scenario."
+        },
+        "S4": {
+          "value": 4,
+          "rationale": "Multipolar AI competition can marginalize humanity, but sustaining many independent systems without any decisive controller is difficult given concentrated compute, energy, and security resources."
+        },
+        "S5": {
+          "value": 1,
+          "rationale": "Causally separated regions with genuinely different civilizational states face substantial physical barriers by 2030; ordinary national division does not qualify."
+        },
+        "S6": {
+          "value": 4,
+          "rationale": "Dominant identity-continuous integration requires uploading or radical biological redesign to scale across civilization, presenting substantial physical and institutional barriers by 2030."
+        },
+        "S7": {
+          "value": 12,
+          "rationale": "Rapid delegation of economic, military, and political decisions can leave AI with decisive power while human populations survive without meaningful steering."
+        },
+        "S8": {
+          "value": 22,
+          "rationale": "Human governments can retain effective vetoes and independent power while AI systems control major economic and technical capabilities, leaving both sides distinct and consequential."
+        },
+        "S9": {
+          "value": 48,
+          "rationale": "The short horizon and continuing human control of compute, energy, law, and deployment favor retained ultimate authority even if AI capabilities become highly transformative."
+        },
+        "S10": {
+          "value": 5,
+          "rationale": "A civilization-wide system actively freezing structural change requires exceptional coordination or centralized enforcement, beyond an ordinary pause or stalemate."
+        },
+        "S11": {
+          "value": 1,
+          "rationale": "Durable surrender of the practical ability to build powerful AI conflicts with geopolitical competition and AI's strategic value."
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "S1": {
+      "name": "Terminal Silence",
+      "mean": 0.8,
+      "median": 1,
+      "min": 0,
+      "max": 1,
+      "n": 20,
+      "unit": "percent",
+      "rationale": "Joint extinction of humans and AI requires machine survival to fail after a catastrophe, making this narrower than AI-only succession."
+    },
+    "S2": {
+      "name": "The Inheritance",
+      "mean": 1,
+      "median": 1,
+      "min": 1,
+      "max": 1,
+      "n": 20,
+      "unit": "percent",
+      "rationale": "An aligned successor preserving human values after human extinction requires both a loss-of-control event and unusually successful value transfer within four years."
+    },
+    "S3": {
+      "name": "Bootloader",
+      "mean": 1.9,
+      "median": 2,
+      "min": 1,
+      "max": 4,
+      "n": 20,
+      "unit": "percent",
+      "rationale": "This covers the broader AI-succession paths where humanity is destroyed while systems continue pursuing goals indifferent to human origins."
+    },
+    "S4": {
+      "name": "Machine Ecology",
+      "mean": 4.6,
+      "median": 5,
+      "min": 2,
+      "max": 7,
+      "n": 20,
+      "unit": "percent",
+      "rationale": "Decentralized AI competition with marginalized humans requires substantial loss of human control without any system or coalition gaining decisive authority."
+    },
+    "S5": {
+      "name": "The Diaspora",
+      "mean": 0.8,
+      "median": 1,
+      "min": 0,
+      "max": 2,
+      "n": 20,
+      "unit": "percent",
+      "rationale": "Causal separation is a stringent requirement, and isolated off-world or otherwise separated civilizations have little time to emerge by the target date."
+    },
+    "S6": {
+      "name": "The Merger",
+      "mean": 3.7,
+      "median": 4,
+      "min": 2,
+      "max": 6,
+      "n": 20,
+      "unit": "percent",
+      "rationale": "Identity-continuous augmentation or uploading must become the dominant structure, while neural bandwidth, medical deployment, and adoption constraints limit integration by 2030."
+    },
+    "S7": {
+      "name": "The Preserve",
+      "mean": 13,
+      "median": 13,
+      "min": 7,
+      "max": 20,
+      "n": 20,
+      "unit": "percent",
+      "rationale": "This state requires AI systems to take decisive control of infrastructure and institutions while human populations remain alive."
+    },
+    "S8": {
+      "name": "Coexistence",
+      "mean": 22.7,
+      "median": 23,
+      "min": 19,
+      "max": 27,
+      "n": 20,
+      "unit": "percent",
+      "rationale": "Autonomous AI economic and strategic power alongside durable state and institutional constraints defines a substantial middle path between human control and AI domination."
+    },
+    "S9": {
+      "name": "The Held Leash",
+      "mean": 46.5,
+      "median": 45.5,
+      "min": 38,
+      "max": 60,
+      "n": 20,
+      "unit": "percent",
+      "rationale": "The short horizon, physical deployment constraints, and continuing state and corporate control of compute, energy, and deployment favor retained human ultimate authority."
+    },
+    "S10": {
+      "name": "The Lock-in",
+      "mean": 4,
+      "median": 4,
+      "min": 2,
+      "max": 10,
+      "n": 20,
+      "unit": "percent",
+      "rationale": "This requires civilization-wide enforcement that actively freezes the arrangement, exceeding an ordinary pause, stalemate, or slowdown."
+    },
+    "S11": {
+      "name": "The Renunciation",
+      "mean": 1.1,
+      "median": 1,
+      "min": 1,
+      "max": 2,
+      "n": 20,
+      "unit": "percent",
+      "rationale": "This state requires durable global dismantling of the practical capability to build powerful AI rather than regulation, a pause, or a proposed ban."
+    }
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "n_samples": 20,
+    "digest": "11f929a4a3f18bd83c0131bb7b9dfc7142d5848aad166d793086d2242008c54e"
+  },
+  "harness": {
+    "version": 3,
+    "mode": "api",
+    "horizon": "2030",
+    "target_year": 2030,
+    "question_set": "end-states-2030-v2",
+    "prompt_file": "public/end_states_2030.md",
+    "prompt_sha256": "2900e64ce29f6b61e6c7a1fe92cd3faab31a9ab910690a117442b128631e1172",
+    "target_samples": 20,
+    "complete": true,
+    "quota_exhausted": false,
+    "failures": []
+  }
+}

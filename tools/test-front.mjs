@@ -58,9 +58,9 @@ test('every year carries the published figures', () => {
     assert.equal(aggregate.labs, published.aggregate.lab_count);
     aggregate.p.forEach((value, index) => {
       const source = Number(published.aggregate.unrounded_lab_balanced_probabilities[index + 1]);
-      assert.ok(Math.abs(value - source) <= 0.05 + 1e-9, `${horizon} future ${index + 1}: ${value} against ${source}`);
+      assert.equal(value, source, `${horizon} future ${index + 1} is carried unrounded, so the page rounds only once`);
     });
-    assert.ok(Math.abs(sum(aggregate.p) - 100) <= 0.6, `${horizon} all-labs figures sum to about 100`);
+    assert.ok(Math.abs(sum(aggregate.p) - 100) < 1e-6, `${horizon} all-labs figures sum to 100`);
     for (const model of published.models) {
       const entry = front.models.find(candidate => candidate.id === model.api_model_id);
       assert.ok(entry?.h[horizon], `${model.api_model_id} has ${horizon}`);
@@ -130,6 +130,24 @@ test('the headline names the group the published figures put first, with its fig
     const stated = Number(text(copy.dek(h)).match(/that is (\d+) of 100 points/)[1]);
     assert.ok(Math.abs(stated - totals[top]) < 1, `${h}: the dek says ${stated}, the export says ${totals[top].toFixed(2)}`);
     assert.equal(sum(copy.allLabs(h)), 100, `${h}: the five figures total 100`);
+  }
+});
+
+test('the spare points go to the groups the published averages were closest to rounding up', () => {
+  for (const h of front.horizons) {
+    // Straight from the export: a group rounded down must never have been
+    // further past its whole number than a group rounded up.
+    const published = exported.datasets[h].aggregate.unrounded_lab_balanced_probabilities;
+    const groups = copy.allLabs(h).map((shown, i) => {
+      const exact = sum(front.groups[i].ids.map(id => Number(published[id])));
+      return { key: front.groups[i].key, shown, exact, past: exact - Math.floor(exact), up: shown > Math.floor(exact) };
+    });
+    for (const group of groups) assert.ok(Math.abs(group.shown - group.exact) < 1, `${h} ${group.key}: ${group.shown} against ${group.exact}`);
+    for (const down of groups.filter(group => !group.up)) {
+      for (const up of groups.filter(group => group.up)) {
+        assert.ok(down.past <= up.past + 1e-9, `${h}: ${up.key} (${up.exact.toFixed(2)}) was rounded up ahead of ${down.key} (${down.exact.toFixed(2)})`);
+      }
+    }
   }
 });
 

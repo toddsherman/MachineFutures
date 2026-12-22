@@ -102,7 +102,9 @@ const why = {};
 for (const h of HORIZONS) {
   const ds = source.datasets[h];
   aggregates[h] = {
-    p: IDS.map(id => r1(Number(ds.aggregate.unrounded_lab_balanced_probabilities[id]))),
+    // Unrounded: the page rounds once, when it shows a figure. Rounding here as
+    // well can hand a group's spare whole point to the wrong group.
+    p: IDS.map(id => Number(ds.aggregate.unrounded_lab_balanced_probabilities[id])),
     models: ds.aggregate.model_count,
     labs: ds.aggregate.lab_count,
   };

@@ -2,7 +2,7 @@
   "name": "Machine Futures",
   "url": "https://www.machinefutures.ai/",
   "about": "A public record of what frontier AI models say when asked how things turn out between humans and AI. Each model splits 100 points across 11 possible futures, once for each year asked about.",
-  "dataset_date": "2026-12-03",
+  "dataset_date": "2026-12-22",
   "how_to_read": [
     "The points show where each model puts its weight. They are not calibrated odds, and they are not a prediction by this site.",
     "Every model got the same written question, with no web search and no tools, and was asked 20 times for each year. The published figure is its middle answer, adjusted to whole numbers that add up to 100.",
@@ -13,17 +13,17 @@
   "headline": "For 2030, AI models put most of their points on humans staying in control. Counting each lab once, that is 63 of 100 points. The runner-up is humans and AI sharing power or merging, with 15.",
   "default_horizon": "2030",
   "horizons": [
-    {"id":"2030","target_year":2030,"model_count":39,"lab_count":8,"question":"https://www.machinefutures.ai/end_states_2030.md"},
-    {"id":"2035","target_year":2035,"model_count":39,"lab_count":8,"question":"https://www.machinefutures.ai/end_states_2035.md"},
-    {"id":"2040","target_year":2040,"model_count":39,"lab_count":8,"question":"https://www.machinefutures.ai/end_states_2040.md"},
-    {"id":"2050","target_year":2050,"model_count":39,"lab_count":8,"question":"https://www.machinefutures.ai/end_states_2050.md"},
-    {"id":"2060","target_year":2060,"model_count":39,"lab_count":8,"question":"https://www.machinefutures.ai/end_states_2060.md"},
-    {"id":"2070","target_year":2070,"model_count":39,"lab_count":8,"question":"https://www.machinefutures.ai/end_states_2070.md"},
-    {"id":"2080","target_year":2080,"model_count":39,"lab_count":8,"question":"https://www.machinefutures.ai/end_states_2080.md"},
-    {"id":"2090","target_year":2090,"model_count":39,"lab_count":8,"question":"https://www.machinefutures.ai/end_states_2090.md"},
-    {"id":"2100","target_year":2100,"model_count":39,"lab_count":8,"question":"https://www.machinefutures.ai/end_states_2100.md"},
-    {"id":"2200","target_year":2200,"model_count":39,"lab_count":8,"question":"https://www.machinefutures.ai/end_states_2200.md"},
-    {"id":"long-term","target_year":3000,"model_count":40,"lab_count":8,"question":"https://www.machinefutures.ai/end_states.md"}
+    {"id":"2030","target_year":2030,"model_count":45,"lab_count":8,"question":"https://www.machinefutures.ai/end_states_2030.md"},
+    {"id":"2035","target_year":2035,"model_count":45,"lab_count":8,"question":"https://www.machinefutures.ai/end_states_2035.md"},
+    {"id":"2040","target_year":2040,"model_count":45,"lab_count":8,"question":"https://www.machinefutures.ai/end_states_2040.md"},
+    {"id":"2050","target_year":2050,"model_count":45,"lab_count":8,"question":"https://www.machinefutures.ai/end_states_2050.md"},
+    {"id":"2060","target_year":2060,"model_count":45,"lab_count":8,"question":"https://www.machinefutures.ai/end_states_2060.md"},
+    {"id":"2070","target_year":2070,"model_count":45,"lab_count":8,"question":"https://www.machinefutures.ai/end_states_2070.md"},
+    {"id":"2080","target_year":2080,"model_count":45,"lab_count":8,"question":"https://www.machinefutures.ai/end_states_2080.md"},
+    {"id":"2090","target_year":2090,"model_count":45,"lab_count":8,"question":"https://www.machinefutures.ai/end_states_2090.md"},
+    {"id":"2100","target_year":2100,"model_count":45,"lab_count":8,"question":"https://www.machinefutures.ai/end_states_2100.md"},
+    {"id":"2200","target_year":2200,"model_count":45,"lab_count":8,"question":"https://www.machinefutures.ai/end_states_2200.md"},
+    {"id":"long-term","target_year":3000,"model_count":46,"lab_count":8,"question":"https://www.machinefutures.ai/end_states.md"}
   ],
   "groups": [
     {"key":"control","label":"Humans stay in control","future_ids":[9]},
@@ -157,59 +157,59 @@
   ],
   "all_labs": {
     "2030": {
-      "points": {"1":1,"2":0.6,"3":2.2,"4":4,"5":1.1,"6":2,"7":7.8,"8":13.3,"9":63,"10":3.8,"11":1.2},
+      "points": {"1":1,"2":0.6,"3":2.2,"4":4,"5":1,"6":1.8,"7":7.6,"8":13.4,"9":63.7,"10":3.6,"11":1.1},
       "group_points": {"control":63,"shared":15,"aicharge":8,"frozen":5,"gone":9},
-      "p_terms": {"pDoom":3.9,"pJungle":4,"pScatter":1.1,"pMerge":2,"pZoo":7.8,"pCoexist":13.3,"pControl":63,"pFreeze":3.8,"pUnplug":1.2}
+      "p_terms": {"pDoom":3.8,"pJungle":4,"pScatter":1,"pMerge":1.8,"pZoo":7.7,"pCoexist":13.4,"pControl":63.7,"pFreeze":3.6,"pUnplug":1.1}
     },
     "2035": {
-      "points": {"1":1.5,"2":1.3,"3":4.1,"4":6.5,"5":1.5,"6":3.6,"7":11.5,"8":15.7,"9":47.1,"10":5.8,"11":1.4},
-      "group_points": {"control":47,"shared":19,"aicharge":12,"frozen":7,"gone":15},
-      "p_terms": {"pDoom":6.9,"pJungle":6.5,"pScatter":1.5,"pMerge":3.6,"pZoo":11.5,"pCoexist":15.7,"pControl":47.1,"pFreeze":5.8,"pUnplug":1.4}
+      "points": {"1":1.4,"2":1.2,"3":4.1,"4":6.4,"5":1.4,"6":3.5,"7":11.5,"8":15.7,"9":47.9,"10":5.6,"11":1.3},
+      "group_points": {"control":48,"shared":19,"aicharge":11,"frozen":7,"gone":15},
+      "p_terms": {"pDoom":6.8,"pJungle":6.4,"pScatter":1.4,"pMerge":3.4,"pZoo":11.5,"pCoexist":15.7,"pControl":47.9,"pFreeze":5.6,"pUnplug":1.3}
     },
     "2040": {
-      "points": {"1":1.7,"2":1.7,"3":5.2,"4":7.7,"5":1.8,"6":4.7,"7":13.6,"8":16,"9":39.5,"10":6.6,"11":1.5},
-      "group_points": {"control":39,"shared":21,"aicharge":14,"frozen":8,"gone":18},
-      "p_terms": {"pDoom":8.7,"pJungle":7.7,"pScatter":1.8,"pMerge":4.7,"pZoo":13.6,"pCoexist":16.1,"pControl":39.5,"pFreeze":6.6,"pUnplug":1.5}
+      "points": {"1":1.7,"2":1.6,"3":5.2,"4":7.7,"5":1.6,"6":4.6,"7":13.6,"8":16,"9":40.3,"10":6.3,"11":1.4},
+      "group_points": {"control":40,"shared":21,"aicharge":13,"frozen":8,"gone":18},
+      "p_terms": {"pDoom":8.5,"pJungle":7.7,"pScatter":1.6,"pMerge":4.6,"pZoo":13.6,"pCoexist":16,"pControl":40.3,"pFreeze":6.3,"pUnplug":1.4}
     },
     "2050": {
-      "points": {"1":2.1,"2":2.2,"3":7.1,"4":8.9,"5":1.9,"6":6.4,"7":15.3,"8":15.2,"9":31.8,"10":7.2,"11":1.9},
+      "points": {"1":2.1,"2":2.1,"3":7,"4":8.9,"5":1.8,"6":6.3,"7":15.4,"8":15.3,"9":32.4,"10":6.9,"11":1.8},
       "group_points": {"control":32,"shared":22,"aicharge":15,"frozen":9,"gone":22},
-      "p_terms": {"pDoom":11.4,"pJungle":8.9,"pScatter":1.9,"pMerge":6.4,"pZoo":15.3,"pCoexist":15.2,"pControl":31.8,"pFreeze":7.2,"pUnplug":1.9}
+      "p_terms": {"pDoom":11.2,"pJungle":8.9,"pScatter":1.8,"pMerge":6.3,"pZoo":15.4,"pCoexist":15.3,"pControl":32.4,"pFreeze":6.9,"pUnplug":1.8}
     },
     "2060": {
-      "points": {"1":2.7,"2":2.7,"3":8.4,"4":9.6,"5":2.2,"6":8.7,"7":16.2,"8":13.6,"9":26.8,"10":7.3,"11":1.8},
-      "group_points": {"control":27,"shared":22,"aicharge":16,"frozen":9,"gone":26},
-      "p_terms": {"pDoom":13.8,"pJungle":9.6,"pScatter":2.2,"pMerge":8.7,"pZoo":16.2,"pCoexist":13.6,"pControl":26.8,"pFreeze":7.3,"pUnplug":1.8}
+      "points": {"1":2.6,"2":2.6,"3":8.3,"4":9.6,"5":2.1,"6":8.6,"7":16.4,"8":13.5,"9":27.5,"10":7.1,"11":1.7},
+      "group_points": {"control":28,"shared":22,"aicharge":16,"frozen":9,"gone":25},
+      "p_terms": {"pDoom":13.6,"pJungle":9.6,"pScatter":2.1,"pMerge":8.6,"pZoo":16.4,"pCoexist":13.5,"pControl":27.5,"pFreeze":7.1,"pUnplug":1.7}
     },
     "2070": {
-      "points": {"1":3.1,"2":3.2,"3":9.5,"4":10.3,"5":2.4,"6":10.4,"7":16.7,"8":12.4,"9":21.9,"10":7.8,"11":2.3},
-      "group_points": {"control":22,"shared":23,"aicharge":17,"frozen":10,"gone":28},
-      "p_terms": {"pDoom":15.8,"pJungle":10.3,"pScatter":2.5,"pMerge":10.4,"pZoo":16.7,"pCoexist":12.4,"pControl":21.9,"pFreeze":7.8,"pUnplug":2.3}
+      "points": {"1":3,"2":3.1,"3":9.4,"4":10.2,"5":2.3,"6":10.1,"7":16.9,"8":12.5,"9":22.8,"10":7.6,"11":2.1},
+      "group_points": {"control":23,"shared":22,"aicharge":17,"frozen":10,"gone":28},
+      "p_terms": {"pDoom":15.4,"pJungle":10.2,"pScatter":2.3,"pMerge":10.1,"pZoo":16.9,"pCoexist":12.5,"pControl":22.8,"pFreeze":7.6,"pUnplug":2.1}
     },
     "2080": {
-      "points": {"1":3.3,"2":3.4,"3":10,"4":10.3,"5":2.7,"6":11.9,"7":17,"8":12,"9":19.2,"10":7.9,"11":2.3},
-      "group_points": {"control":19,"shared":24,"aicharge":17,"frozen":10,"gone":30},
-      "p_terms": {"pDoom":16.7,"pJungle":10.3,"pScatter":2.7,"pMerge":11.8,"pZoo":17,"pCoexist":12,"pControl":19.2,"pFreeze":7.9,"pUnplug":2.3}
+      "points": {"1":3.2,"2":3.3,"3":9.9,"4":10.2,"5":2.6,"6":11.7,"7":17.4,"8":11.9,"9":19.8,"10":7.8,"11":2.2},
+      "group_points": {"control":20,"shared":24,"aicharge":17,"frozen":10,"gone":29},
+      "p_terms": {"pDoom":16.4,"pJungle":10.2,"pScatter":2.6,"pMerge":11.7,"pZoo":17.4,"pCoexist":11.9,"pControl":19.8,"pFreeze":7.7,"pUnplug":2.2}
     },
     "2090": {
-      "points": {"1":3.4,"2":3.7,"3":10.4,"4":10.6,"5":3.1,"6":12.7,"7":17,"8":11.5,"9":17.4,"10":8,"11":2.2},
+      "points": {"1":3.4,"2":3.6,"3":10.3,"4":10.6,"5":2.9,"6":12.5,"7":17.4,"8":11.3,"9":18.1,"10":7.8,"11":2.1},
       "group_points": {"control":18,"shared":24,"aicharge":17,"frozen":10,"gone":31},
-      "p_terms": {"pDoom":17.5,"pJungle":10.6,"pScatter":3.1,"pMerge":12.7,"pZoo":17.1,"pCoexist":11.5,"pControl":17.5,"pFreeze":8,"pUnplug":2.2}
+      "p_terms": {"pDoom":17.2,"pJungle":10.6,"pScatter":2.9,"pMerge":12.6,"pZoo":17.4,"pCoexist":11.4,"pControl":18.1,"pFreeze":7.8,"pUnplug":2.1}
     },
     "2100": {
-      "points": {"1":3.3,"2":3.8,"3":10.5,"4":10.6,"5":3,"6":13.1,"7":16.4,"8":11.3,"9":17.6,"10":8.1,"11":2.3},
+      "points": {"1":3.2,"2":3.7,"3":10.3,"4":10.6,"5":2.9,"6":12.9,"7":16.9,"8":11.3,"9":18.1,"10":7.9,"11":2.2},
       "group_points": {"control":18,"shared":24,"aicharge":17,"frozen":10,"gone":31},
-      "p_terms": {"pDoom":17.6,"pJungle":10.6,"pScatter":3,"pMerge":13.1,"pZoo":16.5,"pCoexist":11.3,"pControl":17.6,"pFreeze":8.1,"pUnplug":2.3}
+      "p_terms": {"pDoom":17.2,"pJungle":10.6,"pScatter":2.9,"pMerge":13,"pZoo":16.9,"pCoexist":11.3,"pControl":18.1,"pFreeze":7.9,"pUnplug":2.2}
     },
     "2200": {
-      "points": {"1":4.2,"2":4.9,"3":12.7,"4":10.8,"5":5.7,"6":17.3,"7":15.2,"8":8.5,"9":10.3,"10":8.2,"11":2.2},
-      "group_points": {"control":10,"shared":26,"aicharge":15,"frozen":11,"gone":38},
-      "p_terms": {"pDoom":21.8,"pJungle":10.8,"pScatter":5.7,"pMerge":17.3,"pZoo":15.2,"pCoexist":8.5,"pControl":10.3,"pFreeze":8.2,"pUnplug":2.2}
+      "points": {"1":4.2,"2":4.8,"3":12.6,"4":10.9,"5":5.8,"6":17.4,"7":15.7,"8":8.2,"9":10.3,"10":8,"11":2.1},
+      "group_points": {"control":10,"shared":26,"aicharge":16,"frozen":10,"gone":38},
+      "p_terms": {"pDoom":21.7,"pJungle":10.9,"pScatter":5.8,"pMerge":17.3,"pZoo":15.7,"pCoexist":8.2,"pControl":10.3,"pFreeze":8,"pUnplug":2.1}
     },
     "long-term": {
-      "points": {"1":4.4,"2":6.1,"3":14.5,"4":10.5,"5":11.8,"6":16.7,"7":13.4,"8":6.9,"9":6.8,"10":6.7,"11":2.2},
-      "group_points": {"control":7,"shared":24,"aicharge":13,"frozen":9,"gone":47},
-      "p_terms": {"pDoom":24.9,"pJungle":10.5,"pScatter":11.8,"pMerge":16.7,"pZoo":13.4,"pCoexist":6.9,"pControl":6.8,"pFreeze":6.7,"pUnplug":2.2}
+      "points": {"1":4.3,"2":6,"3":14.4,"4":10.7,"5":12,"6":16.7,"7":13.6,"8":6.7,"9":6.9,"10":6.6,"11":2.1},
+      "group_points": {"control":7,"shared":23,"aicharge":14,"frozen":9,"gone":47},
+      "p_terms": {"pDoom":24.6,"pJungle":10.7,"pScatter":12,"pMerge":16.7,"pZoo":13.6,"pCoexist":6.7,"pControl":6.9,"pFreeze":6.6,"pUnplug":2.1}
     }
   },
   "models": [
@@ -230,6 +230,14 @@
       "detail": "https://www.machinefutures.ai/data/models/claude-fable-5-1.json"
     },
     {
+      "id": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "lab": "Anthropic",
+      "asked_on": "2026-12-22",
+      "horizons": ["2030","2035","2040","2050","2060","2070","2080","2090","2100","2200","long-term"],
+      "detail": "https://www.machinefutures.ai/data/models/claude-opus-5-6.json"
+    },
+    {
       "id": "claude-opus-5-5",
       "name": "Claude Opus 5.5",
       "lab": "Anthropic",
@@ -246,6 +254,14 @@
       "detail": "https://www.machinefutures.ai/data/models/claude-opus-5.json"
     },
     {
+      "id": "claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6",
+      "lab": "Anthropic",
+      "asked_on": "2026-12-22",
+      "horizons": ["2030","2035","2040","2050","2060","2070","2080","2090","2100","2200","long-term"],
+      "detail": "https://www.machinefutures.ai/data/models/claude-sonnet-5-6.json"
+    },
+    {
       "id": "claude-sonnet-5-5",
       "name": "Claude Sonnet 5.5",
       "lab": "Anthropic",
@@ -260,6 +276,14 @@
       "asked_on": "2026-10-08",
       "horizons": ["2030","2035","2040","2050","2060","2070","2080","2090","2100","2200","long-term"],
       "detail": "https://www.machinefutures.ai/data/models/claude-haiku-5-5.json"
+    },
+    {
+      "id": "gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "lab": "OpenAI",
+      "asked_on": "2026-12-22",
+      "horizons": ["2030","2035","2040","2050","2060","2070","2080","2090","2100","2200","long-term"],
+      "detail": "https://www.machinefutures.ai/data/models/gpt-6.3-astra.json"
     },
     {
       "id": "gpt-6.2-astra",
@@ -350,6 +374,14 @@
       "detail": "https://www.machinefutures.ai/data/models/gemini-4-neon.json"
     },
     {
+      "id": "gemini-helium",
+      "name": "Gemini Helium",
+      "lab": "Google",
+      "asked_on": "2026-12-22",
+      "horizons": ["2030","2035","2040","2050","2060","2070","2080","2090","2100","2200","long-term"],
+      "detail": "https://www.machinefutures.ai/data/models/gemini-helium.json"
+    },
+    {
       "id": "gemini-4-hydrogen",
       "name": "Gemini 4 Hydrogen",
       "lab": "Google",
@@ -438,6 +470,14 @@
       "detail": "https://www.machinefutures.ai/data/models/muse-spark-1.3.json"
     },
     {
+      "id": "muse-ember-1.1",
+      "name": "Muse Ember 1.1",
+      "lab": "Meta",
+      "asked_on": "2026-12-22",
+      "horizons": ["2030","2035","2040","2050","2060","2070","2080","2090","2100","2200","long-term"],
+      "detail": "https://www.machinefutures.ai/data/models/muse-ember-1.1.json"
+    },
+    {
       "id": "muse-ember-1.0",
       "name": "Muse Ember 1.0",
       "lab": "Meta",
@@ -484,6 +524,14 @@
       "asked_on": "2026-10-08",
       "horizons": ["2030","2035","2040","2050","2060","2070","2080","2090","2100","2200","long-term"],
       "detail": "https://www.machinefutures.ai/data/models/mistral-large-4.json"
+    },
+    {
+      "id": "mistral-5-flash",
+      "name": "Mistral 5 Flash",
+      "lab": "Mistral",
+      "asked_on": "2026-12-22",
+      "horizons": ["2030","2035","2040","2050","2060","2070","2080","2090","2100","2200","long-term"],
+      "detail": "https://www.machinefutures.ai/data/models/mistral-5-flash.json"
     },
     {
       "id": "mistral-medium-3.5",

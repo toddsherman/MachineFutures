@@ -57,7 +57,7 @@ test('the files published for AI agents have no em dashes outside model and prom
 });
 
 test('the documentation has no em dashes', () => {
-  const docs = ['README.md', 'data/README.md', 'runs/README.md', 'archive/README.md',
+  const docs = ['README.md', 'requirements.md', 'decisions.md', 'open_questions.md', 'data/README.md', 'runs/README.md', 'archive/README.md',
     ...readdirSync(join(root, 'docs')).filter(file => file.endsWith('.md')).map(file => `docs/${file}`),
     ...readdirSync(join(root, 'docs/sweeps')).filter(file => file.endsWith('.md')).map(file => `docs/sweeps/${file}`)];
   const found = docs.flatMap(file => where(file, read(file)));

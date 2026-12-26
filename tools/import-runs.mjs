@@ -334,7 +334,7 @@ ${HORIZON_IDS.map(horizon => emitDataset(horizon, datasets[horizon])).join(',\n'
 let data = readFileSync(dataPath, 'utf8');
 const endStateMarker = /(\/\* BEGIN IMPORTED END-STATE RUNS[\s\S]*?\*\/\n)[\s\S]*?(\n\s*\/\* END IMPORTED END-STATE RUNS \*\/)/;
 if (!endStateMarker.test(data)) { console.error('✗ IMPORTED END-STATE RUNS markers not found in public/data.js'); process.exit(1); }
-data = data.replace(endStateMarker, `$1  ${generatedBlock}$2`);
+data = data.replace(endStateMarker, (_, open, close) => `${open}  ${generatedBlock}${close}`);
 
 // Migrate the old generated footer once. Subsequent imports only need to
 // refresh the declaration above, but accepting both shapes keeps generation

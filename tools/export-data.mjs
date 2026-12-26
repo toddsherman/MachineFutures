@@ -8,50 +8,60 @@
 //
 // Usage: node tools/export-data.mjs
 import { readFileSync, writeFileSync, readdirSync, mkdirSync } from 'node:fs';
-import { join, dirname } from 'node:path';
+import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { DEFAULT_HORIZON, HORIZONS, HORIZON_IDS, horizonOfBatch } from './horizons.mjs';
 import { labBalancedMean, quantizeAllocation } from './allocations.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const outDir = join(root, 'data');
-mkdirSync(outDir, { recursive: true });
 
-// data.js is a browser IIFE that hangs its payload on window; give it one.
-const shim = { };
-new Function('window', readFileSync(join(root, 'public', 'data.js'), 'utf8'))(shim);
-const payload = shim.MF_DATA;
-const { states } = payload;
-const statesByHorizon = payload.statesByHorizon || Object.fromEntries(HORIZON_IDS.map(horizon => [horizon, states]));
-// Accept the pre-horizon public shape during the one-time migration, while all
-// newly generated exports use the horizon-keyed schema below.
-const defaultHorizon = payload.defaultHorizon || DEFAULT_HORIZON;
-const horizonMetadata = payload.horizons || HORIZONS;
-const datasets = payload.datasets || {
-  [defaultHorizon]: {
-    endStateRuns: payload.endStateRuns || {},
-    datasetDate: payload.datasetDate || null,
-    leaderHistory: payload.leaderHistory || []
-  }
-};
+const NUMERIC_STRING = /^-?\d+(?:\.\d+)?$/;
+const FORMULA_PREFIX = /^(?:[\t\r]|[ \t\r\n]*[=+\-@])/;
 
-const STATE_IDS = states.map(s => s.id);
-const statesFor = horizon => statesByHorizon[horizon] || states;
-const stateByIdFor = horizon => new Map(statesFor(horizon).map(state => [state.id, state]));
-const tierOf = state => state.extinction === 'gone' ? 'humanity is gone'
-  : state.extinction === 'risk' ? 'humanity might perish' : '';
-
-// RFC 4180: quote everything with a separator, quote, or newline in it, and
-// double any embedded quotes. Rationales are prose and contain all three.
-const cell = value => {
-  const text = String(value ?? '');
+// Neutralize spreadsheet formula triggers (CWE-1236) on non-numeric cells
+// before applying RFC 4180 quoting: quote everything with a separator, quote,
+// or newline in it, and double any embedded quotes.
+export const cell = value => {
+  const isNumeric = (typeof value === 'number' && Number.isFinite(value))
+    || (typeof value === 'string' && NUMERIC_STRING.test(value));
+  let text = String(value ?? '');
+  if (!isNumeric && FORMULA_PREFIX.test(text)) text = `'${text}`;
   return /[",\n\r]/.test(text) ? `"${text.replaceAll('"', '""')}"` : text;
 };
-const csv = (header, rows) => [header, ...rows].map(r => r.map(cell).join(',')).join('\n') + '\n';
-const write = (name, contents) => {
-  writeFileSync(join(outDir, name), contents);
-  console.log(`  data/${name} — ${contents.split('\n').length - 1} lines`);
-};
+export const csv = (header, rows) => [header, ...rows].map(r => r.map(cell).join(',')).join('\n') + '\n';
+
+export function exportData(projectRoot = root) {
+  const outDir = join(projectRoot, 'data');
+  mkdirSync(outDir, { recursive: true });
+
+  // data.js is a browser IIFE that hangs its payload on window; give it one.
+  const shim = { };
+  new Function('window', readFileSync(join(projectRoot, 'public', 'data.js'), 'utf8'))(shim);
+  const payload = shim.MF_DATA;
+  const { states } = payload;
+  const statesByHorizon = payload.statesByHorizon || Object.fromEntries(HORIZON_IDS.map(horizon => [horizon, states]));
+  // Accept the pre-horizon public shape during the one-time migration, while all
+  // newly generated exports use the horizon-keyed schema below.
+  const defaultHorizon = payload.defaultHorizon || DEFAULT_HORIZON;
+  const horizonMetadata = payload.horizons || HORIZONS;
+  const datasets = payload.datasets || {
+    [defaultHorizon]: {
+      endStateRuns: payload.endStateRuns || {},
+      datasetDate: payload.datasetDate || null,
+      leaderHistory: payload.leaderHistory || []
+    }
+  };
+
+  const STATE_IDS = states.map(s => s.id);
+  const statesFor = horizon => statesByHorizon[horizon] || states;
+  const stateByIdFor = horizon => new Map(statesFor(horizon).map(state => [state.id, state]));
+  const tierOf = state => state.extinction === 'gone' ? 'humanity is gone'
+    : state.extinction === 'risk' ? 'humanity might perish' : '';
+
+  const write = (name, contents) => {
+    writeFileSync(join(outDir, name), contents);
+    console.log(`  data/${name} — ${contents.split('\n').length - 1} lines`);
+  };
 
 const horizonIds = [...new Set([...horizonMetadata.map(item => item.id), ...Object.keys(datasets)])];
 const runs = horizonIds.flatMap(horizon =>
@@ -129,8 +139,8 @@ write('rationales.csv', csv(
 
 /* ---------- every raw sample ---------- */
 const sampleRows = [];
-for (const file of readdirSync(join(root, 'runs')).filter(f => f.endsWith('.json')).sort()) {
-  const batch = JSON.parse(readFileSync(join(root, 'runs', file), 'utf8'));
+for (const file of readdirSync(join(projectRoot, 'runs')).filter(f => f.endsWith('.json')).sort()) {
+  const batch = JSON.parse(readFileSync(join(projectRoot, 'runs', file), 'utf8'));
   if (batch.prompt_family !== 'end_states') continue;
   const horizon = horizonOfBatch(batch);
   const stateById = stateByIdFor(horizon);
@@ -151,8 +161,8 @@ write('samples.csv', csv(
 // until now, which meant a model quietly failing the schema on a fifth of its
 // attempts looked identical to one that never missed.
 const qualityRows = [];
-for (const file of readdirSync(join(root, 'runs')).filter(f => f.endsWith('.json')).sort()) {
-  const batch = JSON.parse(readFileSync(join(root, 'runs', file), 'utf8'));
+for (const file of readdirSync(join(projectRoot, 'runs')).filter(f => f.endsWith('.json')).sort()) {
+  const batch = JSON.parse(readFileSync(join(projectRoot, 'runs', file), 'utf8'));
   if (batch.prompt_family !== 'end_states') continue;
   const horizon = horizonOfBatch(batch);
   const failures = batch.harness?.failures ?? [];
@@ -204,3 +214,7 @@ write('forecasts.json', JSON.stringify({
 }, null, 2) + '\n');
 
 console.log(`✓ data/ rebuilt from ${runs.length} published run(s) across ${horizonIds.length} horizon(s) and ${sampleRows.length / STATE_IDS.length} raw sample(s)`);
+}
+
+const isMain = process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+if (isMain) exportData();
